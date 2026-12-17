@@ -1,0 +1,84 @@
+{
+  "id": "chatcmpl-DTJ79xX1aYdy11Z4yy2sG7kU71I5X",
+  "object": "chat.completion",
+  "created": 1775877359,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "1",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": {
+        "content": [
+          {
+            "token": "1",
+            "logprob": -0.000110626220703125,
+            "bytes": [
+              49
+            ],
+            "top_logprobs": [
+              {
+                "token": "1",
+                "logprob": -0.000110626220703125,
+                "bytes": [
+                  49
+                ]
+              },
+              {
+                "token": "2",
+                "logprob": -9.250110626220703,
+                "bytes": [
+                  50
+                ]
+              },
+              {
+                "token": "<|end|>",
+                "logprob": -16.750110626220703,
+                "bytes": null
+              },
+              {
+                "token": "3",
+                "logprob": -16.750110626220703,
+                "bytes": [
+                  51
+                ]
+              },
+              {
+                "token": "১",
+                "logprob": -17.750110626220703,
+                "bytes": [
+                  224,
+                  167,
+                  167
+                ]
+              }
+            ]
+          }
+        ],
+        "refusal": null
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2562,
+    "completion_tokens": 4,
+    "total_tokens": 2566,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

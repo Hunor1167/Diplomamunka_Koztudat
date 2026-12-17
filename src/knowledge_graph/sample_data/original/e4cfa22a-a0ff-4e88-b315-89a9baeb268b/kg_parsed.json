@@ -1,0 +1,456 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Fidesz-KDNP",
+      "mentions": [
+        {
+          "text": "Fidesz-KDNP",
+          "start": 235,
+          "end": 246,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "kormánypártok",
+          "start": 449,
+          "end": 462,
+          "mention_type": "alias"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 296,
+          "end": 306,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Demokratikus Koalíció",
+      "mentions": [
+        {
+          "text": "Demokratikus Koalíció",
+          "start": 369,
+          "end": 390,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "DK",
+          "start": 366,
+          "end": 368,
+          "mention_type": "alias"
+        },
+        {
+          "text": "DK–MSZP–Párbeszéd pártszövetség",
+          "start": 503,
+          "end": 534,
+          "mention_type": "alias"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Mi Hazánk Mozgalom",
+      "mentions": [
+        {
+          "text": "Mi Hazánk Mozgalom",
+          "start": 687,
+          "end": 705,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Mi Hazánk",
+          "start": 7,
+          "end": 16,
+          "mention_type": "alias"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Magyar Kétfarkú Kutya Párt",
+      "mentions": [
+        {
+          "text": "Magyar Kétfarkú Kutya Pártnak",
+          "start": 859,
+          "end": 887,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar Kétfarkú Kutya Párt",
+          "start": 859,
+          "end": 886,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n6",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Nézőpont Intézet",
+      "mentions": [
+        {
+          "text": "Nézőpont Intézet",
+          "start": 152,
+          "end": 168,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Nézőpont Intézet",
+          "start": 273,
+          "end": 289,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n7",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán Viktor",
+      "mentions": [
+        {
+          "text": "Orbán Viktort",
+          "start": 1008,
+          "end": 1021,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 1008,
+          "end": 1020,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n8",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Pétert",
+          "start": 1064,
+          "end": 1077,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 1064,
+          "end": 1076,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n9",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Dobrev Klára",
+      "mentions": [
+        {
+          "text": "Dobrev Klárát",
+          "start": 1091,
+          "end": 1104,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Dobrev Klára",
+          "start": 1091,
+          "end": 1103,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n10",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Toroczkai László",
+      "mentions": [
+        {
+          "text": "Toroczkai Lászlóban",
+          "start": 1288,
+          "end": 1307,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Toroczkai László",
+          "start": 1288,
+          "end": 1304,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n11",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Rotyis Bálint",
+      "mentions": [
+        {
+          "text": "Rotyis Bálint",
+          "start": 1359,
+          "end": 1372,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.95
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A Fidesz-KDNP támogatottsága 47 százalék, és két százalékponttal magasabb a júniusi EP-választási eredményénél.",
+      "speaker_node_id": "n6",
+      "evidence": [
+        {
+          "text": "A Fidesz–KDNP megőrizte előnyét (47 százalék)... a kormánypártok két százalékkal növelték a támogatottságukat az EP-választáson elért eredményükhöz képest",
+          "start": 235,
+          "end": 501
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c2",
+      "text": "A Tisza Párt támogatottsága 29 százalék, és a júniusi EP-választás óta nem szerzett újabb szavazókat.",
+      "speaker_node_id": "n6",
+      "evidence": [
+        {
+          "text": "miközben a Tisza Párt nem tudott újabb szavazókat szerezni",
+          "start": 296,
+          "end": 355
+        },
+        {
+          "text": "a Tisza Párt a júniusban tartott EP-választás óta nem szerzett újabb szavazókat (29 százalék)",
+          "start": 296,
+          "end": 394
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c3",
+      "text": "A Mi Hazánk Mozgalom akár kilenc százalékot is szerezhetne, ha most vasárnap tartanák az országgyűlési választást.",
+      "speaker_node_id": "n6",
+      "evidence": [
+        {
+          "text": "a Mi Hazánk Mozgalom magabiztosan a bejutási küszöb felett áll, akár kilenc százalékot is szerezhetne, ha most vasárnap tartanák az országgyűlési választást",
+          "start": 687,
+          "end": 843
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c4",
+      "text": "Orbán Viktort 49 százalék tartja a miniszterelnöki pozícióra legalkalmasabbnak, Magyar Pétert 19, Dobrev Klárát hét százalék.",
+      "speaker_node_id": "n6",
+      "evidence": [
+        {
+          "text": "Orbán Viktort két és félszer többen (49 százalék) tartják a miniszterelnöki pozícióra legalkalmasabb személynek, mint Magyar Pétert (19 százalék), illetve hétszer többen, mint Dobrev Klárát (hét százalék)",
+          "start": 1008,
+          "end": 1218
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c5",
+      "text": "A Nézőpont Intézet szerint Orbán Viktor pozitív megítélése ebben a kérdésben még a kormánypártok népszerűségét is meghaladja.",
+      "speaker_node_id": "n6",
+      "evidence": [
+        {
+          "text": "a Nézőpont Intézet közleményében hozzáteszi: a választás óta új európai pártszövetséget alapító és békemisszióra induló magyar kormányfő pozitív megítélése ebben a kérdésben még a kormánypártok népszerűségét is meghaladja",
+          "start": 1219,
+          "end": 1444
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "47 százalék",
+      "object_literal_type": "literal",
+      "relation_note": "A cikk szerint a Fidesz-KDNP támogatottsága 47 százalék.",
+      "evidence": [
+        {
+          "text": "Fidesz–KDNP megőrizte előnyét (47 százalék)",
+          "start": 235,
+          "end": 281
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r2",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "támogatottsága magasabb lett a júniusi EP-választási eredményéhez képest",
+      "object_node_id": "",
+      "object_literal": "két százalékponttal",
+      "object_literal_type": "literal",
+      "relation_note": "A cikk szerint a Fidesz-KDNP támogatottsága két százalékponttal nőtt az EP-választáshoz képest.",
+      "evidence": [
+        {
+          "text": "a kormánypártok két százalékkal növelték a támogatottságukat az EP-választáson elért eredményükhöz képest",
+          "start": 449,
+          "end": 555
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r3",
+      "claim_id": "c2",
+      "subject_node_id": "n2",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "29 százalék",
+      "object_literal_type": "literal",
+      "relation_note": "A cikk szerint a Tisza Párt támogatottsága 29 százalék.",
+      "evidence": [
+        {
+          "text": "a Tisza Párt a júniusban tartott EP-választás óta nem szerzett újabb szavazókat (29 százalék)",
+          "start": 296,
+          "end": 394
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r4",
+      "claim_id": "c3",
+      "subject_node_id": "n4",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "kilenc százalék",
+      "object_literal_type": "literal",
+      "relation_note": "A cikk szerint a Mi Hazánk akár 9 százalékot is elérhetne.",
+      "evidence": [
+        {
+          "text": "akár kilenc százalékot is szerezhetne",
+          "start": 775,
+          "end": 811
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r5",
+      "claim_id": "c4",
+      "subject_node_id": "n7",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "49 százalék",
+      "object_literal_type": "literal",
+      "relation_note": "A cikk szerint Orbán Viktort 49 százalék tartja a legalkalmasabb miniszterelnök-jelöltnek.",
+      "evidence": [
+        {
+          "text": "Orbán Viktort két és félszer többen (49 százalék) tartják a miniszterelnöki pozícióra legalkalmasabb személynek",
+          "start": 1008,
+          "end": 1122
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r6",
+      "claim_id": "c4",
+      "subject_node_id": "n8",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "19 százalék",
+      "object_literal_type": "literal",
+      "relation_note": "A cikk szerint Magyar Pétert 19 százalék tartja a legalkalmasabb miniszterelnök-jelöltnek.",
+      "evidence": [
+        {
+          "text": "mint Magyar Pétert (19 százalék)",
+          "start": 1064,
+          "end": 1095
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r7",
+      "claim_id": "c4",
+      "subject_node_id": "n9",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "7 százalék",
+      "object_literal_type": "literal",
+      "relation_note": "A cikk szerint Dobrev Klárát hét százalék tartja a legalkalmasabb miniszterelnök-jelöltnek.",
+      "evidence": [
+        {
+          "text": "illetve hétszer többen, mint Dobrev Klárát (hét százalék)",
+          "start": 1106,
+          "end": 1162
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r8",
+      "claim_id": "c4",
+      "subject_node_id": "n10",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "4 százalék",
+      "object_literal_type": "literal",
+      "relation_note": "A cikk szerint Toroczkai Lászlót a Mi Hazánk szavazóinak arányához képest 4 százalék tartja a legalkalmasabbnak.",
+      "evidence": [
+        {
+          "text": "Toroczkai Lászlóban látják a legalkalmasabb kormányfő személyét (4 százalék)",
+          "start": 1260,
+          "end": 1342
+        }
+      ],
+      "confidence_llm": 0.91
+    }
+  ]
+}

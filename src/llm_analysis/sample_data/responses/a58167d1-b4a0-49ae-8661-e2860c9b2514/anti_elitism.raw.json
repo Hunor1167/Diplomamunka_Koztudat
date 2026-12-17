@@ -1,0 +1,70 @@
+{
+  "id": "chatcmpl-DTJ7V6tS2ag9Cm2Tb4FsKNdYo2nhZ",
+  "object": "chat.completion",
+  "created": 1775877381,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "2",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": {
+        "content": [
+          {
+            "token": "2",
+            "logprob": -0.6957283020019531,
+            "bytes": [
+              50
+            ],
+            "top_logprobs": [
+              {
+                "token": "2",
+                "logprob": -0.6957283020019531,
+                "bytes": [
+                  50
+                ]
+              },
+              {
+                "token": "1",
+                "logprob": -0.6957283020019531,
+                "bytes": [
+                  49
+                ]
+              },
+              {
+                "token": "3",
+                "logprob": -5.945728302001953,
+                "bytes": [
+                  51
+                ]
+              }
+            ]
+          }
+        ],
+        "refusal": null
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2918,
+    "completion_tokens": 4,
+    "total_tokens": 2922,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

@@ -1,0 +1,8 @@
+{
+  "replacement_token": "<websites_name>",
+  "portal_patterns": [
+    "https?://(?:www\\.)?(?:origo|index|telex|24|444|hvg|mandiner|magyarnemzet|magyarhirlap|nepszava|hirado|portfolio|economx|penzcentrum|vg|vilaggazdasag|atv|168|szeretlekmagyarorszag|agrarszektor|atlatszo|merce|nemzetisport|infostart|valaszonline|blikk)\\.hu(?:/\\S*)?",
+    "\\b(?:Origo\\.hu|Index\\.hu|Telex\\.hu|24\\.hu|444\\.hu|HVG\\.hu|Mandiner\\.hu|Magyar Nemzet|Magyar Hírlap|Népszava|Hirado\\.hu|Híradó\\.hu|Portfolio\\.hu|Economx\\.hu|Pénzcentrum|Világgazdaság|ATV\\.hu|168\\.hu|Szeretlek Magyarország|Agrárszektor|Átlátszó|Mérce|Nemzeti Sport|Infostart|Válasz Online|Blikk)\\b",
+    "\\b(?:Origo|Telex|Mandiner|Népszava|Economx|Pénzcentrum|Világgazdaság|Átlátszó|Mérce|Infostart|Blikk)\\b"
+  ]
+}

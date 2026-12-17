@@ -1,0 +1,478 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán Viktor",
+      "mentions": [
+        {
+          "text": "Orbán Viktor",
+          "start": 0,
+          "end": 12,
+          "mention_type": "title"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 1356,
+          "end": 1368,
+          "mention_type": "quote"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 1960,
+          "end": 1972,
+          "mention_type": "quote"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 16,
+          "end": 28,
+          "mention_type": "title"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 84,
+          "end": 96,
+          "mention_type": "body"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 820,
+          "end": 832,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 68,
+          "end": 78,
+          "mention_type": "title"
+        },
+        {
+          "text": "Tisza Párt",
+          "start": 191,
+          "end": 201,
+          "mention_type": "body"
+        },
+        {
+          "text": "Tisza Párt",
+          "start": 1564,
+          "end": 1574,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n4",
+      "node_type": "EVENT",
+      "node_subtype": "",
+      "canonical_name": "A Nemzet Hangja",
+      "mentions": [
+        {
+          "text": "A Nemzet Hangja",
+          "start": 308,
+          "end": 323,
+          "mention_type": "body"
+        },
+        {
+          "text": "népszavazáson",
+          "start": 832,
+          "end": 844,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.93
+    },
+    {
+      "id": "n5",
+      "node_type": "LOCATION",
+      "node_subtype": "",
+      "canonical_name": "Andrássy út",
+      "mentions": [
+        {
+          "text": "Andrássy úton",
+          "start": 102,
+          "end": 115,
+          "mention_type": "body"
+        },
+        {
+          "text": "Andrássy úton",
+          "start": 1824,
+          "end": 1837,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n6",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Nagy Ervin",
+      "mentions": [
+        {
+          "text": "Nagy Ervin",
+          "start": 1652,
+          "end": 1662,
+          "mention_type": "body"
+        },
+        {
+          "text": "Nagy Ervin",
+          "start": 1907,
+          "end": 1917,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n7",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Bódis Kriszta",
+      "mentions": [
+        {
+          "text": "Bódis Kriszta",
+          "start": 1790,
+          "end": 1803,
+          "mention_type": "body"
+        },
+        {
+          "text": "Bódis Kriszta",
+          "start": 2113,
+          "end": 2126,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n8",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Péterffy Attila",
+      "mentions": [
+        {
+          "text": "Péterffy Attila",
+          "start": 554,
+          "end": 569,
+          "mention_type": "body"
+        },
+        {
+          "text": "Pécs ellenzéki polgármestere",
+          "start": 684,
+          "end": 712,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "n9",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Mi Hazánk",
+      "mentions": [
+        {
+          "text": "Mi Hazánk",
+          "start": 1229,
+          "end": 1238,
+          "mention_type": "body"
+        },
+        {
+          "text": "Mi Hazánk Mozgalom",
+          "start": 2524,
+          "end": 2542,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n10",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Toroczkai László",
+      "mentions": [
+        {
+          "text": "Toroczkai László",
+          "start": 1283,
+          "end": 1299,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n11",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Hoppál Péter",
+      "mentions": [
+        {
+          "text": "Hoppál Péter",
+          "start": 738,
+          "end": 750,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Magyar Péter 12 kérdésben kéri ki az emberek véleményét.",
+      "speaker_node_id": "n2",
+      "evidence": [
+        {
+          "text": "Magyar Péter 12 kérdésben kéri ki az emberek véleményét",
+          "start": 13,
+          "end": 67
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c2",
+      "text": "Magyar Péter azt mondja, hogy a Tisza valódi felhatalmazást kér minden magyartól és közösen akar kormányozni.",
+      "speaker_node_id": "n2",
+      "evidence": [
+        {
+          "text": "Mi nem az emberek feje felett döntünk, mi valódi szövetséget, valódi felhatalmazást kérünk minden magyartól",
+          "start": 810,
+          "end": 918
+        },
+        {
+          "text": "Így fogunk kormányozni, nem uralkodva, nem felülről megmondva, hanem végre együtt, közösen, minden magyart képviselve.",
+          "start": 919,
+          "end": 1022
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c3",
+      "text": "Magyar Péter szerint a Tisza 12 kérdésben döntést kér a következő kormány feladatairól.",
+      "speaker_node_id": "n2",
+      "evidence": [
+        {
+          "text": "A Tisza Párt elnöke arra kért minden magyar embert, hogy vegyen részt a nevű népszavazáson, és döntsék el közösen a következő kormány feladatait.",
+          "start": 1022,
+          "end": 1174
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "c4",
+      "text": "Péterffy Attila a civil szervezetek szerepéről beszélt március 15-én Pécsen.",
+      "speaker_node_id": "n8",
+      "evidence": [
+        {
+          "text": "„Ma a civil szervezetek, önszerveződő közösségek testesítik meg azt, ami 1848-ban sikerre vitte a forradalmat” – mondta ünnepi beszédében Péterffy Attila, Pécs polgármestere.",
+          "start": 436,
+          "end": 620
+        }
+      ],
+      "confidence_llm": 0.93
+    },
+    {
+      "id": "c5",
+      "text": "Toroczkai László szerint a Mi Hazánk több sikert is elért a parlamentben.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "arról beszélt, hogy ők a parlamentben mindenkivel szemben állnak, mind a fideszes kétharmaddal, mind az ellenzék többi részével. Ennek ellenére szerinte több sikert is elértek",
+          "start": 1229,
+          "end": 1380
+        }
+      ],
+      "confidence_llm": 0.9
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n2",
+      "predicate_code": "ANNOUNCES",
+      "predicate_text": "",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Magyar Péter bejelentette a Nemzet Hangja nevű szavazást, amelyben 12 kérdés szerepel.",
+      "evidence": [
+        {
+          "text": "A Nemzet Hangja néven futó szavazással",
+          "start": 308,
+          "end": 344
+        },
+        {
+          "text": "A következő kérdéseket teszik fel:",
+          "start": 1022,
+          "end": 1058
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n2",
+      "predicate_code": "LEADS",
+      "predicate_text": "",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Magyar Péter a Tisza Párt elnökeként beszél a közös kormányzásról és felhatalmazásról.",
+      "evidence": [
+        {
+          "text": "A Tisza Párt elnöke",
+          "start": 1036,
+          "end": 1054
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r3",
+      "claim_id": "c2",
+      "subject_node_id": "n3",
+      "predicate_code": "CALLS_FOR",
+      "predicate_text": "",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A Tisza a cikk szerint minden magyart bevonna a szavazásba és a közös döntésbe.",
+      "evidence": [
+        {
+          "text": "mi valódi szövetséget, valódi felhatalmazást kérünk minden magyartól",
+          "start": 810,
+          "end": 878
+        },
+        {
+          "text": "vegyen részt a nevű népszavazáson",
+          "start": 1079,
+          "end": 1111
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "r4",
+      "claim_id": "c3",
+      "subject_node_id": "n2",
+      "predicate_code": "PROPOSES",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "12 kérdéses szavazás a következő kormány feladatairól",
+      "object_literal_type": "EVENT",
+      "relation_note": "Magyar Péter a 12 kérdéses konzultációval a következő kormány feladatairól kérne közös döntést.",
+      "evidence": [
+        {
+          "text": "döntsék el közösen a következő kormány feladatait",
+          "start": 1121,
+          "end": 1170
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r5",
+      "claim_id": "c4",
+      "subject_node_id": "n8",
+      "predicate_code": "OCCURS_AT",
+      "predicate_text": "",
+      "object_node_id": "n5",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Péterffy Attila beszéde az Andrássy úthoz kötődő ünnepi rendezvényen szerepel a cikkben.",
+      "evidence": [
+        {
+          "text": "Magyar Péter a Tisza Párt ünnepi rendezvényén az Andrássy úton",
+          "start": 70,
+          "end": 131
+        }
+      ],
+      "confidence_llm": 0.78
+    },
+    {
+      "id": "r6",
+      "claim_id": "c5",
+      "subject_node_id": "n10",
+      "predicate_code": "LEADS",
+      "predicate_text": "",
+      "object_node_id": "n9",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Toroczkai László a Mi Hazánk elnökeként szerepel a cikkben.",
+      "evidence": [
+        {
+          "text": "a párt elnöke, Toroczkai László",
+          "start": 1272,
+          "end": 1303
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r7",
+      "claim_id": "c5",
+      "subject_node_id": "n10",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Toroczkai László a parlamenti szereplésükről beszélt, miközben a kormánnyal és az ellenzékkel is szembenállást emelt ki.",
+      "evidence": [
+        {
+          "text": "ők a parlamentben mindenkivel szemben állnak, mind a fideszes kétharmaddal, mind az ellenzék többi részével",
+          "start": 1304,
+          "end": 1410
+        }
+      ],
+      "confidence_llm": 0.88
+    },
+    {
+      "id": "r8",
+      "claim_id": "c1",
+      "subject_node_id": "n2",
+      "predicate_code": "ANNOUNCES",
+      "predicate_text": "",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Magyar Péter a Tisza Párt rendezvényén ismertette a szavazás részleteit.",
+      "evidence": [
+        {
+          "text": "Magyar Péter a Tisza Párt ünnepi rendezvényén",
+          "start": 70,
+          "end": 115
+        }
+      ],
+      "confidence_llm": 0.9
+    }
+  ]
+}

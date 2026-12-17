@@ -1,0 +1,86 @@
+sources:
+  - source_key: "telex_rss"
+    display_name: "Telex"
+    source_type: "rss"
+    parser_profile: "rss_endpoint"
+    feed_url: "https://telex.hu/rss"
+    article_url_exclude_patterns:
+      - "^https?://(?:www\\.)?telex\\.hu/dokumentum(?:/|$)"
+      - "^https?://(?:www\\.)?telex\\.hu/napirajz(?:/|$)"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "hvg_rss"
+    display_name: "HVG"
+    source_type: "rss"
+    parser_profile: "rss_endpoint"
+    feed_url: "https://hvg.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "index_24ora_rss"
+    display_name: "Index 24ora"
+    source_type: "rss"
+    parser_profile: "rss_endpoint"
+    feed_url: "https://index.hu/24ora/rss/"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "mandiner_rss"
+    display_name: "Mandiner"
+    source_type: "rss"
+    parser_profile: "rss_endpoint"
+    feed_url: "https://mandiner.hu/rss"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled duplicate of mandiner_publicapi; tracked only as backup and excluded from solved coverage counts."
+
+  - source_key: "mfor_rss"
+    display_name: "mfor"
+    source_type: "rss"
+    parser_profile: "rss_endpoint"
+    feed_url: "https://mfor.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "magyar_hirlap_rss"
+    display_name: "Magyar Hirlap"
+    source_type: "rss"
+    parser_profile: "rss_endpoint"
+    feed_url: "https://magyarhirlap.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "blikk_rss"
+    display_name: "Blikk"
+    source_type: "rss"
+    parser_profile: "rss_endpoint"
+    feed_url: "https://www.blikk.hu/rss-articles.xml"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "site168_rss"
+    display_name: "168.hu"
+    source_type: "rss"
+    parser_profile: "rss_endpoint"
+    feed_url: "https://168.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "haszon_rss"
+    display_name: "Haszon"
+    source_type: "rss"
+    parser_profile: "rss_endpoint"
+    feed_url: "https://haszon.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "nemzetisport_rss"
+    display_name: "Nemzeti Sport"
+    source_type: "rss"
+    parser_profile: "rss_endpoint"
+    feed_url: "https://www.nemzetisport.hu/publicapi/hu/rss/nso/articles"
+    article_url_exclude_patterns:
+      - "^https?://(?:www\\.)?nemzetisport\\.hu/digitalis-napilap/"
+    enabled: true
+    poll_interval_sec: 600

@@ -1,0 +1,85 @@
+{
+  "id": "chatcmpl-DTJ7QZoWd0iG4rMNC9zIpZnemjqD4",
+  "object": "chat.completion",
+  "created": 1775877376,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "3",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": {
+        "content": [
+          {
+            "token": "3",
+            "logprob": -0.25511932373046875,
+            "bytes": [
+              51
+            ],
+            "top_logprobs": [
+              {
+                "token": "3",
+                "logprob": -0.25511932373046875,
+                "bytes": [
+                  51
+                ]
+              },
+              {
+                "token": "2",
+                "logprob": -1.5051193237304688,
+                "bytes": [
+                  50
+                ]
+              },
+              {
+                "token": "4",
+                "logprob": -5.755119323730469,
+                "bytes": [
+                  52
+                ]
+              },
+              {
+                "token": "1",
+                "logprob": -11.505119323730469,
+                "bytes": [
+                  49
+                ]
+              },
+              {
+                "token": "۳",
+                "logprob": -14.880119323730469,
+                "bytes": [
+                  219,
+                  179
+                ]
+              }
+            ]
+          }
+        ],
+        "refusal": null
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2939,
+    "completion_tokens": 4,
+    "total_tokens": 2943,
+    "prompt_tokens_details": {
+      "cached_tokens": 1792,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

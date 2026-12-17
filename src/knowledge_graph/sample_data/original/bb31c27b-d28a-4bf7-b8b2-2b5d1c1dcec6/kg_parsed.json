@@ -1,0 +1,427 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Gyurcsány Ferenc",
+      "mentions": [
+        {
+          "text": "Gyurcsány Ferenc",
+          "start": 122,
+          "end": 138,
+          "mention_type": "full"
+        },
+        {
+          "text": "Gyurcsány",
+          "start": 145,
+          "end": 154,
+          "mention_type": "short"
+        },
+        {
+          "text": "Gyurcsány Ferencnek",
+          "start": 229,
+          "end": 247,
+          "mention_type": "full"
+        },
+        {
+          "text": "Gyurcsány Ferenc",
+          "start": 1369,
+          "end": 1385,
+          "mention_type": "full"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "party",
+      "canonical_name": "Fidesz",
+      "mentions": [
+        {
+          "text": "Fidesz",
+          "start": 28,
+          "end": 34,
+          "mention_type": "full"
+        },
+        {
+          "text": "Fidesz",
+          "start": 528,
+          "end": 534,
+          "mention_type": "full"
+        },
+        {
+          "text": "Fidesz-kormány",
+          "start": 805,
+          "end": 819,
+          "mention_type": "full"
+        },
+        {
+          "text": "kormánypártoké",
+          "start": 1156,
+          "end": 1170,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n3",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Pétert",
+          "start": 39,
+          "end": 52,
+          "mention_type": "full"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 354,
+          "end": 366,
+          "mention_type": "full"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 1026,
+          "end": 1038,
+          "mention_type": "full"
+        },
+        {
+          "text": "Te",
+          "start": 1525,
+          "end": 1527,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "party",
+      "canonical_name": "TISZA Párt",
+      "mentions": [
+        {
+          "text": "TISZA Pártot",
+          "start": 57,
+          "end": 69,
+          "mention_type": "full"
+        },
+        {
+          "text": "TISZA Pártot",
+          "start": 371,
+          "end": 383,
+          "mention_type": "full"
+        },
+        {
+          "text": "Tisza Párt",
+          "start": 1504,
+          "end": 1514,
+          "mention_type": "full"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "party",
+      "canonical_name": "Demokratikus Koalíció",
+      "mentions": [
+        {
+          "text": "DK",
+          "start": 201,
+          "end": 203,
+          "mention_type": "short"
+        },
+        {
+          "text": "DK",
+          "start": 311,
+          "end": 313,
+          "mention_type": "short"
+        },
+        {
+          "text": "Demokratikus Koalíció",
+          "start": 1473,
+          "end": 1494,
+          "mention_type": "full"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n6",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "party",
+      "canonical_name": "MSZP",
+      "mentions": [
+        {
+          "text": "MSZP",
+          "start": 301,
+          "end": 305,
+          "mention_type": "full"
+        },
+        {
+          "text": "MSZP",
+          "start": 1486,
+          "end": 1490,
+          "mention_type": "full"
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "party",
+      "canonical_name": "Párbeszéd",
+      "mentions": [
+        {
+          "text": "Párbeszéd",
+          "start": 310,
+          "end": 319,
+          "mention_type": "full"
+        },
+        {
+          "text": "Párbeszéd",
+          "start": 1499,
+          "end": 1508,
+          "mention_type": "full"
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "media",
+      "canonical_name": "Medián",
+      "mentions": [
+        {
+          "text": "Medián",
+          "start": 1694,
+          "end": 1700,
+          "mention_type": "full"
+        }
+      ],
+      "confidence_llm": 0.91
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Gyurcsány Ferenc szerint a TISZA Párt a Fidesz oldalán áll.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Gyurcsány Ferenc a Fidesz oldalán látja Magyar Pétert és a TISZA Pártot",
+          "start": 0,
+          "end": 70
+        },
+        {
+          "text": "egyértelműen a Fideszhez, a kormányhoz sorolta",
+          "start": 548,
+          "end": 594
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c2",
+      "text": "Gyurcsány Ferenc szerint a DK, az MSZP és a Párbeszéd együttműködése képviseli a nyugatos, európai polgári demokráciát és jogállamot.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "a közös listát állító, stratégiai együttműködés kötött DK, MSZP és a Párbeszéd maradt, amely nyugatos, ha úgy tetszik, európai polgári demokráciát, jogállamot",
+          "start": 307,
+          "end": 495
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "c3",
+      "text": "Gyurcsány Ferenc szerint a TISZA Párt nem képviseli ezeket az értékeket, és a Fidesz-kormány politikájával ért egyet.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "egyetlen olyan politikai erő... maradt",
+          "start": 282,
+          "end": 344
+        },
+        {
+          "text": "nem ezt képviseli, sőt, éppen ellenkezőleg, nem titkoltan a Fidesz-kormány politikájával ért egyet",
+          "start": 542,
+          "end": 646
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c4",
+      "text": "Gyurcsány Ferenc szerint a választás arról szól, hogy kik a kormány és kik a DK, MSZP, Párbeszéd együttműködésének oldalán állnak.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "a választás most arról szól, hogy kik akarnak olyan Magyarországot, amelyet a mai kormány és a vele egyetértő szereplők kínálnak, és kik olyat, amelynek ügyét a Demokratikus Koalíció, az MSZP és a Párbeszéd jelentette együttműködés",
+          "start": 1199,
+          "end": 1445
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "c5",
+      "text": "A cikk szerint a Medián pontosított kutatása azt mutatta, hogy a Tisza Párt erősödött, a Fidesz apadt.",
+      "speaker_node_id": "n8",
+      "evidence": [
+        {
+          "text": "Pontosította kutatását a Medián, a Tisza Párt erősödött, a Fidesz apadt",
+          "start": 1680,
+          "end": 1753
+        }
+      ],
+      "confidence_llm": 0.9
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "ACCUSES",
+      "predicate_text": "",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc a cikk szerint Magyar Pétert és pártját a Fideszhez sorolja.",
+      "evidence": [
+        {
+          "text": "a magyar politikába alig két és fél hónapja... berobbant Magyar Pétert és pártját, a TISZA Pártot Gyurcsány a politikus és szervezete nevének akárcsak egyszeri említése nélkül is egyértelműen a Fideszhez, a kormányhoz sorolta",
+          "start": 350,
+          "end": 594
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r2",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n2",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A szöveg Gyurcsány állítását úgy idézi, hogy a TISZA Párt a Fidesz oldalán áll.",
+      "evidence": [
+        {
+          "text": "a Fidesz oldalán látja Magyar Pétert és a TISZA Pártot",
+          "start": 35,
+          "end": 89
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "r3",
+      "claim_id": "c2",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n5",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc a DK-t mint az egyik, általa támogatott politikai együttműködést mutatja be.",
+      "evidence": [
+        {
+          "text": "a közös listát állító, stratégiai együttműködés kötött DK, MSZP és a Párbeszéd maradt",
+          "start": 307,
+          "end": 391
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r4",
+      "claim_id": "c2",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n6",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc az MSZP-t a saját oldalán álló együttműködés részeként említi.",
+      "evidence": [
+        {
+          "text": "a közös listát állító, stratégiai együttműködés kötött DK, MSZP és a Párbeszéd maradt",
+          "start": 307,
+          "end": 391
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r5",
+      "claim_id": "c2",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n7",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc a Párbeszédet az általa helyeselt, közös listás együttműködés részeként említi.",
+      "evidence": [
+        {
+          "text": "a közös listát állító, stratégiai együttműködés kötött DK, MSZP és a Párbeszéd maradt",
+          "start": 307,
+          "end": 391
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r6",
+      "claim_id": "c3",
+      "subject_node_id": "n1",
+      "predicate_code": "ACCUSES",
+      "predicate_text": "",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc azt állítja, hogy a TISZA Párt a Fidesz-kormány politikájával ért egyet.",
+      "evidence": [
+        {
+          "text": "nem titkoltan a Fidesz-kormány politikájával ért egyet",
+          "start": 591,
+          "end": 646
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r7",
+      "claim_id": "c5",
+      "subject_node_id": "n8",
+      "predicate_code": "OTHER",
+      "predicate_text": "pontosította a kutatását",
+      "object_node_id": "",
+      "object_literal": "A Tisza Párt erősödött, a Fidesz apadt",
+      "object_literal_type": "statement",
+      "relation_note": "A cikk a Medián kutatásának pontosítására és annak eredményére utal.",
+      "evidence": [
+        {
+          "text": "Pontosította kutatását a Medián, a Tisza Párt erősödött, a Fidesz apadt",
+          "start": 1680,
+          "end": 1753
+        }
+      ],
+      "confidence_llm": 0.88
+    }
+  ]
+}

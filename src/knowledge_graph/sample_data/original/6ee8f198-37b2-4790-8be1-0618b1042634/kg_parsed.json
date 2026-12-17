@@ -1,0 +1,430 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Fidesz-KDNP",
+      "mentions": [
+        {
+          "text": "Fidesz-KDNP",
+          "start": 410,
+          "end": 421,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Fidesz-KDNP",
+          "start": 866,
+          "end": 877,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "kormánypártoktól",
+          "start": 270,
+          "end": 286,
+          "mention_type": "role"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n2",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Deutsch Tamás",
+      "mentions": [
+        {
+          "text": "Deutsch Tamás",
+          "start": 449,
+          "end": 462,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "DK-MSZP-Párbeszéd",
+      "mentions": [
+        {
+          "text": "DK-MSZP-Párbeszéd",
+          "start": 478,
+          "end": 495,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "összefogás pártjai",
+          "start": 528,
+          "end": 546,
+          "mention_type": "role"
+        },
+        {
+          "text": "összefogás",
+          "start": 1574,
+          "end": 1584,
+          "mention_type": "role"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n4",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Dobrev Klára",
+      "mentions": [
+        {
+          "text": "Dobrev Klára",
+          "start": 513,
+          "end": 525,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n5",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 132,
+          "end": 144,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar Péter-féle",
+          "start": 547,
+          "end": 564,
+          "mention_type": "descriptive"
+        },
+        {
+          "text": "Magyar Péter által vezetett",
+          "start": 1470,
+          "end": 1497,
+          "mention_type": "descriptive"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n6",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 145,
+          "end": 155,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Tisza Párté",
+          "start": 588,
+          "end": 599,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Tisza Párt",
+          "start": 924,
+          "end": 934,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Momentum Mozgalom",
+      "mentions": [
+        {
+          "text": "Momentum Mozgalomtól",
+          "start": 59,
+          "end": 79,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Momentum Mozgalom",
+          "start": 662,
+          "end": 679,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Momentum",
+          "start": 1119,
+          "end": 1127,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Magyar Kétfarkú Kutya Párt",
+      "mentions": [
+        {
+          "text": "Magyar Kétfarkú Kutya Párttól",
+          "start": 83,
+          "end": 112,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar Kétfarkú Kutya Párt",
+          "start": 717,
+          "end": 744,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Kutyapárt",
+          "start": 1800,
+          "end": 1809,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n9",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Mi Hazánk",
+      "mentions": [
+        {
+          "text": "Mi Hazánktól",
+          "start": 114,
+          "end": 126,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Mi Hazánk",
+          "start": 642,
+          "end": 651,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n10",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Pulai András",
+      "mentions": [
+        {
+          "text": "Pulai András",
+          "start": 244,
+          "end": 256,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n11",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Publicus Intézet",
+      "mentions": [
+        {
+          "text": "Publicus Intézet",
+          "start": 267,
+          "end": 283,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Publicus",
+          "start": 561,
+          "end": 569,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.95
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Pulai András szerint a vesztesek inkább a kis pártok lesznek.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "Most úgy tűnik, a vesztesek inkább a kis pártok lesznek – mondta Pulai András, a Publicus Intézet igazgatója",
+          "start": 235,
+          "end": 348
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c2",
+      "text": "A Fidesz-KDNP lista 42 százalékon, a DK-MSZP-Párbeszéd 24 százalékon, a Tisza Párt 23 százalékon áll a biztos szavazó listaválasztók körében.",
+      "speaker_node_id": "n11",
+      "evidence": [
+        {
+          "text": "A biztos szavazó listaválasztók körében a Fidesz-KDNP EP-listája 42, az összefogás pártjaié 24, a Tisza Párté pedig 23 százalékon áll.",
+          "start": 578,
+          "end": 716
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "c3",
+      "text": "Pulai András szerint a bizonytalanok száma csökkent, és magasabb részvételt vár a június 9-i választáson.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "a bizonytalanok száma csökkent az elmúlt hónapokban. A belpolitikai események láthatóan megmozgatták a szavazókat, éppen ezért a korábbiaknál magasabb, 50 százalékhoz közelítő részvételt vár országosan a június 9-i választáson.",
+          "start": 1540,
+          "end": 1759
+        }
+      ],
+      "confidence_llm": 0.93
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c2",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "42 százalék a biztos szavazó listaválasztók körében",
+      "object_literal_type": "percentage",
+      "relation_note": "A cikk a Fidesz-KDNP EP-listájának támogatottságát 42 százalékra teszi a biztos szavazó listaválasztók körében.",
+      "evidence": [
+        {
+          "text": "A biztos szavazó listaválasztók körében a Fidesz-KDNP EP-listája 42",
+          "start": 578,
+          "end": 648
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n3",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "24 százalék a biztos szavazó listaválasztók körében",
+      "object_literal_type": "percentage",
+      "relation_note": "A cikk a DK-MSZP-Párbeszéd összefogás támogatottságát 24 százalékra méri a biztos szavazó listaválasztók körében.",
+      "evidence": [
+        {
+          "text": "az összefogás pártjaié 24",
+          "start": 648,
+          "end": 673
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r3",
+      "claim_id": "c2",
+      "subject_node_id": "n6",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "23 százalék a biztos szavazó listaválasztók körében",
+      "object_literal_type": "percentage",
+      "relation_note": "A cikk a Tisza Párt támogatottságát 23 százalékra teszi a biztos szavazó listaválasztók körében.",
+      "evidence": [
+        {
+          "text": "a Tisza Párté pedig 23 százalékon áll",
+          "start": 673,
+          "end": 716
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r4",
+      "claim_id": "c1",
+      "subject_node_id": "n6",
+      "predicate_code": "OPPOSES",
+      "predicate_text": "",
+      "object_node_id": "n7",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint Magyar Péter pártja a Momentum Mozgalomtól vehet el szavazókat.",
+      "evidence": [
+        {
+          "text": "a Momentum Mozgalomtól ... vehet el legnagyobb számba szavazókat Magyar Péter pártja",
+          "start": 59,
+          "end": 197
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "r5",
+      "claim_id": "c1",
+      "subject_node_id": "n6",
+      "predicate_code": "OPPOSES",
+      "predicate_text": "",
+      "object_node_id": "n8",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint Magyar Péter pártja a Magyar Kétfarkú Kutya Párttól is vehet el szavazókat.",
+      "evidence": [
+        {
+          "text": "a Magyar Kétfarkú Kutya Párttól ... vehet el legnagyobb számba szavazókat Magyar Péter pártja",
+          "start": 80,
+          "end": 197
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "r6",
+      "claim_id": "c1",
+      "subject_node_id": "n6",
+      "predicate_code": "OPPOSES",
+      "predicate_text": "",
+      "object_node_id": "n9",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint Magyar Péter pártja a Mi Hazánktól is vehet el szavazókat.",
+      "evidence": [
+        {
+          "text": "a Mi Hazánktól ... vehet el legnagyobb számba szavazókat Magyar Péter pártja",
+          "start": 114,
+          "end": 197
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "r7",
+      "claim_id": "c3",
+      "subject_node_id": "n10",
+      "predicate_code": "LEADS",
+      "predicate_text": "",
+      "object_node_id": "n6",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint Magyar Péter vezeti a Tisza Pártot.",
+      "evidence": [
+        {
+          "text": "a Magyar Péter által vezetett párt EP-listájára",
+          "start": 1465,
+          "end": 1512
+        }
+      ],
+      "confidence_llm": 0.96
+    }
+  ]
+}

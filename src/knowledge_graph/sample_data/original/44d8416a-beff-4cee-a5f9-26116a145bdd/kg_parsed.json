@@ -1,0 +1,393 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "party",
+      "canonical_name": "Fidesz–KDNP",
+      "mentions": [
+        {
+          "text": "Fidesz–KDNP",
+          "start": 169,
+          "end": 180,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "kormánypártok",
+          "start": 183,
+          "end": 196,
+          "mention_type": "alias"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "party",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 223,
+          "end": 233,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Tisza",
+          "start": 70,
+          "end": 75,
+          "mention_type": "alias"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "party",
+      "canonical_name": "Magyar Kétfarkú Kutya Párt",
+      "mentions": [
+        {
+          "text": "Magyar Kétfarkú Kutya Pártnál",
+          "start": 520,
+          "end": 549,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Kétfarkú Kutya Párt",
+          "start": 1113,
+          "end": 1132,
+          "mention_type": "alias"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "party",
+      "canonical_name": "Mi Hazánk",
+      "mentions": [
+        {
+          "text": "Mi Hazánknál",
+          "start": 555,
+          "end": 567,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Mi Hazánk Mozgalom",
+          "start": 1201,
+          "end": 1219,
+          "mention_type": "alias"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "party",
+      "canonical_name": "Demokratikus Koalíció",
+      "mentions": [
+        {
+          "text": "Demokratikus Koalíció",
+          "start": 596,
+          "end": 617,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n6",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péternek",
+          "start": 19,
+          "end": 34,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 879,
+          "end": 891,
+          "mention_type": "alias"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n7",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Dobrev Klára",
+      "mentions": [
+        {
+          "text": "Dobrev Klára",
+          "start": 606,
+          "end": 618,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Dobrev Klára vezette",
+          "start": 624,
+          "end": 644,
+          "mention_type": "alias"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n8",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Tarr Zoltán",
+      "mentions": [
+        {
+          "text": "Tarr Zoltán",
+          "start": 783,
+          "end": 794,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n9",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Ruszin-Szendi Romulusz",
+      "mentions": [
+        {
+          "text": "Ruszin-Szendi Romulusz",
+          "start": 844,
+          "end": 867,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n10",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "media",
+      "canonical_name": "Magyar Társadalomkutató",
+      "mentions": [
+        {
+          "text": "Magyar Társadalomkutató",
+          "start": 655,
+          "end": 678,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A Fidesz–KDNP stabilan őrzi vezető pozícióját, a kormánypártokat az aktív szavazó pártválasztók 47 százaléka támogatja.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "a Fidesz–KDNP stabilan őrzi vezető pozícióját: a kormánypártokat az aktív szavazó pártválasztók 47 százaléka támogatja",
+          "start": 165,
+          "end": 286
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c2",
+      "text": "A Tisza Párt támogatottsága 39 százalékra mérséklődött.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "míg a Tisza Párt támogatottsága 39 százalékra mérséklődött",
+          "start": 287,
+          "end": 345
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c3",
+      "text": "A kiábrándult tiszások elsősorban a Magyar Kétfarkú Kutya Pártnál és a Mi Hazánknál találtak új politikai otthonra.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "A kiábrándult tiszások elsősorban a Magyar Kétfarkú Kutya Pártnál (4 százalék) és a Mi Hazánknál (6 százalék) találtak új politikai otthonra",
+          "start": 487,
+          "end": 632
+        }
+      ],
+      "confidence_llm": 0.93
+    },
+    {
+      "id": "c4",
+      "text": "A Demokratikus Koalíció már csak két százalékon áll.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "a párt már csak kettő százalékon áll",
+          "start": 651,
+          "end": 688
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "c5",
+      "text": "A kormánypártok stabilizálták választói bázisukat, amit a cikk a jóléti intézkedésekkel hoz összefüggésbe.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "A Magyar Társadalomkutató trendadatai alapján a Fidesz–KDNP stabilizálta választói bázisát, ami valószínűleg nem független a kormány jóléti intézkedéseitől",
+          "start": 647,
+          "end": 805
+        }
+      ],
+      "confidence_llm": 0.92
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n10",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint a Fidesz–KDNP 47 százalékos támogatottsággal vezet.",
+      "evidence": [
+        {
+          "text": "a Fidesz–KDNP stabilan őrzi vezető pozícióját: a kormánypártokat az aktív szavazó pártválasztók 47 százaléka támogatja",
+          "start": 165,
+          "end": 286
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n2",
+      "predicate_code": "OTHER",
+      "predicate_text": "TÁMOGATOTTSÁGA",
+      "object_node_id": "n10",
+      "object_literal": "39 százalék",
+      "object_literal_type": "PERCENT",
+      "relation_note": "A cikk szerint a Tisza Párt támogatottsága 39 százalék.",
+      "evidence": [
+        {
+          "text": "a Tisza Párt támogatottsága 39 százalékra mérséklődött",
+          "start": 287,
+          "end": 345
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r3",
+      "claim_id": "c3",
+      "subject_node_id": "n2",
+      "predicate_code": "OTHER",
+      "predicate_text": "VÁLASZTÓI_ÁRAMLÁS",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A szöveg szerint a tiszások egy része a Magyar Kétfarkú Kutya Párthoz ment át.",
+      "evidence": [
+        {
+          "text": "A kiábrándult tiszások elsősorban a Magyar Kétfarkú Kutya Pártnál (4 százalék) ... találtak új politikai otthonra",
+          "start": 487,
+          "end": 632
+        }
+      ],
+      "confidence_llm": 0.9
+    },
+    {
+      "id": "r4",
+      "claim_id": "c3",
+      "subject_node_id": "n2",
+      "predicate_code": "OTHER",
+      "predicate_text": "VÁLASZTÓI_ÁRAMLÁS",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A szöveg szerint a tiszások egy része a Mi Hazánknál talált új politikai otthonra.",
+      "evidence": [
+        {
+          "text": "A kiábrándult tiszások elsősorban ... a Mi Hazánknál (6 százalék) találtak új politikai otthonra",
+          "start": 487,
+          "end": 632
+        }
+      ],
+      "confidence_llm": 0.9
+    },
+    {
+      "id": "r5",
+      "claim_id": "c4",
+      "subject_node_id": "n5",
+      "predicate_code": "OTHER",
+      "predicate_text": "TÁMOGATOTTSÁGA",
+      "object_node_id": "n10",
+      "object_literal": "2 százalék",
+      "object_literal_type": "PERCENT",
+      "relation_note": "A cikk a DK-t két százalékos támogatottsággal írja le.",
+      "evidence": [
+        {
+          "text": "a párt már csak kettő százalékon áll",
+          "start": 651,
+          "end": 688
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r6",
+      "claim_id": "c5",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n10",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A szöveg összekapcsolja a Fidesz–KDNP bázisának stabilizálódását a kormány jóléti intézkedéseivel.",
+      "evidence": [
+        {
+          "text": "a Fidesz–KDNP stabilizálta választói bázisát, ami valószínűleg nem független a kormány jóléti intézkedéseitől",
+          "start": 691,
+          "end": 805
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "r7",
+      "claim_id": "c5",
+      "subject_node_id": "n10",
+      "predicate_code": "OTHER",
+      "predicate_text": "JELZI",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A Magyar Társadalomkutató trendadatai alapján a Fidesz–KDNP bázisa stabilnak maradt.",
+      "evidence": [
+        {
+          "text": "A Magyar Társadalomkutató trendadatai alapján a Fidesz–KDNP stabilizálta választói bázisát",
+          "start": 647,
+          "end": 742
+        }
+      ],
+      "confidence_llm": 0.9
+    }
+  ]
+}

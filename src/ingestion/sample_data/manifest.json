@@ -1,0 +1,44 @@
+[
+  {
+    "file": "article_1_telex_rss.html",
+    "source_key": "telex_rss",
+    "canonical_url": "https://telex.hu/belfold/2025/03/15/marcius-15-megemlekezesek-orban-viktor-magyar-peter-mi-hazank-mkkp",
+    "expected_ready": true
+  },
+  {
+    "file": "article_2_index_24ora_rss.html",
+    "source_key": "index_24ora_rss",
+    "canonical_url": "https://index.hu/kulfold/2026/04/03/afganisztan-foldrenges-aldozatok-serultek-katasztrofavedelem/",
+    "expected_ready": true
+  },
+  {
+    "file": "article_3_origo_publicapi.html",
+    "source_key": "origo_publicapi",
+    "canonical_url": "https://www.origo.hu/brand/ingatlanbazar/2024/05/vevot-keres-los-angeles-i-birtokara-a-duran-duran-alapitoja-john-taylor",
+    "expected_ready": true
+  },
+  {
+    "file": "article_4_site24_feed.html",
+    "source_key": "site24_feed",
+    "canonical_url": "https://24.hu/belfold/2026/04/03/valasztas-2026-roma-nemzetisegi-lista-regisztracio-nevjegyzek-gyanu/",
+    "expected_ready": true
+  },
+  {
+    "file": "article_5_magyarnemzet_feed.html",
+    "source_key": "magyarnemzet_feed",
+    "canonical_url": "https://magyarnemzet.hu/kulturnemzet/zene/zenes-tancos-kiallitas-es-viseletbemutato-a-magyar-nepviselet-napja-alkalmabol",
+    "expected_ready": true
+  },
+  {
+    "file": "non_article_gallery.html",
+    "source_key": "index_24ora_rss",
+    "canonical_url": "https://index.hu/belfold/2026/02/15/orszaggyulesi-galeria/galeria",
+    "expected_ready": false
+  },
+  {
+    "file": "non_article_liveblog.html",
+    "source_key": "telex_rss",
+    "canonical_url": "https://telex.hu/belfold/2026/02/15/elo",
+    "expected_ready": false
+  }
+]

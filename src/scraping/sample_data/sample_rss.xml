@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Minta Hírportál - Belföld</title>
+    <link>https://telex.hu/</link>
+    <description>Mintafeed a Köztudat RSS-feldolgozójához</description>
+    <item>
+      <title>Új parlamenti vita kezdődött az önkormányzati finanszírozásról</title>
+      <link>https://telex.hu/belfold/2026/02/18/parlamenti-vita-onkormanyzati-finanszirozas?utm_source=rss&amp;fbclid=abc123</link>
+      <guid>telex-2026-02-18-001</guid>
+      <pubDate>Wed, 18 Feb 2026 09:15:00 +0100</pubDate>
+      <description>A kormány és az ellenzéki frakciók eltérően értékelték a fővárosi és megyei kereteket.</description>
+    </item>
+    <item>
+      <title>Új parlamenti vita kezdődött az önkormányzati finanszírozásról (duplikátum)</title>
+      <link>https://telex.hu/belfold/2026/02/18/parlamenti-vita-onkormanyzati-finanszirozas</link>
+      <guid>telex-2026-02-18-001</guid>
+      <pubDate>Wed, 18 Feb 2026 09:15:00 +0100</pubDate>
+      <description>Duplikált elem a deduplikáció bemutatásához.</description>
+    </item>
+    <item>
+      <title>Uniós energetikai egyeztetést tartottak Brüsszelben &amp;aacute;ttekint&eacute;ssel</title>
+      <link>https://telex.hu/kulfold/2026/02/19/unios-energetikai-egyeztetes-brusszel</link>
+      <guid>telex-2026-02-19-002</guid>
+      <pubDate>Thu, 19 Feb 2026 14:30:00 +0100</pubDate>
+      <description>A tagállami miniszterek a gázellátási folyosók bővítéséről tárgyaltak.</description>
+    </item>
+  </channel>
+</rss>

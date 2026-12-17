@@ -1,0 +1,467 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Dobrev Klára",
+      "mentions": [
+        {
+          "text": "Dobrev Klára",
+          "start": 204,
+          "end": 217,
+          "mention_type": "name"
+        },
+        {
+          "text": "Dobrev Klára",
+          "start": 351,
+          "end": 364,
+          "mention_type": "name"
+        },
+        {
+          "text": "Dobrev Klára",
+          "start": 1575,
+          "end": 1588,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Tüttő Kata",
+      "mentions": [
+        {
+          "text": "Tüttő Kata",
+          "start": 219,
+          "end": 229,
+          "mention_type": "name"
+        },
+        {
+          "text": "Tüttő Kata",
+          "start": 366,
+          "end": 376,
+          "mention_type": "name"
+        },
+        {
+          "text": "Tüttő Kata",
+          "start": 2913,
+          "end": 2923,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n3",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán Viktor",
+      "mentions": [
+        {
+          "text": "Orbán Viktor",
+          "start": 82,
+          "end": 94,
+          "mention_type": "name"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 381,
+          "end": 393,
+          "mention_type": "name"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 734,
+          "end": 746,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n4",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 341,
+          "end": 353,
+          "mention_type": "name"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 758,
+          "end": 770,
+          "mention_type": "name"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 2464,
+          "end": 2476,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Demokratikus Koalíció–MSZP–Párbeszéd-Zöldek",
+      "mentions": [
+        {
+          "text": "baloldali ellenzéki összefogás (Demokratikus Koalíció–MSZP–Párbeszéd-Zöldek)",
+          "start": 162,
+          "end": 237,
+          "mention_type": "name"
+        },
+        {
+          "text": "a baloldalon létrejött szövetség",
+          "start": 640,
+          "end": 672,
+          "mention_type": "description"
+        },
+        {
+          "text": "szövetségünk",
+          "start": 1112,
+          "end": 1124,
+          "mention_type": "description"
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "n6",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Fidesz",
+      "mentions": [
+        {
+          "text": "Fidesz",
+          "start": 435,
+          "end": 441,
+          "mention_type": "name"
+        },
+        {
+          "text": "Fideszt",
+          "start": 648,
+          "end": 656,
+          "mention_type": "name"
+        },
+        {
+          "text": "Fidesz",
+          "start": 1193,
+          "end": 1199,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 908,
+          "end": 918,
+          "mention_type": "name"
+        },
+        {
+          "text": "Tisza Pártja",
+          "start": 2516,
+          "end": 2528,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Európai Unió",
+      "mentions": [
+        {
+          "text": "Európai Unió",
+          "start": 1444,
+          "end": 1456,
+          "mention_type": "name"
+        },
+        {
+          "text": "Európai Uniónak",
+          "start": 1630,
+          "end": 1645,
+          "mention_type": "name"
+        },
+        {
+          "text": "az Európai Unió",
+          "start": 1839,
+          "end": 1854,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n9",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Gyurcsány Ferenc",
+      "mentions": [
+        {
+          "text": "Gyurcsány Ferenc",
+          "start": 1050,
+          "end": 1066,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.93
+    },
+    {
+      "id": "n10",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Kunhalmi Ágnes",
+      "mentions": [
+        {
+          "text": "Kunhalmi Ágnes",
+          "start": 2783,
+          "end": 2797,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "n11",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "MSZP",
+      "mentions": [
+        {
+          "text": "MSZP",
+          "start": 120,
+          "end": 124,
+          "mention_type": "name"
+        },
+        {
+          "text": "MSZP",
+          "start": 251,
+          "end": 255,
+          "mention_type": "name"
+        },
+        {
+          "text": "MSZP",
+          "start": 1370,
+          "end": 1374,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n12",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Párbeszéd – Zöldek",
+      "mentions": [
+        {
+          "text": "Párbeszéd-Zöldek",
+          "start": 128,
+          "end": 144,
+          "mention_type": "name"
+        },
+        {
+          "text": "Párbeszéd – Zöldek",
+          "start": 2861,
+          "end": 2879,
+          "mention_type": "name"
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Orbán Viktor rendszerét csak koalícióval lehet lebontani.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Orbán Viktor rendszerét csak koalícióval lehet lebontani",
+          "start": 178,
+          "end": 235
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c2",
+      "text": "A baloldalon létrejött szövetség képes lebontani Orbán Viktor rendszerét.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "a baloldalon létrejött szövetség képes erre",
+          "start": 213,
+          "end": 258
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c3",
+      "text": "Az együttműködés lehetőségét mindig nyitva kell hagyni.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Az együttműködés lehetőségét mindig nyitva kell hagyni",
+          "start": 1217,
+          "end": 1271
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c4",
+      "text": "Az EU következő éveiben erősebb Európára és közös európai hadseregre, biztonságpolitikára, hírszerzésre és külpolitikára van szükség.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Erősebbnek kell lennie az Európai Uniónak",
+          "start": 1509,
+          "end": 1549
+        },
+        {
+          "text": "közös európai hadseregre, biztonságpolitikára, hírszerzésre és külpolitikára van szükség",
+          "start": 1722,
+          "end": 1810
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "c5",
+      "text": "A DK szerint több női politikusra és női vezetőre van szükség a közéletben.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Tenni kell azért, hogy több nő legyen a közéletben",
+          "start": 3099,
+          "end": 3148
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "CALLS_FOR",
+      "predicate_text": "",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Dobrev Klára az Orbán-rendszer lebontását koalíciós együttműködéshez köti.",
+      "evidence": [
+        {
+          "text": "Orbán Viktor rendszerét csak koalícióval lehet lebontani",
+          "start": 178,
+          "end": 235
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n5",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A baloldali összefogást a cikk szerint olyan szövetségként mutatják be, amely képes Orbán Viktor rendszerének lebontására.",
+      "evidence": [
+        {
+          "text": "a baloldalon létrejött szövetség képes erre",
+          "start": 213,
+          "end": 258
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r3",
+      "claim_id": "c3",
+      "subject_node_id": "n1",
+      "predicate_code": "CALLS_FOR",
+      "predicate_text": "",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Dobrev Klára szerint az ellenzéki oldalon az együttműködés lehetőségét nyitva kell hagyni.",
+      "evidence": [
+        {
+          "text": "Az együttműködés lehetőségét mindig nyitva kell hagyni",
+          "start": 1217,
+          "end": 1271
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r4",
+      "claim_id": "c4",
+      "subject_node_id": "n1",
+      "predicate_code": "CALLS_FOR",
+      "predicate_text": "",
+      "object_node_id": "n8",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Dobrev Klára erősebb Európát, valamint közös európai katonai és biztonsági kapacitásokat sürget.",
+      "evidence": [
+        {
+          "text": "Erősebbnek kell lennie az Európai Uniónak",
+          "start": 1509,
+          "end": 1549
+        },
+        {
+          "text": "közös európai hadseregre, biztonságpolitikára, hírszerzésre és külpolitikára van szükség",
+          "start": 1722,
+          "end": 1810
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r5",
+      "claim_id": "c5",
+      "subject_node_id": "n1",
+      "predicate_code": "CALLS_FOR",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "több nő a közéletben",
+      "object_literal_type": "concept",
+      "relation_note": "Dobrev Klára a női részvétel növelését fontosnak tartja a politikában és a közéletben.",
+      "evidence": [
+        {
+          "text": "Tenni kell azért, hogy több nő legyen a közéletben",
+          "start": 3099,
+          "end": 3148
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ]
+}

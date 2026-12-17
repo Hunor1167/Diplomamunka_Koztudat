@@ -1,0 +1,10 @@
+includes:
+  - sources_mediaworks.yaml
+  - sources_rss.yaml
+  - sources_netmedia_xml.yaml
+  - sources_feed_endpoints.yaml
+  - sources_regional_rss.yaml
+  - sources_rtl_gateway.yaml
+  - sources_listing_scrape.yaml
+
+sources: []

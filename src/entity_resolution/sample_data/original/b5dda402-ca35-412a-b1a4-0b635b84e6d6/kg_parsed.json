@@ -1,0 +1,512 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Gyurcsány Ferenc",
+      "mentions": [
+        {
+          "text": "Gyurcsány Ferenc",
+          "start": 38,
+          "end": 54,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Gyurcsánnyal",
+          "start": 906,
+          "end": 918,
+          "mention_type": "coref"
+        },
+        {
+          "text": "Gyurcsány",
+          "start": 1227,
+          "end": 1236,
+          "mention_type": "short"
+        },
+        {
+          "text": "a volt miniszterelnök",
+          "start": 1890,
+          "end": 1911,
+          "mention_type": "descriptive"
+        },
+        {
+          "text": "Gyurcsány nélkül",
+          "start": 2693,
+          "end": 2708,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Dobrev Klára",
+      "mentions": [
+        {
+          "text": "Dobrev Klára",
+          "start": 17,
+          "end": 29,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Dobrev",
+          "start": 765,
+          "end": 771,
+          "mention_type": "short"
+        },
+        {
+          "text": "Dobrev Klárával",
+          "start": 3588,
+          "end": 3603,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n3",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Molnár Csaba",
+      "mentions": [
+        {
+          "text": "Molnár Csaba",
+          "start": 833,
+          "end": 845,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Molnár",
+          "start": 1497,
+          "end": 1503,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Demokratikus Koalíció",
+      "mentions": [
+        {
+          "text": "Demokratikus Koalíció",
+          "start": 120,
+          "end": 141,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "DK",
+          "start": 157,
+          "end": 159,
+          "mention_type": "short"
+        },
+        {
+          "text": "a DK-nál",
+          "start": 223,
+          "end": 231,
+          "mention_type": "short"
+        },
+        {
+          "text": "a párt",
+          "start": 1034,
+          "end": 1039,
+          "mention_type": "descriptive"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n5",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 1552,
+          "end": 1564,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar",
+          "start": 3607,
+          "end": 3613,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n6",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán Viktor",
+      "mentions": [
+        {
+          "text": "Orbán Viktor",
+          "start": 1592,
+          "end": 1604,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán Viktor nélkül",
+          "start": 2868,
+          "end": 2886,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Fidesz",
+      "mentions": [
+        {
+          "text": "Fidesz",
+          "start": 1908,
+          "end": 1914,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "a Fidesz",
+          "start": 3180,
+          "end": 3188,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 1629,
+          "end": 1639,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Tisza",
+          "start": 2262,
+          "end": 2267,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n9",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Mi Hazánk",
+      "mentions": [
+        {
+          "text": "Mi Hazánk",
+          "start": 1943,
+          "end": 1952,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n10",
+      "node_type": "EVENT",
+      "node_subtype": "",
+      "canonical_name": "2026-os országgyűlési választás",
+      "mentions": [
+        {
+          "text": "2026-os választási kampányra",
+          "start": 258,
+          "end": 286,
+          "mention_type": "event"
+        },
+        {
+          "text": "2026-os országgyűlési választásig",
+          "start": 1145,
+          "end": 1178,
+          "mention_type": "event"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n11",
+      "node_type": "EVENT",
+      "node_subtype": "",
+      "canonical_name": "2024-es EP-választás",
+      "mentions": [
+        {
+          "text": "2024. június 9-én",
+          "start": 71,
+          "end": 87,
+          "mention_type": "event"
+        },
+        {
+          "text": "2024-es EP-választáson",
+          "start": 1466,
+          "end": 1488,
+          "mention_type": "event"
+        }
+      ],
+      "confidence_llm": 0.95
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A DK új korszakot akar nyitni Gyurcsány Ferenc és Dobrev Klára vezetésével.",
+      "speaker_node_id": "n3",
+      "evidence": [
+        {
+          "text": "Gyurcsány Ferenc, és Dobrev Klára vezetésével megpróbálnak új korszakot nyitni",
+          "start": 164,
+          "end": 239
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c2",
+      "text": "Molnár Csaba szerint Gyurcsány Ferenc saját döntésből vonul vissza, és nem volt rá nyomás a pártban.",
+      "speaker_node_id": "n3",
+      "evidence": [
+        {
+          "text": "Gyurcsány saját maga döntött a visszavonulás mellett, és szó sincs arról, hogy a pártban bárki nyomás alá helyezte volna",
+          "start": 833,
+          "end": 953
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c3",
+      "text": "A DK azt reméli, hogy Dobrev Klára megerősödésével a gyurcsányozás és a Mini Feri-kampányok eltűnnek vagy gyengülnek.",
+      "speaker_node_id": "n3",
+      "evidence": [
+        {
+          "text": "a gyurcsányozás várhatóan nem szűnik meg teljesen",
+          "start": 2022,
+          "end": 2070
+        },
+        {
+          "text": "a jövőben ugyanígy eltűnnek a Mini Feri-kampányok is",
+          "start": 2208,
+          "end": 2258
+        }
+      ],
+      "confidence_llm": 0.9
+    },
+    {
+      "id": "c4",
+      "text": "A DK 2026-ban önálló jelöltekkel és saját listával indul, és a parlamentbe jutást tartja minimális célnak.",
+      "speaker_node_id": "n3",
+      "evidence": [
+        {
+          "text": "minden 106 választókerületben önálló jelölttel, saját listával indulnak",
+          "start": 4017,
+          "end": 4088
+        },
+        {
+          "text": "a minimálisan elvárható céljuk az, hogy bejussanak a parlamentbe",
+          "start": 4089,
+          "end": 4153
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c5",
+      "text": "Molnár Csaba szerint nincs olyan forgatókönyv, hogy a DK nélkül legyen kormányváltás.",
+      "speaker_node_id": "n3",
+      "evidence": [
+        {
+          "text": "Nincs olyan forgatókönyv a fejünkben, hogy a DK nélkül kormányváltás lehetne Magyarországon",
+          "start": 4315,
+          "end": 4407
+        }
+      ],
+      "confidence_llm": 0.96
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n4",
+      "predicate_code": "LEADS",
+      "predicate_text": "",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint a DK új korszakot nyitna Gyurcsány Ferenc és Dobrev Klára vezetésével.",
+      "evidence": [
+        {
+          "text": "Gyurcsány Ferenc, és Dobrev Klára vezetésével megpróbálnak új korszakot nyitni",
+          "start": 164,
+          "end": 239
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r2",
+      "claim_id": "c1",
+      "subject_node_id": "n4",
+      "predicate_code": "LEADS",
+      "predicate_text": "",
+      "object_node_id": "n2",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A DK vezetési szerepet tulajdonít Dobrev Klárának az új korszakban.",
+      "evidence": [
+        {
+          "text": "Dobrev Klára vezetésével megpróbálnak új korszakot nyitni",
+          "start": 214,
+          "end": 239
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r3",
+      "claim_id": "c2",
+      "subject_node_id": "n1",
+      "predicate_code": "RESIGNS_FROM",
+      "predicate_text": "",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc visszavonul a párt nyilvános szerepéből; a cikk ezt a DK döntéseként és Gyurcsány saját döntéseként is leírja.",
+      "evidence": [
+        {
+          "text": "Gyurcsány saját maga döntött a visszavonulás mellett",
+          "start": 833,
+          "end": 886
+        },
+        {
+          "text": "gyurcsány Ferencet ... elzárták a nyilvánosság elől",
+          "start": 1227,
+          "end": 1321
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r4",
+      "claim_id": "c2",
+      "subject_node_id": "n3",
+      "predicate_code": "ANNOUNCES",
+      "predicate_text": "",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Molnár Csaba a cikk szerint tagadta a külső nyomásról szóló feltételezést és a visszavonulást magyarázta.",
+      "evidence": [
+        {
+          "text": "Molnár Csaba ... azt mondta, hogy szerintük a volt miniszterelnök többé nem közszereplő",
+          "start": 1289,
+          "end": 1374
+        }
+      ],
+      "confidence_llm": 0.84
+    },
+    {
+      "id": "r5",
+      "claim_id": "c3",
+      "subject_node_id": "n4",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n2",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A DK abban bízik, hogy Dobrev Klára alkalmasabb lesz a baloldali szavazók megszólítására Gyurcsány nélkül.",
+      "evidence": [
+        {
+          "text": "a pártnak muszáj nyitnia szélesebb rétegek irányába is",
+          "start": 2743,
+          "end": 2796
+        },
+        {
+          "text": "Dobrev Klárával sokkal több embert tudnak megszólítani a baloldalon",
+          "start": 2858,
+          "end": 2924
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r6",
+      "claim_id": "c4",
+      "subject_node_id": "n4",
+      "predicate_code": "PARTICIPATES_IN",
+      "predicate_text": "",
+      "object_node_id": "n10",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A DK a következő országgyűlési választásra készül önálló indulással.",
+      "evidence": [
+        {
+          "text": "a kampány előtt pedig most van még lehetőség változtatni",
+          "start": 1070,
+          "end": 1123
+        },
+        {
+          "text": "2026-os országgyűlési választásig",
+          "start": 1145,
+          "end": 1178
+        }
+      ],
+      "confidence_llm": 0.86
+    },
+    {
+      "id": "r7",
+      "claim_id": "c4",
+      "subject_node_id": "n4",
+      "predicate_code": "OTHER",
+      "predicate_text": "indul saját listával és önálló jelöltekkel",
+      "object_node_id": "n10",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A DK azt ígéri, hogy 106 körzetben önálló jelölttel és saját listával indul.",
+      "evidence": [
+        {
+          "text": "minden 106 választókerületben önálló jelölttel, saját listával indulnak",
+          "start": 4017,
+          "end": 4088
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r8",
+      "claim_id": "c5",
+      "subject_node_id": "n4",
+      "predicate_code": "COOPERATES_WITH",
+      "predicate_text": "",
+      "object_node_id": "n8",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint a DK koalíciós partnerként képzeli el a Tisza Pártot a kormányzásban.",
+      "evidence": [
+        {
+          "text": "a Tisza Párt koalíciós partnereként részt vennének a kormányzásban is",
+          "start": 4227,
+          "end": 4295
+        }
+      ],
+      "confidence_llm": 0.86
+    }
+  ]
+}

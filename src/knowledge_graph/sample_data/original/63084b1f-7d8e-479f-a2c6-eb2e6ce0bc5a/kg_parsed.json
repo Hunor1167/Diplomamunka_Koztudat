@@ -1,0 +1,375 @@
+{
+  "warnings": [
+    "A cikk szövege több helyen sérült/hiányos (hiányzó szavak, csonka mondatok), ezért csak az explicit és egyértelmű állításokat vontam be.",
+    "A 'budai úrigyerekek a ' és hasonló töredékek miatt néhány név/címke csak részben rekonstruálható; ezekből csak a biztosan azonosítható entitásokat vettem fel."
+  ],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 0,
+          "end": 13,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "az ellenzéki pártelnök",
+          "start": 849,
+          "end": 872,
+          "mention_type": "descriptor"
+        },
+        {
+          "text": "a Tisza Párt első embere",
+          "start": 1041,
+          "end": 1065,
+          "mention_type": "descriptor"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán Viktor",
+      "mentions": [
+        {
+          "text": "Orbán Viktor",
+          "start": 53,
+          "end": 65,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "a kormányfő",
+          "start": 97,
+          "end": 108,
+          "mention_type": "descriptor"
+        },
+        {
+          "text": "Orbán",
+          "start": 496,
+          "end": 501,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n3",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Dán miniszter",
+      "mentions": [
+        {
+          "text": "Dán miniszter",
+          "start": 300,
+          "end": 313,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.84
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 831,
+          "end": 841,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "a tiszások",
+          "start": 472,
+          "end": 482,
+          "mention_type": "descriptor"
+        },
+        {
+          "text": "a Tisza",
+          "start": 1127,
+          "end": 1134,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Brüsszel",
+      "mentions": [
+        {
+          "text": "Brüsszel",
+          "start": 214,
+          "end": 222,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Brüsszel gyártotta le",
+          "start": 223,
+          "end": 244,
+          "mention_type": "descriptor"
+        }
+      ],
+      "confidence_llm": 0.81
+    },
+    {
+      "id": "n6",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "EU",
+      "mentions": [
+        {
+          "text": "EU",
+          "start": 629,
+          "end": 631,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "az EU",
+          "start": 221,
+          "end": 226,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.9
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Orbán-kormány",
+      "mentions": [
+        {
+          "text": "Orbán-kormánynak",
+          "start": 341,
+          "end": 357,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "az Orbán-kormánynak",
+          "start": 334,
+          "end": 353,
+          "mention_type": "descriptor"
+        },
+        {
+          "text": "a kormány",
+          "start": 758,
+          "end": 767,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.88
+    },
+    {
+      "id": "n8",
+      "node_type": "LOCATION",
+      "node_subtype": "",
+      "canonical_name": "Magyarország",
+      "mentions": [
+        {
+          "text": "Magyarországon",
+          "start": 1262,
+          "end": 1276,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n9",
+      "node_type": "LOCATION",
+      "node_subtype": "",
+      "canonical_name": "alföldi gazdák",
+      "mentions": [
+        {
+          "text": "az alföldi gazdákat",
+          "start": 1225,
+          "end": 1244,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.72
+    },
+    {
+      "id": "n10",
+      "node_type": "EVENT",
+      "node_subtype": "",
+      "canonical_name": "évszázad aszálya 2022-ben",
+      "mentions": [
+        {
+          "text": "2022-ben az évszázad aszálya",
+          "start": 1109,
+          "end": 1137,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.93
+    },
+    {
+      "id": "n11",
+      "node_type": "EVENT",
+      "node_subtype": "",
+      "canonical_name": "idei aszály",
+      "mentions": [
+        {
+          "text": "az idei aszály",
+          "start": 1178,
+          "end": 1192,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.9
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Magyar Péter bírálta Orbán Viktor kijelentéseit.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Facebook-oldalán reagált",
+          "start": 20,
+          "end": 44
+        },
+        {
+          "text": "„Egészen szánalmas, ahogy Orbán budai úrigyerekezik a propagandarádiójában”",
+          "start": 489,
+          "end": 566
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "c2",
+      "text": "Magyar Péter szerint a vízgazdálkodás fejlesztésében az Orbán-kormány 15 év alatt nem tett érdemi lépéseket.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Orbánék 15 éve ígérgetnek, de semmit nem tettek a vízgazdálkodás fejlesztéséért.",
+          "start": 913,
+          "end": 995
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c3",
+      "text": "Magyar Péter szerint a kormány az uniós fejlesztési pénzek mellett a vizet is ellopja az oligarcháknak.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Ha tehetik, az uniós fejlesztési pénzek mellett a vizet is ellopják az oligarcháik.",
+          "start": 996,
+          "end": 1079
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "c4",
+      "text": "Orbán Viktor szerint a klímaváltozás miatt az aszállyal foglalkozni kell, és meg kell védeni az alföldi gazdákat.",
+      "speaker_node_id": "n2",
+      "evidence": [
+        {
+          "text": "A kormányfő szerint a klímaváltozás miatt az aszállyal foglalkozni kell, meg kell védeni az alföldi gazdákat.",
+          "start": 1211,
+          "end": 1324
+        }
+      ],
+      "confidence_llm": 0.96
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n2",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "",
+      "evidence": [
+        {
+          "text": "Magyar Péter reagált Orbán Viktor kijelentésére",
+          "start": 0,
+          "end": 46
+        },
+        {
+          "text": "„Egészen szánalmas, ahogy Orbán budai úrigyerekezik a propagandarádiójában”",
+          "start": 489,
+          "end": 566
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n7",
+      "predicate_code": "REJECTS",
+      "predicate_text": "",
+      "object_node_id": "n10",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Magyar Péter azt állítja, hogy a kormány 15 éve nem tett semmit a vízgazdálkodás fejlesztéséért, miközben ezt csak ígérgette.",
+      "evidence": [
+        {
+          "text": "Orbánék 15 éve ígérgetnek, de semmit nem tettek a vízgazdálkodás fejlesztéséért.",
+          "start": 913,
+          "end": 995
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "r3",
+      "claim_id": "c3",
+      "subject_node_id": "n7",
+      "predicate_code": "ACCUSES",
+      "predicate_text": "",
+      "object_node_id": "n7",
+      "object_literal": "a vizet is ellopják az oligarcháik",
+      "object_literal_type": "text",
+      "relation_note": "Magyar Péter korrupcióval és a víz elvételével vádolja a kormányt.",
+      "evidence": [
+        {
+          "text": "Ha tehetik, az uniós fejlesztési pénzek mellett a vizet is ellopják az oligarcháik.",
+          "start": 996,
+          "end": 1079
+        }
+      ],
+      "confidence_llm": 0.89
+    },
+    {
+      "id": "r4",
+      "claim_id": "c4",
+      "subject_node_id": "n2",
+      "predicate_code": "CALLS_FOR",
+      "predicate_text": "",
+      "object_node_id": "n11",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Orbán Viktor a klímaváltozás miatt az aszállyal való foglalkozást és az alföldi gazdák védelmét sürgette.",
+      "evidence": [
+        {
+          "text": "a klímaváltozás miatt az aszállyal foglalkozni kell, meg kell védeni az alföldi gazdákat",
+          "start": 1211,
+          "end": 1299
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ]
+}

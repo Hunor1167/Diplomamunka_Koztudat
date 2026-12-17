@@ -1,0 +1,43 @@
+sources:
+  - source_key: "portfolio_all_xml"
+    display_name: "Portfolio (all)"
+    source_type: "rss"
+    parser_profile: "netmedia_xml"
+    feed_url: "https://www.portfolio.hu/rss/all.xml"
+    article_url_exclude_patterns:
+      - "^https?://(?:www\\.)?portfolio\\.hu/.*/percrol-percre(?:/|$)"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "portfolio_global_xml"
+    display_name: "Portfolio (global)"
+    source_type: "rss"
+    parser_profile: "netmedia_xml"
+    feed_url: "https://www.portfolio.hu/rss/global.xml"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled duplicate of portfolio_all_xml; tracked only as backup and excluded from solved coverage counts."
+
+  - source_key: "penzcentrum_all_xml"
+    display_name: "Penzcentrum"
+    source_type: "rss"
+    parser_profile: "netmedia_xml"
+    feed_url: "https://www.penzcentrum.hu/rss/all.xml"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "agrarszektor_rss"
+    display_name: "Agrarszektor"
+    source_type: "rss"
+    parser_profile: "netmedia_xml"
+    feed_url: "https://www.agrarszektor.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "economx_xml"
+    display_name: "Economx"
+    source_type: "rss"
+    parser_profile: "netmedia_xml"
+    feed_url: "https://www.economx.hu/feed/mindencikk.xml"
+    enabled: true
+    poll_interval_sec: 600

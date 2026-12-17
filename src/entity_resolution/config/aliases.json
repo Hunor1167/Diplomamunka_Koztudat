@@ -1,0 +1,28 @@
+{
+  "version": "pilot-aliases-1",
+  "note": "Prototype seed rules, not human-evaluated ground truth. Short surnames and initials require article-local context. Mention surfaces never become unrestricted global aliases.",
+  "groups": [
+    {"type":"PERSON","name":"Magyar Péter","aliases":["Magyar Peter"]},
+    {"type":"PERSON","name":"Orbán Viktor","aliases":["Orban Viktor"]},
+    {"type":"PERSON","name":"Gyurcsány Ferenc","aliases":[]},
+    {"type":"PERSON","name":"Dobrev Klára","aliases":[]},
+    {"type":"PERSON","name":"Volodimir Zelenszkij","aliases":["Volodimir Zelenszkij ukrán elnök","Volodimir Zelenszkij ukrán államfő","Volodimir Zelenszkij elnök","Volodymyr Zelensky","Volodymyr Zelenskyy","Vlagyimir Zelenszki"]},
+    {"type":"PERSON","name":"Ursula von der Leyen","aliases":["Ursula Von der Leyen"]},
+    {"type":"PERSON","name":"Márki-Zay Péter","aliases":["Márky-Zay Péter"]},
+    {"type":"PERSON","name":"JD Vance","aliases":["JD. Vance","J. D. Vance"]},
+    {"type":"PERSON","name":"Ruszin-Szendi Romulusz","aliases":["Ruszin-Szendi Romulusz vezérőrnagy"]},
+    {"type":"PERSON","name":"Vitézy Dávid","aliases":["Vitézy Dávid László"]},
+    {"type":"ORGANIZATION","name":"Tisza Párt","aliases":["Tisza","TISZA","TISZA Párt","Tisza pártja","Tisza-part"]},
+    {"type":"ORGANIZATION","name":"Demokratikus Koalíció","aliases":["DK"]},
+    {"type":"ORGANIZATION","name":"Mi Hazánk","aliases":["Mi Hazánk Mozgalom"]},
+    {"type":"ORGANIZATION","name":"Magyar Kétfarkú Kutya Párt","aliases":["MKKP","Kétfarkú Kutya Párt","Kétfarkú Kutyapárt","Magyar Kétfarkú Kutyapárt","Kutyapárt"]},
+    {"type":"ORGANIZATION","name":"Fidesz-KDNP","aliases":["Fidesz–KDNP","Fidesz KDNP","Fidesz—KDNP"]},
+    {"type":"ORGANIZATION","name":"Európai Unió","aliases":["EU","European Union"]},
+    {"type":"ORGANIZATION","name":"Európai Bizottság","aliases":["European Commission"]},
+    {"type":"ORGANIZATION","name":"Európai Parlament","aliases":["European Parliament"]},
+    {"type":"ORGANIZATION","name":"Európai Néppárt","aliases":["EPP"]},
+    {"type":"ORGANIZATION","name":"Momentum","aliases":["Momentum Mozgalom"]},
+    {"type":"ORGANIZATION","name":"Párbeszéd","aliases":["Párbeszéd – Zöldek","Párbeszéd-Zöldek"]},
+    {"type":"ORGANIZATION","name":"LMP","aliases":["LMP – Magyarország Zöld Pártja","Lehet Más a Politika"]}
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "chatcmpl-DTJ7PHY0iwVPp2VYgkfSGPDfj1AJG",
+  "object": "chat.completion",
+  "created": 1775877375,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "4",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": {
+        "content": [
+          {
+            "token": "4",
+            "logprob": -0.38719940185546875,
+            "bytes": [
+              52
+            ],
+            "top_logprobs": [
+              {
+                "token": "4",
+                "logprob": -0.38719940185546875,
+                "bytes": [
+                  52
+                ]
+              },
+              {
+                "token": "3",
+                "logprob": -1.1371994018554688,
+                "bytes": [
+                  51
+                ]
+              },
+              {
+                "token": "2",
+                "logprob": -8.137199401855469,
+                "bytes": [
+                  50
+                ]
+              },
+              {
+                "token": "5",
+                "logprob": -13.012199401855469,
+                "bytes": [
+                  53
+                ]
+              },
+              {
+                "token": "۴",
+                "logprob": -14.512199401855469,
+                "bytes": [
+                  219,
+                  180
+                ]
+              }
+            ]
+          }
+        ],
+        "refusal": null
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2923,
+    "completion_tokens": 4,
+    "total_tokens": 2927,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

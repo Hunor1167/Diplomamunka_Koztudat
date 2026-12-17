@@ -1,0 +1,238 @@
+sources:
+  - source_key: "mandiner_publicapi"
+    display_name: "Mandiner (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://mandiner.hu/publicapi/hu/rss/mandiner/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "origo_publicapi"
+    display_name: "Origo (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.origo.hu/publicapi/hu/rss/origo/articles"
+    article_url_exclude_patterns:
+      - "^https?://(?:www\\.)?origo\\.hu/keresztrejtveny(?:/|$)"
+      - "^https?://(?:www\\.)?origo\\.hu/foto(?:/|$)"
+      - "^https?://(?:www\\.)?origo\\.hu/foto-galeria(?:/|$)"
+      - "^https?://(?:www\\.)?origo\\.hu/.*/percrol-percre(?:/|$)"
+      - "^https?://(?:www\\.)?origo\\.hu/.*/elo-kozvetites(?:/|$)"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "bors_publicapi"
+    display_name: "Bors (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.borsonline.hu/publicapi/hu/rss/bors/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "metropol_publicapi"
+    display_name: "Metropol (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://metropol.hu/publicapi/hu/rss/metropol/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "ripost_publicapi"
+    display_name: "Ripost (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://ripost.hu/publicapi/hu/rss/ripost/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szon_publicapi"
+    display_name: "SZON (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.szon.hu/publicapi/hu/rss/szon/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "baon_publicapi"
+    display_name: "BAON (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.baon.hu/publicapi/hu/rss/baon/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "bama_publicapi"
+    display_name: "BAMA (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.bama.hu/publicapi/hu/rss/bama/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "beol_publicapi"
+    display_name: "BEOL (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.beol.hu/publicapi/hu/rss/beol/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "boon_publicapi"
+    display_name: "BOON (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.boon.hu/publicapi/hu/rss/boon/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "duol_publicapi"
+    display_name: "DUOL (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.duol.hu/publicapi/hu/rss/duol/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "feol_publicapi"
+    display_name: "FEOL (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.feol.hu/publicapi/hu/rss/feol/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "haon_publicapi"
+    display_name: "HAON (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.haon.hu/publicapi/hu/rss/haon/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "heol_publicapi"
+    display_name: "HEOL (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.heol.hu/publicapi/hu/rss/heol/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "kemma_publicapi"
+    display_name: "KEMMA (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.kemma.hu/publicapi/hu/rss/kemma/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "nool_publicapi"
+    display_name: "NOOL (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.nool.hu/publicapi/hu/rss/nool/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "sonline_publicapi"
+    display_name: "SONLINE (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.sonline.hu/publicapi/hu/rss/sonline/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szoljon_publicapi"
+    display_name: "SZOLJON (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.szoljon.hu/publicapi/hu/rss/szoljon/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "teol_publicapi"
+    display_name: "TEOL (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.teol.hu/publicapi/hu/rss/teol/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "vaol_publicapi"
+    display_name: "VAOL (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.vaol.hu/publicapi/hu/rss/vaol/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "veol_publicapi"
+    display_name: "VEOL (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.veol.hu/publicapi/hu/rss/veol/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "zaol_publicapi"
+    display_name: "ZAOL (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.zaol.hu/publicapi/hu/rss/zaol/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "delmagyar_publicapi"
+    display_name: "Delmagyar (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.delmagyar.hu/publicapi/hu/rss/delmagyar/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "kisalfold_publicapi"
+    display_name: "Kisalfold (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.kisalfold.hu/publicapi/hu/rss/kisalfold/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szegedma_publicapi"
+    display_name: "SzegedMA (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://szegedma.hu/publicapi/hu/rss/szegedma/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "mindmegette_publicapi"
+    display_name: "Mindmegette (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.mindmegette.hu/publicapi/hu/rss/mindmegette/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szabadfold_publicapi"
+    display_name: "Szabad Fold (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.szabadfold.hu/publicapi/hu/rss/szabadfold/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "life_publicapi"
+    display_name: "Life (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://www.life.hu/publicapi/hu/rss/life/articles"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "she_publicapi"
+    display_name: "SHE (PublicAPI)"
+    source_type: "rss"
+    parser_profile: "mediaworks_publicapi"
+    feed_url: "https://she.life.hu/publicapi/hu/rss/she/articles"
+    enabled: true
+    poll_interval_sec: 600

@@ -1,0 +1,85 @@
+{
+  "id": "chatcmpl-DTJ7nOsi1RRAIrw081QuQNpfWXC0z",
+  "object": "chat.completion",
+  "created": 1775877399,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "4",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": {
+        "content": [
+          {
+            "token": "4",
+            "logprob": -0.0790252685546875,
+            "bytes": [
+              52
+            ],
+            "top_logprobs": [
+              {
+                "token": "4",
+                "logprob": -0.0790252685546875,
+                "bytes": [
+                  52
+                ]
+              },
+              {
+                "token": "3",
+                "logprob": -2.5790252685546875,
+                "bytes": [
+                  51
+                ]
+              },
+              {
+                "token": "2",
+                "logprob": -9.329025268554688,
+                "bytes": [
+                  50
+                ]
+              },
+              {
+                "token": "5",
+                "logprob": -11.579025268554688,
+                "bytes": [
+                  53
+                ]
+              },
+              {
+                "token": "۴",
+                "logprob": -15.329025268554688,
+                "bytes": [
+                  219,
+                  180
+                ]
+              }
+            ]
+          }
+        ],
+        "refusal": null
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1077,
+    "completion_tokens": 4,
+    "total_tokens": 1081,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

@@ -1,0 +1,339 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "political_party",
+      "canonical_name": "Fidesz-KDNP",
+      "mentions": [
+        {
+          "text": "Fidesz-KDNP",
+          "start": 266,
+          "end": 277,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Fidesz-KDNP",
+          "start": 364,
+          "end": 375,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "political_party",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 389,
+          "end": 399,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Tisza Párt",
+          "start": 915,
+          "end": 925,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "political_party",
+      "canonical_name": "DK-MSZP-P koalíciója",
+      "mentions": [
+        {
+          "text": "DK-MSZP-P koalíciója",
+          "start": 431,
+          "end": 451,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "political_party",
+      "canonical_name": "Mi Hazánk Mozgalom",
+      "mentions": [
+        {
+          "text": "Mi Hazánk Mozgalom",
+          "start": 621,
+          "end": 639,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "political_party",
+      "canonical_name": "Kétfarkú Kutya Párt",
+      "mentions": [
+        {
+          "text": "Kétfarkú Kutya Pártnak",
+          "start": 742,
+          "end": 764,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n6",
+      "node_type": "PERSON",
+      "node_subtype": "politician",
+      "canonical_name": "Orbán Viktor",
+      "mentions": [
+        {
+          "text": "Orbán Viktort",
+          "start": 525,
+          "end": 538,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 661,
+          "end": 674,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n7",
+      "node_type": "PERSON",
+      "node_subtype": "politician",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 402,
+          "end": 414,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar Pétert",
+          "start": 540,
+          "end": 553,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n8",
+      "node_type": "PERSON",
+      "node_subtype": "politician",
+      "canonical_name": "Dobrev Klára",
+      "mentions": [
+        {
+          "text": "Dobrev Klárát",
+          "start": 683,
+          "end": 696,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n9",
+      "node_type": "PERSON",
+      "node_subtype": "politician",
+      "canonical_name": "Toroczkai László",
+      "mentions": [
+        {
+          "text": "Toroczkai Lászlóban",
+          "start": 849,
+          "end": 868,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n10",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "media_outlet",
+      "canonical_name": "ATV.hu",
+      "mentions": [
+        {
+          "text": "ATV.hu",
+          "start": 62,
+          "end": 68,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.9
+    },
+    {
+      "id": "n11",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "polling_organization",
+      "canonical_name": "Nézőpont",
+      "mentions": [
+        {
+          "text": "a Nézőpont szerint",
+          "start": 556,
+          "end": 575,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.92
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A Fidesz-KDNP vezeti a pártversenyt 47 százalékkal.",
+      "speaker_node_id": "n11",
+      "evidence": [
+        {
+          "text": "változatlanul a Fidesz-KDNP vezeti a pártversenyt júliusban is: egy országgyűlési választáson a szavazatok 47 százalékát szerezné meg",
+          "start": 364,
+          "end": 505
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c2",
+      "text": "A Tisza Párt támogatottsága 29 százalék.",
+      "speaker_node_id": "n11",
+      "evidence": [
+        {
+          "text": "a Tisza Párt 29 százalékos támogatottsággal rendelkezik",
+          "start": 389,
+          "end": 445
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c3",
+      "text": "Orbán Viktor a legalkalmasabb miniszterelnök-jelölt 49 százalékkal.",
+      "speaker_node_id": "n11",
+      "evidence": [
+        {
+          "text": "egyértelműen Orbán Viktort tartják a magyarok a legnagyobb arányban (49 százalék) Magyarország vezetésére a legalkalmasabbnak",
+          "start": 645,
+          "end": 771
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c4",
+      "text": "Magyar Pétert 19 százalék tartja a legalkalmasabb miniszterelnöknek.",
+      "speaker_node_id": "n11",
+      "evidence": [
+        {
+          "text": "Magyar Pétert mindössze a magyarok 19 százaléka tartaná a legalkalmasabb kormányfőnek",
+          "start": 777,
+          "end": 864
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c5",
+      "text": "Dobrev Klárát 7 százalék tartja a legalkalmasabb miniszterelnöknek.",
+      "speaker_node_id": "n11",
+      "evidence": [
+        {
+          "text": "A Dobrev Klárát legalkalmasabb miniszterelnöknek tartók aránya (7 százalék)",
+          "start": 872,
+          "end": 947
+        }
+      ],
+      "confidence_llm": 0.97
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "LEADS",
+      "predicate_text": "",
+      "object_node_id": "n2",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint a Fidesz-KDNP vezeti a pártversenyt a Tisza Párttal szemben.",
+      "evidence": [
+        {
+          "text": "a Fidesz-KDNP vezeti a pártversenyt júliusban is",
+          "start": 364,
+          "end": 412
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r2",
+      "claim_id": "c3",
+      "subject_node_id": "n6",
+      "predicate_code": "OTHER",
+      "predicate_text": "legalkalmasabb miniszterelnöknek tartják",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A felmérés szerint Orbán Viktort tartják a legalkalmasabbnak Magyarország vezetésére.",
+      "evidence": [
+        {
+          "text": "Orbán Viktort tartják a magyarok a legnagyobb arányban (49 százalék) Magyarország vezetésére a legalkalmasabbnak",
+          "start": 645,
+          "end": 771
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r3",
+      "claim_id": "c4",
+      "subject_node_id": "n7",
+      "predicate_code": "OTHER",
+      "predicate_text": "legalkalmasabb miniszterelnöknek tartják",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint Magyar Pétert a válaszadók 19 százaléka tartaná a legalkalmasabb kormányfőnek.",
+      "evidence": [
+        {
+          "text": "Magyar Pétert mindössze a magyarok 19 százaléka tartaná a legalkalmasabb kormányfőnek",
+          "start": 777,
+          "end": 864
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r4",
+      "claim_id": "c5",
+      "subject_node_id": "n8",
+      "predicate_code": "OTHER",
+      "predicate_text": "legalkalmasabb miniszterelnöknek tartják",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint Dobrev Klárát 7 százalék tartaná a legalkalmasabb miniszterelnöknek.",
+      "evidence": [
+        {
+          "text": "A Dobrev Klárát legalkalmasabb miniszterelnöknek tartók aránya (7 százalék)",
+          "start": 872,
+          "end": 947
+        }
+      ],
+      "confidence_llm": 0.95
+    }
+  ]
+}

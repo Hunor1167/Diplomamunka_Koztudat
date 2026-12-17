@@ -1,0 +1,404 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Gyurcsány Ferenc",
+      "mentions": [
+        {
+          "text": "Gyurcsány Ferenc",
+          "start": 102,
+          "end": 118,
+          "mention_type": "explicit_name"
+        },
+        {
+          "text": "Gyurcsány",
+          "start": 0,
+          "end": 9,
+          "mention_type": "short_name"
+        },
+        {
+          "text": "a volt miniszterelnök",
+          "start": 1355,
+          "end": 1377,
+          "mention_type": "role_reference"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán Viktor",
+      "mentions": [
+        {
+          "text": "Orbán Viktort",
+          "start": 45,
+          "end": 58,
+          "mention_type": "explicit_name"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 786,
+          "end": 798,
+          "mention_type": "explicit_name"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n3",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Pétert",
+          "start": 62,
+          "end": 75,
+          "mention_type": "explicit_name"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 1460,
+          "end": 1472,
+          "mention_type": "explicit_name"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n4",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Kövér László",
+      "mentions": [
+        {
+          "text": "Kövér Lászlóval",
+          "start": 607,
+          "end": 622,
+          "mention_type": "explicit_name"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n5",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán Balázs",
+      "mentions": [
+        {
+          "text": "Orbán Balázstól",
+          "start": 1048,
+          "end": 1063,
+          "mention_type": "explicit_name"
+        },
+        {
+          "text": "Orbán Balázst",
+          "start": 947,
+          "end": 960,
+          "mention_type": "explicit_name"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n6",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Demokratikus Koalíció",
+      "mentions": [
+        {
+          "text": "Demokratikus Koalíció",
+          "start": 120,
+          "end": 141,
+          "mention_type": "explicit_name"
+        },
+        {
+          "text": "DK",
+          "start": 152,
+          "end": 154,
+          "mention_type": "abbreviation"
+        },
+        {
+          "text": "DK-t",
+          "start": 498,
+          "end": 502,
+          "mention_type": "abbreviation"
+        },
+        {
+          "text": "DK-elnöke",
+          "start": 1004,
+          "end": 1013,
+          "mention_type": "role_reference"
+        },
+        {
+          "text": "a DK",
+          "start": 1433,
+          "end": 1437,
+          "mention_type": "abbreviation"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Telex",
+      "mentions": [
+        {
+          "text": "Telexnek",
+          "start": 96,
+          "end": 104,
+          "mention_type": "explicit_name"
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "kormány",
+      "mentions": [
+        {
+          "text": "a kormány",
+          "start": 204,
+          "end": 213,
+          "mention_type": "generic_org_reference"
+        },
+        {
+          "text": "a kormány",
+          "start": 705,
+          "end": 714,
+          "mention_type": "generic_org_reference"
+        }
+      ],
+      "confidence_llm": 0.9
+    },
+    {
+      "id": "n9",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Európai Parlament",
+      "mentions": [
+        {
+          "text": "Európai Parlamentben",
+          "start": 628,
+          "end": 648,
+          "mention_type": "explicit_name"
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "n10",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Pártot",
+          "start": 1500,
+          "end": 1512,
+          "mention_type": "explicit_name"
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Gyurcsány Ferenc szerint a választás figyelmeztető jel volt arról, hogy nem annak látják őket, amik valójában.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "A választás egy figyelmeztető jel volt, hogy nem annak látnak bennünket, amik valójában vagyunk",
+          "start": 0,
+          "end": 95
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c2",
+      "text": "Gyurcsány Ferenc szerint a kormány az alkotmány tartalma szerint törvénytelen.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Gyurcsány kijelentette, hogy a kormány az alkotmány tartalma szerint törvénytelen",
+          "start": 729,
+          "end": 807
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c3",
+      "text": "Gyurcsány Ferenc szerint a kormány nem tesz lehetővé igazságos választást.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "mert a magyar választójog nem szabad, és nem tesz lehetővé igazságos választást",
+          "start": 808,
+          "end": 887
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c4",
+      "text": "Gyurcsány Ferenc szerint Orbán és Magyar között nincs nagy különbség az Európához, a jogállamisághoz és az oroszokhoz való viszonyban.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Szerinte Orbán és Magyar között nincs nagy különbség az Európához, a jogállamisághoz, az oroszokhoz való viszonyban",
+          "start": 1550,
+          "end": 1664
+        }
+      ],
+      "confidence_llm": 0.97
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "mondja",
+      "object_node_id": "n7",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc a Telexnek adott interjúban mondta el ezt az értékelést a választásról.",
+      "evidence": [
+        {
+          "text": "Gyurcsány Ferenc a Telexnek adott interjújában",
+          "start": 96,
+          "end": 141
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n1",
+      "predicate_code": "ACCUSES",
+      "predicate_text": "",
+      "object_node_id": "n8",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc a kormányt törvénytelennek nevezi az alkotmány tartalma alapján.",
+      "evidence": [
+        {
+          "text": "Gyurcsány kijelentette, hogy a kormány az alkotmány tartalma szerint törvénytelen",
+          "start": 729,
+          "end": 807
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r3",
+      "claim_id": "c3",
+      "subject_node_id": "n1",
+      "predicate_code": "ACCUSES",
+      "predicate_text": "",
+      "object_node_id": "n8",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc szerint a kormány nem biztosít igazságos választást.",
+      "evidence": [
+        {
+          "text": "nem tesz lehetővé igazságos választást",
+          "start": 845,
+          "end": 883
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r4",
+      "claim_id": "c4",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "állítja, hogy nincs nagy különbség",
+      "object_node_id": "n2",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc szerint Orbán Viktor és Magyar Péter között nincs nagy különbség több külpolitikai és jogállamisági kérdésben.",
+      "evidence": [
+        {
+          "text": "Orbán és Magyar között nincs nagy különbség",
+          "start": 1558,
+          "end": 1601
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r5",
+      "claim_id": "c4",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "állítja, hogy nincs nagy különbség",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc szerint Orbán Viktor és Magyar Péter között nincs nagy különbség több külpolitikai és jogállamisági kérdésben.",
+      "evidence": [
+        {
+          "text": "Orbán és Magyar között nincs nagy különbség",
+          "start": 1558,
+          "end": 1601
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r6",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "LEADS",
+      "predicate_text": "",
+      "object_node_id": "n6",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc a Demokratikus Koalíció elnöke.",
+      "evidence": [
+        {
+          "text": "A Demokratikus Koalíció elnöke",
+          "start": 120,
+          "end": 149
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r7",
+      "claim_id": "c4",
+      "subject_node_id": "n3",
+      "predicate_code": "OTHER",
+      "predicate_text": "politikai sikere kapcsán említve",
+      "object_node_id": "n10",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc Magyar Péter politikai sikeréről és a Tisza Pártot támogató szavazókról beszél.",
+      "evidence": [
+        {
+          "text": "Magyar Péter politikai sikere kapcsán",
+          "start": 1458,
+          "end": 1495
+        }
+      ],
+      "confidence_llm": 0.9
+    }
+  ]
+}

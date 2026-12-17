@@ -1,0 +1,494 @@
+sources:
+  - source_key: "infostart_listing"
+    display_name: "Infostart (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://infostart.hu/"
+    allowed_domains:
+      - "infostart.hu"
+    article_url_include_patterns:
+      - "^https?://infostart\\.hu/(belfold|kulfold|gazdasag|sport|kultura)/\\d{4}/\\d{2}/\\d{2}/[^/]+/?$"
+    article_url_exclude_patterns:
+      - "/cimke/"
+      - "/video"
+    max_listing_links: 80
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "hirklikk_listing"
+    display_name: "Hirklikk (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://www.hirklikk.hu/"
+    allowed_domains:
+      - "hirklikk.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?hirklikk\\.hu/(kozelet|velemeny|erdekes|egeszseg|sport|gasztro|szep-vagyok)/[^/]+/\\d{5,6}/?$"
+    article_url_exclude_patterns:
+      - "/klikktv/"
+    max_listing_links: 80
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "minap_listing"
+    display_name: "Minap (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://www.minap.hu/"
+    allowed_domains:
+      - "minap.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?minap\\.hu/(?:[a-z0-9-]+/)?\\d{4}/\\d{2}/\\d{2}/[^/]+/?$"
+    article_url_exclude_patterns:
+      - "/media/"
+      - "/rss"
+    max_listing_links: 100
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "kolorline_listing"
+    display_name: "Kolorline (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://kolorline.hu/"
+    allowed_domains:
+      - "kolorline.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?kolorline\\.hu/(?:hirek|programok)/[a-z0-9-]+/\\d{4}-\\d{2}-\\d{2}/[^/]+/?$"
+    article_url_exclude_patterns:
+      - "/uploads/"
+      - "/galeria/"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "vaskarika_listing"
+    display_name: "Vaskarika (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://vaskarika.hu/"
+    allowed_domains:
+      - "vaskarika.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?vaskarika\\.hu/hirek/reszletek/\\d+/[^/]+/?$"
+    article_url_exclude_patterns:
+      - "/cimkek/"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "gyulaihirlap_listing"
+    display_name: "Gyulai Hirlap (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://www.gyulaihirlap.hu/"
+    allowed_domains:
+      - "gyulaihirlap.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?gyulaihirlap\\.hu/\\d{4,6}-[^/]+/?$"
+    article_url_exclude_patterns:
+      - "/index.fcgi"
+      - "/download.fcgi"
+    max_listing_links: 100
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "hirado_listing"
+    display_name: "Hirado (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://hirado.hu/"
+      - "https://hirado.hu/belfold/"
+      - "https://hirado.hu/kulfold/"
+    allowed_domains:
+      - "hirado.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?hirado\\.hu/(?:[^/]+/)*cikk/\\d{4}/\\d{2}/\\d{2}/[^/]+/?$"
+    article_url_exclude_patterns:
+      - "/video/"
+    max_listing_links: 150
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "halasmedia_listing"
+    display_name: "HalasMedia (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://halasmedia.hu/"
+    allowed_domains:
+      - "halasmedia.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?halasmedia\\.hu/[a-z0-9-]+/[a-z0-9\\.-]{20,}/?$"
+    article_url_exclude_patterns:
+      - "/halas-tv/"
+      - "/gazdasag-main/"
+      - "/jaras/"
+      - "/rss"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "kalohirek_listing"
+    display_name: "KaloHirek (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://www.kalohirek.hu/"
+    allowed_domains:
+      - "kalohirek.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?kalohirek\\.hu/[a-z0-9-]+/[a-z0-9-]{20,}/?$"
+    article_url_exclude_patterns:
+      - "/jaras/"
+      - "/rss"
+    max_listing_links: 150
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "esztergom_listing"
+    display_name: "Esztergom (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://www.esztergom.hu/"
+      - "https://www.esztergom.hu/hirek/"
+    allowed_domains:
+      - "esztergom.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?esztergom\\.hu/hirek/\\d+-[a-z0-9_\\-]+/?$"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "sarvarvaros_listing"
+    display_name: "SarvarVaros (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://sarvarvaros.hu/"
+      - "https://sarvarvaros.hu/sarvar-hirek"
+    allowed_domains:
+      - "sarvarvaros.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?sarvarvaros\\.hu/[a-z0-9-]+-\\d{4}-\\d{2}-\\d{2}/?$"
+    article_url_exclude_patterns:
+      - "/sarvar-hirek"
+      - "/osszes-cimke"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szekszard_listing"
+    display_name: "Szekszard (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://szekszard.hu/"
+      - "https://szekszard.hu/hu/hirek"
+    allowed_domains:
+      - "szekszard.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?szekszard\\.hu/hu/hirek/[a-z0-9-]+/?$"
+    article_url_exclude_patterns:
+      - "/hu/hirek/galeria"
+      - "/hu/hirek/hirdetmenyek"
+      - "/hu/hirek/hotspot"
+      - "/hu/hirek/kiemelt-hirek"
+      - "/hu/hirek/szekszardi-vasarnap"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "nagykanizsa_listing"
+    display_name: "Nagykanizsa (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://nagykanizsa.hu/"
+      - "https://nagykanizsa.hu/archivum/tovabbi_hirek"
+    allowed_domains:
+      - "nagykanizsa.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?nagykanizsa\\.hu/megtekintes/lap/\\d+/?$"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "kormend_listing"
+    display_name: "Kormend (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://kormend.hu/"
+      - "https://kormend.hu/Hirek.html"
+    allowed_domains:
+      - "kormend.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?kormend\\.hu/Hirek/[A-Za-z0-9_\\-]+\\.html$"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "komlomedia_listing"
+    display_name: "KomloMedia (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://komlomedia.hu/"
+    allowed_domains:
+      - "komlomedia.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?komlomedia\\.hu/[a-z0-9-]+/[a-z0-9\\-]+/?$"
+    max_listing_links: 100
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled: homepage and feed checks consistently return HTTP 502."
+
+  - source_key: "dunaujvaros_listing"
+    display_name: "Dunaujvaros (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://dunaujvaros.hu/"
+      - "https://dunaujvaros.hu/hirek"
+    allowed_domains:
+      - "dunaujvaros.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?dunaujvaros\\.hu/hir/\\d+/?$"
+    max_listing_links: 140
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "debrecen_listing"
+    display_name: "Debrecen.hu (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://www.debrecen.hu/hu/debreceni/hireink/"
+      - "https://www.debrecen.hu/hu/debreceni/"
+    allowed_domains:
+      - "debrecen.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?debrecen\\.hu/hu/debreceni/hireink/[a-z0-9\\-]+/?$"
+    article_url_exclude_patterns:
+      - "/hu/debreceni/hireink/?$"
+    max_listing_links: 140
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "eger_listing"
+    display_name: "Eger.hu (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://www.eger.hu/hu/hirek"
+      - "https://www.eger.hu/hu/hirek/onkormanyzat-374"
+    allowed_domains:
+      - "eger.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?eger\\.hu/hu/hirek/[a-z0-9\\-]+(?:-\\d+)?/c/[a-z0-9\\-]+/?$"
+    max_listing_links: 160
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "siofok_listing"
+    display_name: "Siofok (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://siofok.hu/siofoki-hirek"
+    allowed_domains:
+      - "siofok.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?siofok\\.hu/siofoki-hirek/[a-z0-9\\-]+/?$"
+    article_url_exclude_patterns:
+      - "/siofoki-hirek/?$"
+      - "/siofoki-hirek/siofoki-hirek-lapszamok-"
+    max_listing_links: 160
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "nyiregyhaza_listing"
+    display_name: "Nyiregyhaza (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://www.nyiregyhaza.hu/category/hirek"
+      - "https://www.nyiregyhaza.hu/category/helyi-hirek"
+    allowed_domains:
+      - "nyiregyhaza.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?nyiregyhaza\\.hu/post/[a-z0-9\\-]+-20\\d{2}-\\d{2}-\\d{2}/?$"
+    max_listing_links: 180
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szombathely_listing"
+    display_name: "Szombathely (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://szombathely.hu/onkormanyzat/hirek/"
+    allowed_domains:
+      - "szombathely.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?szombathely\\.hu/onkormanyzat/hirek/[a-z0-9\\-]+\\.\\d+/?$"
+    article_url_exclude_patterns:
+      - "/onkormanyzat/hirek/rss"
+      - "/onkormanyzat/hirek/p\\d+"
+    max_listing_links: 200
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "keszthely_onk_listing"
+    display_name: "Keszthely Onkormanyzat (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://onkormanyzat.keszthely.hu/"
+    allowed_domains:
+      - "onkormanyzat.keszthely.hu"
+    article_url_include_patterns:
+      - "^https?://onkormanyzat\\.keszthely\\.hu/[a-z0-9]+(?:-[a-z0-9]+){2,}/?$"
+    article_url_exclude_patterns:
+      - "^https?://onkormanyzat\\.keszthely\\.hu/?$"
+      - "/hirek/?$"
+      - "/dokumentumtar/?$"
+      - "/adatvedelem/?$"
+      - "/impresszum/?$"
+      - "/kapcsolat/?$"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "lenti_listing"
+    display_name: "Lenti (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://lenti.hu/index.php?nyelv=hu&aktiv=hirek"
+      - "https://www.lenti.hu/index.php?nyelv=hu&aktiv=hirek"
+    allowed_domains:
+      - "lenti.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?lenti\\.hu/index\\.php\\?[^#]*\\baktiv=hirek\\b[^#]*\\bid=\\d+\\b[^#]*$"
+    max_listing_links: 160
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "tatabanya_listing"
+    display_name: "Tatabanya (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://www.tatabanya.hu/webapi/v1.0/articles-this-week/?categoryId=1"
+      - "https://www.tatabanya.hu/webapi/v1.0/articles-this-month/?categoryId=1"
+    allowed_domains:
+      - "tatabanya.hu"
+    article_url_include_patterns:
+      - "^https?://(www\\.)?tatabanya\\.hu/hireink/[A-Za-z0-9\\-]+/\\d+-[A-Za-z0-9\\-]+/?$"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "hajduszoboszlo_listing"
+    display_name: "Hajduszoboszlo (Listing Scrape)"
+    source_type: "listing_scrape"
+    parser_profile: "listing_scrape"
+    listing_urls:
+      - "https://hajduszoboszlo.hu/blog/hirek"
+      - "https://hajduszoboszlo.hu/"
+    allowed_domains:
+      - "hajduszoboszlo.hu"
+    article_url_include_patterns:
+      - "^https?://hajduszoboszlo\\.hu/[a-z0-9\\-]*20\\d{2}(?:-[a-z0-9]+)?/?$"
+    article_url_exclude_patterns:
+      - "/blog/"
+      - "/category/"
+      - "/locale/"
+    max_listing_links: 120
+    max_articles_per_poll: 10
+    request_min_interval_sec: 5.0
+    store_raw_html: true
+    enabled: true
+    poll_interval_sec: 600

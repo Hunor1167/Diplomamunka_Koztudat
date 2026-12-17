@@ -1,0 +1,431 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Fidesz–KDNP",
+      "mentions": [
+        {
+          "text": "Fidesz–KDNP",
+          "start": 238,
+          "end": 248,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "A Fidesz",
+          "start": 450,
+          "end": 457,
+          "mention_type": "short"
+        },
+        {
+          "text": "Fidesz–KDNP",
+          "start": 1261,
+          "end": 1271,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza",
+          "start": 453,
+          "end": 458,
+          "mention_type": "short"
+        },
+        {
+          "text": "Tisza Párt",
+          "start": 522,
+          "end": 532,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "A Tisza Párt",
+          "start": 1267,
+          "end": 1279,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "DK–MSZP–Párbeszéd",
+      "mentions": [
+        {
+          "text": "DK–MSZP–Párbeszéd",
+          "start": 544,
+          "end": 561,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "DK–MSZP–Párbeszéd",
+          "start": 1285,
+          "end": 1302,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Mi Hazánk",
+      "mentions": [
+        {
+          "text": "Mi Hazánk",
+          "start": 580,
+          "end": 589,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "a Mi Hazánk",
+          "start": 1329,
+          "end": 1340,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Momentum",
+      "mentions": [
+        {
+          "text": "Momentum",
+          "start": 614,
+          "end": 622,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "A Momentum",
+          "start": 1384,
+          "end": 1394,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "n6",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Gyurcsány Ferenc",
+      "mentions": [
+        {
+          "text": "Gyurcsány Ferenc",
+          "start": 1558,
+          "end": 1574,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n7",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 1592,
+          "end": 1604,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 1727,
+          "end": 1739,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Demokratikus Koalíció",
+      "mentions": [
+        {
+          "text": "Demokratikus Koalíció (DK)",
+          "start": 1611,
+          "end": 1637,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "DK",
+          "start": 1639,
+          "end": 1641,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n9",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Messing Vera",
+      "mentions": [
+        {
+          "text": "Messing Vera",
+          "start": 2899,
+          "end": 2911,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "n10",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Bojár Ábel",
+      "mentions": [
+        {
+          "text": "Bojár Ábel",
+          "start": 3162,
+          "end": 3172,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "n11",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Tóka Gábor",
+      "mentions": [
+        {
+          "text": "Tóka Gábor",
+          "start": 2711,
+          "end": 2721,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A Medián felmérése szerint a Fidesz támogatottsága 46 százalékra nőtt, a Tisza Párt 27-re erősödött.",
+      "speaker_node_id": "",
+      "evidence": [
+        {
+          "text": "A Medián felmérése szerint tehát a választani tudó szavazók körében A Fidesz támogatottsága 46 százalékra nőtt, a Tisza Párt 27-re erősödött",
+          "start": 436,
+          "end": 539
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c2",
+      "text": "A Medián szerint a DK–MSZP–Párbeszéd és a Mi Hazánk 6-6 százalékon, a Momentum 5 százalékon áll.",
+      "speaker_node_id": "",
+      "evidence": [
+        {
+          "text": "a DK–MSZP–Párbeszéd 6, a Mi Hazánk 6, a Momentum 5",
+          "start": 544,
+          "end": 594
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c3",
+      "text": "Gyurcsány Ferenc szerint Magyar Péter egy tőről metszett fideszes politikus.",
+      "speaker_node_id": "n6",
+      "evidence": [
+        {
+          "text": "szerinte a Tisza Párt alelnöke egy tőről metszett fideszes politikus",
+          "start": 1597,
+          "end": 1665
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c4",
+      "text": "Tóka Gábor szerint ma Magyarországon zömében propagandacélzatú közvélemény-kutatás van inkább.",
+      "speaker_node_id": "n11",
+      "evidence": [
+        {
+          "text": "Véleménye szerint ma Magyarországon zömében propagandacélzatú közvélemény-kutatás van inkább.",
+          "start": 2866,
+          "end": 2960
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c5",
+      "text": "Bojár Ábel szerint az online közvélemény-kutatások konzekvensen felülmérik az ellenzék támogatottságát, a kormányét pedig alul.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "Bojár szerint egyébként tapasztalat, hogy az online közvélemény-kutatások konzekvensen felülmérik az ellenzék támogatottságát, a kormányét pedig alul.",
+          "start": 3250,
+          "end": 3399
+        }
+      ],
+      "confidence_llm": 0.97
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "46 százalékos támogatottság a választani tudó szavazók körében",
+      "object_literal_type": "text",
+      "relation_note": "A cikk a Medián felmérésére hivatkozva a Fidesz–KDNP növekvő támogatottságát közli.",
+      "evidence": [
+        {
+          "text": "A Fidesz támogatottsága 46 százalékra nőtt",
+          "start": 479,
+          "end": 522
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r2",
+      "claim_id": "",
+      "subject_node_id": "n2",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "27 százalékos támogatottság a választani tudó szavazók körében",
+      "object_literal_type": "text",
+      "relation_note": "A cikk a Medián felmérésében a Tisza Párt erősödését ismerteti.",
+      "evidence": [
+        {
+          "text": "a Tisza Párt 27-re erősödött",
+          "start": 524,
+          "end": 552
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r3",
+      "claim_id": "",
+      "subject_node_id": "n8",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "6 százalékos támogatottság a választani tudó szavazók körében",
+      "object_literal_type": "text",
+      "relation_note": "A cikk szerint a DK–MSZP–Párbeszéd 6 százalékon áll a Medián mérésében.",
+      "evidence": [
+        {
+          "text": "a DK–MSZP–Párbeszéd 6",
+          "start": 544,
+          "end": 565
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r4",
+      "claim_id": "",
+      "subject_node_id": "n4",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "6 százalékos támogatottság a választani tudó szavazók körében",
+      "object_literal_type": "text",
+      "relation_note": "A cikk szerint a Mi Hazánk 6 százalékon áll a Medián mérésében.",
+      "evidence": [
+        {
+          "text": "a Mi Hazánk 6",
+          "start": 567,
+          "end": 581
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r5",
+      "claim_id": "",
+      "subject_node_id": "n5",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "",
+      "object_literal": "5 százalékos támogatottság a választani tudó szavazók körében",
+      "object_literal_type": "text",
+      "relation_note": "A cikk szerint a Momentum 5 százalékon áll a Medián mérésében.",
+      "evidence": [
+        {
+          "text": "a Momentum 5",
+          "start": 583,
+          "end": 595
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r6",
+      "claim_id": "c3",
+      "subject_node_id": "n6",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n7",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc nyílt levelet írt Magyar Péternek, és bírálta őt.",
+      "evidence": [
+        {
+          "text": "Gyurcsány Ferenc, a Demokratikus Koalíció (DK) elnöke nyílt levelet írt Magyar Péternek",
+          "start": 1558,
+          "end": 1648
+        },
+        {
+          "text": "egy tőről metszett fideszes politikus",
+          "start": 1652,
+          "end": 1689
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r7",
+      "claim_id": "c5",
+      "subject_node_id": "n10",
+      "predicate_code": "OTHER",
+      "predicate_text": "állítja, hogy az online kutatások felülmérik az ellenzéket és alulmérik a kormányt",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Bojár Ábel a cikkben az online közvélemény-kutatások torzításáról beszél.",
+      "evidence": [
+        {
+          "text": "az online közvélemény-kutatások konzekvensen felülmérik az ellenzék támogatottságát, a kormányét pedig alul",
+          "start": 3250,
+          "end": 3354
+        }
+      ],
+      "confidence_llm": 0.97
+    }
+  ]
+}

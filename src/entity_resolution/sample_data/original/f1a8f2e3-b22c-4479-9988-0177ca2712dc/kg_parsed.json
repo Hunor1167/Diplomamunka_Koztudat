@@ -1,0 +1,484 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Mráz Ágoston Sámuel",
+      "mentions": [
+        {
+          "text": "Mráz Ágoston Sámuel",
+          "start": 228,
+          "end": 246,
+          "mention_type": "full_name"
+        },
+        {
+          "text": "Mráz",
+          "start": 375,
+          "end": 380,
+          "mention_type": "last_name"
+        },
+        {
+          "text": "Mráz Ágoston Sámuel szerint",
+          "start": 2318,
+          "end": 2346,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Nézőpont Intézet",
+      "mentions": [
+        {
+          "text": "Nézőpont Intézet",
+          "start": 155,
+          "end": 171,
+          "mention_type": "full_name"
+        },
+        {
+          "text": "Nézőpont",
+          "start": 259,
+          "end": 267,
+          "mention_type": "short_name"
+        },
+        {
+          "text": "Nézőpont-adatokkal",
+          "start": 1150,
+          "end": 1168,
+          "mention_type": "derived_name"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Fidesz",
+      "mentions": [
+        {
+          "text": "Fidesz",
+          "start": 1,
+          "end": 7,
+          "mention_type": "short_name"
+        },
+        {
+          "text": "kormánypártok",
+          "start": 137,
+          "end": 150,
+          "mention_type": "role_noun"
+        },
+        {
+          "text": "kormánypárt",
+          "start": 1130,
+          "end": 1141,
+          "mention_type": "role_noun"
+        },
+        {
+          "text": "kormánypárt",
+          "start": 1252,
+          "end": 1263,
+          "mention_type": "role_noun"
+        },
+        {
+          "text": "Fidesz-többséggel",
+          "start": 2080,
+          "end": 2097,
+          "mention_type": "derived_name"
+        },
+        {
+          "text": "Fidesz",
+          "start": 2123,
+          "end": 2129,
+          "mention_type": "short_name"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza",
+          "start": 27,
+          "end": 32,
+          "mention_type": "short_name"
+        },
+        {
+          "text": "Tisza Párt",
+          "start": 198,
+          "end": 209,
+          "mention_type": "full_name"
+        },
+        {
+          "text": "Tisza",
+          "start": 650,
+          "end": 655,
+          "mention_type": "short_name"
+        },
+        {
+          "text": "Tisza Párt",
+          "start": 1644,
+          "end": 1655,
+          "mention_type": "full_name"
+        },
+        {
+          "text": "Tiszának",
+          "start": 2115,
+          "end": 2123,
+          "mention_type": "derived_name"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Mi Hazánk",
+      "mentions": [
+        {
+          "text": "Mi Hazánk",
+          "start": 672,
+          "end": 681,
+          "mention_type": "full_name"
+        },
+        {
+          "text": "Mi Hazánk",
+          "start": 1368,
+          "end": 1377,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n6",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Medián",
+      "mentions": [
+        {
+          "text": "Medián",
+          "start": 1641,
+          "end": 1647,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n7",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 11,
+          "end": 23,
+          "mention_type": "full_name"
+        },
+        {
+          "text": "Magyar Péteréknek",
+          "start": 55,
+          "end": 72,
+          "mention_type": "derived_name"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 1206,
+          "end": 1218,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "DK",
+      "mentions": [
+        {
+          "text": "DK",
+          "start": 703,
+          "end": 705,
+          "mention_type": "short_name"
+        },
+        {
+          "text": "DK",
+          "start": 1566,
+          "end": 1568,
+          "mention_type": "short_name"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n9",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "MKKP",
+      "mentions": [
+        {
+          "text": "MKKP",
+          "start": 1518,
+          "end": 1522,
+          "mention_type": "short_name"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n10",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán",
+      "mentions": [
+        {
+          "text": "Orbánéknak",
+          "start": 36,
+          "end": 46,
+          "mention_type": "derived_name"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 1779,
+          "end": 1791,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.95
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Mráz Ágoston Sámuel szerint a kormánypártok előnye hibahatáron túli, magabiztos.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "a kormánypártok előnye hibahatáron túli, azaz magabiztos – ez derült ki a Nézőpont Intézet legfrissebb közvélemény-kutatásából",
+          "start": 118,
+          "end": 244
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c2",
+      "text": "A Nézőpont szerint ha most vasárnap lenne a választás, a Fidesz 44 százalékot, a Tisza Párt 39 százalékot kapna.",
+      "speaker_node_id": "n2",
+      "evidence": [
+        {
+          "text": "Ha most vasárnap tartanák a választás, a Nézőpont szerint a legvalószínűbb listás eredmény ez lenne: Fidesz: 44 százalék Tisza Párt: 39 százalék",
+          "start": 641,
+          "end": 791
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "c3",
+      "text": "A Nézőpont mandátumbecslése szerint a Fidesz 108, a Tisza 82, a Mi Hazánk 8 helyet szerezne, a DK és az MKKP nem jutna be.",
+      "speaker_node_id": "n2",
+      "evidence": [
+        {
+          "text": "a Fidesznek 108, a Tiszának 82, a Mi Hazánknak 8 helye lenne az új parlamentben. A DK és az MKKP nem jutna be",
+          "start": 2044,
+          "end": 2166
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "c4",
+      "text": "Mráz Ágoston Sámuel szerint 2026-ban az utolsó pillanatig nyitott választás várható, akár 75 százalékos részvétellel.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "az „utolsó pillanatig nyitott választás várható 2026-ban”, amelyen akár 75 százalékos részvétel is lehetséges",
+          "start": 2281,
+          "end": 2391
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c5",
+      "text": "A Medián a biztos szavazók körében 51-36-os Tisza-előnyt mért, és a teljes szavazókorú népességben 10 százalékos előnyt.",
+      "speaker_node_id": "n6",
+      "evidence": [
+        {
+          "text": "ők a biztos szavazók körében 51-36-os vezetést mértek a Tisza javára, a teljes szavazókorú népességben pedig 10 százalékos előnyt",
+          "start": 1671,
+          "end": 1799
+        }
+      ],
+      "confidence_llm": 0.98
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n2",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A Nézőpont friss mérése a Fidesz előnyét magabiztosnak írja le.",
+      "evidence": [
+        {
+          "text": "a kormánypártok előnye hibahatáron túli, azaz magabiztos – ez derült ki a Nézőpont Intézet legfrissebb közvélemény-kutatásából",
+          "start": 118,
+          "end": 244
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r2",
+      "claim_id": "c1",
+      "subject_node_id": "n2",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A Nézőpont szerint a Tisza nem előzi meg a kormánypártokat.",
+      "evidence": [
+        {
+          "text": "a kormánypártok előnye hibahatáron túli, azaz magabiztos",
+          "start": 137,
+          "end": 192
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "r3",
+      "claim_id": "c2",
+      "subject_node_id": "n3",
+      "predicate_code": "OTHER",
+      "predicate_text": "poll_result",
+      "object_node_id": "",
+      "object_literal": "44%",
+      "object_literal_type": "percentage",
+      "relation_note": "A Nézőpont most vasárnapi választási szimulációjában a Fidesz 44 százalékot kapna.",
+      "evidence": [
+        {
+          "text": "Fidesz: 44 százalék",
+          "start": 742,
+          "end": 760
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r4",
+      "claim_id": "c2",
+      "subject_node_id": "n4",
+      "predicate_code": "OTHER",
+      "predicate_text": "poll_result",
+      "object_node_id": "",
+      "object_literal": "39%",
+      "object_literal_type": "percentage",
+      "relation_note": "A Nézőpont most vasárnapi választási szimulációjában a Tisza Párt 39 százalékot kapna.",
+      "evidence": [
+        {
+          "text": "Tisza Párt: 39 százalék",
+          "start": 761,
+          "end": 784
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r5",
+      "claim_id": "c3",
+      "subject_node_id": "n3",
+      "predicate_code": "OTHER",
+      "predicate_text": "seat_projection",
+      "object_node_id": "",
+      "object_literal": "108",
+      "object_literal_type": "seat_count",
+      "relation_note": "A Nézőpont mandátumbecslése a Fidesznek 108 helyet jósol.",
+      "evidence": [
+        {
+          "text": "a Fidesznek 108",
+          "start": 2078,
+          "end": 2093
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r6",
+      "claim_id": "c3",
+      "subject_node_id": "n4",
+      "predicate_code": "OTHER",
+      "predicate_text": "seat_projection",
+      "object_node_id": "",
+      "object_literal": "82",
+      "object_literal_type": "seat_count",
+      "relation_note": "A Nézőpont mandátumbecslése a Tiszának 82 helyet jósol.",
+      "evidence": [
+        {
+          "text": "a Tiszának 82",
+          "start": 2095,
+          "end": 2108
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r7",
+      "claim_id": "c3",
+      "subject_node_id": "n5",
+      "predicate_code": "OTHER",
+      "predicate_text": "seat_projection",
+      "object_node_id": "",
+      "object_literal": "8",
+      "object_literal_type": "seat_count",
+      "relation_note": "A Nézőpont mandátumbecslése a Mi Hazánknak 8 helyet jósol.",
+      "evidence": [
+        {
+          "text": "a Mi Hazánknak 8",
+          "start": 2110,
+          "end": 2126
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r8",
+      "claim_id": "c5",
+      "subject_node_id": "n6",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A Medián mérése szerint a Tisza vezet a biztos szavazók körében.",
+      "evidence": [
+        {
+          "text": "51-36-os vezetést mértek a Tisza javára",
+          "start": 1694,
+          "end": 1734
+        }
+      ],
+      "confidence_llm": 0.98
+    }
+  ]
+}

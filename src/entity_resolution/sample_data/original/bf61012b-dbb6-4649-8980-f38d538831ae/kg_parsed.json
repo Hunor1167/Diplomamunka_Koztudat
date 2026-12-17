@@ -1,0 +1,407 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 0,
+          "end": 12,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "A Tisza Párt elnöke",
+          "start": 582,
+          "end": 601,
+          "mention_type": "role"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 543,
+          "end": 553,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n3",
+      "node_type": "LOCATION",
+      "node_subtype": "",
+      "canonical_name": "Gyula",
+      "mentions": [
+        {
+          "text": "Gyuláról",
+          "start": 556,
+          "end": 564,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Gyulán",
+          "start": 599,
+          "end": 605,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n4",
+      "node_type": "EVENT",
+      "node_subtype": "",
+      "canonical_name": "Trump és Zelenszkij találkozója",
+      "mentions": [
+        {
+          "text": "Trump és Zelenszkij találkozója",
+          "start": 1170,
+          "end": 1201,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.91
+    },
+    {
+      "id": "n5",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Donald Trump",
+      "mentions": [
+        {
+          "text": "Trump",
+          "start": 665,
+          "end": 670,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Trump elnök",
+          "start": 1242,
+          "end": 1253,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Trump",
+          "start": 1271,
+          "end": 1276,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n6",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "J. D. Vance",
+      "mentions": [
+        {
+          "text": "J. D. Vance",
+          "start": 923,
+          "end": 934,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n7",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Vlagyimir Zelenszkij",
+      "mentions": [
+        {
+          "text": "az ukrán elnököt",
+          "start": 966,
+          "end": 981,
+          "mention_type": "role"
+        },
+        {
+          "text": "Zelenszkij",
+          "start": 1187,
+          "end": 1197,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.78
+    },
+    {
+      "id": "n8",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Gyurcsány Ferenc",
+      "mentions": [
+        {
+          "text": "Gyurcsány Ferenc",
+          "start": 987,
+          "end": 1003,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n9",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "DK",
+      "mentions": [
+        {
+          "text": "DK",
+          "start": 1019,
+          "end": 1021,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "n10",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Barabás Richárd",
+      "mentions": [
+        {
+          "text": "Barabás Richárd",
+          "start": 1087,
+          "end": 1102,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n11",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Párbeszéd",
+      "mentions": [
+        {
+          "text": "Párbeszéd",
+          "start": 1044,
+          "end": 1053,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.95
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Magyar Péter szerint Magyarország csak akkor lehet szabad, szuverén és demokratikus, ha erős és hazaszerető vezetői vannak.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Magyarország csak akkor lehet szabad ország, ha erősek vagyunk. Csak akkor lehet valóban szuverén és demokratikus ország, ha hazaszerető vezetői vannak az országnak",
+          "start": 446,
+          "end": 595
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c2",
+      "text": "Magyar Péter szerint nem szeretnék az első közös orosz-amerikai gyarmat lenni.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "nem szeretnénk az első közös orosz-amerikai gyarmat lenni",
+          "start": 658,
+          "end": 716
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "c3",
+      "text": "Gyurcsány Ferenc szerint Trump becstelenül, embertelenül és megalázóan bánt az ukrán elnökkel.",
+      "speaker_node_id": "n8",
+      "evidence": [
+        {
+          "text": "Trump becstelenül, embertelenül, megalázóan bánt egy nép vezetőjével",
+          "start": 998,
+          "end": 1067
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c4",
+      "text": "Orbán Viktor szerint Trump elnök bátran kiállt a béke mellett.",
+      "speaker_node_id": "n5",
+      "evidence": [
+        {
+          "text": "Az erős emberek békét teremtenek, a gyengék háborút. Ma Trump elnök bátran kiállt a béke mellett.",
+          "start": 1214,
+          "end": 1308
+        }
+      ],
+      "confidence_llm": 0.79
+    },
+    {
+      "id": "c5",
+      "text": "Barabás Richárd szerint józan gondolkodású ember nem tehet mást, mint elítéli a washingtoni történteket.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "józan gondolkodású ember nem tehet mást, minthogy elítéli a Washingtonban történteket",
+          "start": 1121,
+          "end": 1202
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "says_about_country_conditions",
+      "object_node_id": "",
+      "object_literal": "Magyarország szabad, szuverén és demokratikus ország lehet, ha erős és hazaszerető vezetői vannak",
+      "object_literal_type": "text",
+      "relation_note": "Magyar Péter politikai állítása Magyarország feltételezett szabadságáról és szuverenitásáról szól.",
+      "evidence": [
+        {
+          "text": "Magyarország csak akkor lehet szabad ország, ha erősek vagyunk. Csak akkor lehet valóban szuverén és demokratikus ország, ha hazaszerető vezetői vannak az országnak",
+          "start": 446,
+          "end": 595
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n1",
+      "predicate_code": "REJECTS",
+      "predicate_text": "",
+      "object_node_id": "n5",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Magyar Péter elutasítja azt a helyzetet, hogy Magyarország orosz-amerikai gyarmattá váljon; a szöveg ezt a nagyhatalmi befolyástól való félelemként adja vissza.",
+      "evidence": [
+        {
+          "text": "nem szeretnénk az első közös orosz-amerikai gyarmat lenni",
+          "start": 658,
+          "end": 716
+        }
+      ],
+      "confidence_llm": 0.88
+    },
+    {
+      "id": "r3",
+      "claim_id": "c3",
+      "subject_node_id": "n8",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n5",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Gyurcsány Ferenc élesen bírálja Donald Trumpot a Zelenszkijjel folytatott bánásmód miatt.",
+      "evidence": [
+        {
+          "text": "Trump becstelenül, embertelenül, megalázóan bánt egy nép vezetőjével",
+          "start": 998,
+          "end": 1067
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r4",
+      "claim_id": "c3",
+      "subject_node_id": "n8",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n7",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A bírálat közvetve az ukrán elnök helyzetére és a vele szembeni bánásmódra utal.",
+      "evidence": [
+        {
+          "text": "Trump becstelenül, embertelenül, megalázóan bánt egy nép vezetőjével",
+          "start": 998,
+          "end": 1067
+        }
+      ],
+      "confidence_llm": 0.72
+    },
+    {
+      "id": "r5",
+      "claim_id": "c5",
+      "subject_node_id": "n10",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n5",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Barabás Richárd a washingtoni találkozó eseményeit és az amerikai vezetést bírálja.",
+      "evidence": [
+        {
+          "text": "elítéli a Washingtonban történteket",
+          "start": 1175,
+          "end": 1210
+        },
+        {
+          "text": "az Egyesült Államok vezetői igazságtalan békét akarnak",
+          "start": 1125,
+          "end": 1178
+        }
+      ],
+      "confidence_llm": 0.89
+    },
+    {
+      "id": "r6",
+      "claim_id": "",
+      "subject_node_id": "n10",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n7",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Barabás Richárd kijelenti, hogy a magyar álláspontnak Ukrajna mellett kell állnia.",
+      "evidence": [
+        {
+          "text": "Magyarországnak szolidaritást kell vállalnia Ukrajnával",
+          "start": 1107,
+          "end": 1164
+        }
+      ],
+      "confidence_llm": 0.86
+    },
+    {
+      "id": "r7",
+      "claim_id": "",
+      "subject_node_id": "n5",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A szöveg szerint Orbán Viktor Trump és Zelenszkij találkozójára reagált, és azt támogatóan értékelte Trump békepárti fellépéseként.",
+      "evidence": [
+        {
+          "text": "Orbán Viktor rögtön Trump és Zelenszkij találkozója : „Az erős emberek békét teremtenek, a gyengék háborút. Ma Trump elnök bátran kiállt a béke mellett. Még akkor is, ha ezt sokaknak nehéz volt megemészteni. Köszönjük, elnök úr!”",
+          "start": 1203,
+          "end": 1346
+        }
+      ],
+      "confidence_llm": 0.84
+    }
+  ]
+}

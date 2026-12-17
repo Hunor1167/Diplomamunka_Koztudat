@@ -1,0 +1,469 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Vona Gábor",
+      "mentions": [
+        {
+          "text": "Vona Gábor",
+          "start": 110,
+          "end": 121,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Vona",
+          "start": 217,
+          "end": 221,
+          "mention_type": "short"
+        },
+        {
+          "text": "Vona Gábor",
+          "start": 1069,
+          "end": 1080,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Vona",
+          "start": 1143,
+          "end": 1147,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Pétert",
+          "start": 41,
+          "end": 54,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 1030,
+          "end": 1042,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar Péterrel",
+          "start": 1314,
+          "end": 1329,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "kormány",
+      "mentions": [
+        {
+          "text": "a kormánynak",
+          "start": 26,
+          "end": 39,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "kormányt",
+          "start": 89,
+          "end": 97,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "ezt a kormányt",
+          "start": 1181,
+          "end": 1195,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "2RK",
+      "mentions": [
+        {
+          "text": "2RK",
+          "start": 69,
+          "end": 72,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "(2RK)",
+          "start": 203,
+          "end": 208,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "ATV",
+      "mentions": [
+        {
+          "text": "ATV",
+          "start": 246,
+          "end": 249,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "ATV",
+          "start": 1034,
+          "end": 1037,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "ATV",
+          "start": 1259,
+          "end": 1262,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n6",
+      "node_type": "EVENT",
+      "node_subtype": "",
+      "canonical_name": "2026-os parlamenti választás",
+      "mentions": [
+        {
+          "text": "2026-ban",
+          "start": 890,
+          "end": 898,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "a 2026-os választáson",
+          "start": 991,
+          "end": 1013,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "a jövő évi parlamenti választáson",
+          "start": 308,
+          "end": 341,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Momentum",
+      "mentions": [
+        {
+          "text": "Momentum",
+          "start": 361,
+          "end": 369,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "DK",
+      "mentions": [
+        {
+          "text": "DK",
+          "start": 431,
+          "end": 433,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n9",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Mi Hazánk",
+      "mentions": [
+        {
+          "text": "Mi Hazánk",
+          "start": 645,
+          "end": 654,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "n10",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Kutyapárt",
+      "mentions": [
+        {
+          "text": "Kutyapártról",
+          "start": 691,
+          "end": 703,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "n11",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 1107,
+          "end": 1117,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Tisza-szavazóit",
+          "start": 908,
+          "end": 923,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Vona Gábor szerint egy agresszív és bosszúszomjas kormányt csak egy agresszív és bosszúszomjas ember tud leváltani, ez Magyar Péter.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "egy agresszív és bosszúszomjas kormányt csak egy agresszív és bosszúszomjas ember tud leváltani, ez Magyar Péter",
+          "start": 73,
+          "end": 184
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c2",
+      "text": "Vona Gábor szerint az ellenzéki pártok két hibát követhetnek el: a Momentumét és a DK-ét.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "az ellenzéki pártok ma, csaknem egy évvel a voksolás előtt két hibát követhetnek el, az egyik a Momentumé, a másik a DK-é",
+          "start": 297,
+          "end": 420
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "c3",
+      "text": "Vona Gábor szerint a 2RK felkészül mindenféle eshetőségre és ez az egyetlen felelős ellenzéki álláspont.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "A 2RK dolgozik és megy tovább, felkészül mindenféle eshetőségre – ha úgy alakul , ha másképp, visszalép –, ez az egyetlen felelős ellenzéki álláspont",
+          "start": 450,
+          "end": 609
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "c4",
+      "text": "Vona Gábor kéri a Tisza szimpatizánsait, hogy ne szavazzanak a 2RK-ra 2026-ban.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "a tévé nyilvánossága előtt kérte meg a Tisza szimpatizánsait, hogy még véletlenül se szavazzanak rájuk 2026-ban",
+          "start": 760,
+          "end": 872
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c5",
+      "text": "Vona Gábor szerint a kormányt elsősorban a Tisza Párt válthatja le, de rajtuk kívül másokra is szükség lesz.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "azt elismeri, hogy ezt a kormányt elsősorban a Tisza Párt válthatja le, de rajtuk kívül szükség lesz még másokra",
+          "start": 1177,
+          "end": 1289
+        }
+      ],
+      "confidence_llm": 0.95
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "",
+      "evidence": [
+        {
+          "text": "egy agresszív és bosszúszomjas kormányt",
+          "start": 73,
+          "end": 110
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "r2",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n2",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "",
+      "evidence": [
+        {
+          "text": "ez Magyar Péter",
+          "start": 173,
+          "end": 184
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r3",
+      "claim_id": "c2",
+      "subject_node_id": "n1",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n7",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "",
+      "evidence": [
+        {
+          "text": "az egyik a Momentumé",
+          "start": 388,
+          "end": 408
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "r4",
+      "claim_id": "c2",
+      "subject_node_id": "n1",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n8",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "",
+      "evidence": [
+        {
+          "text": "a másik a DK-é",
+          "start": 409,
+          "end": 420
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "r5",
+      "claim_id": "c3",
+      "subject_node_id": "n4",
+      "predicate_code": "OTHER",
+      "predicate_text": "felkészül mindenféle eshetőségre",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint a 2RK folytatja a munkát és mindenféle eshetőségre felkészül.",
+      "evidence": [
+        {
+          "text": "A 2RK dolgozik és megy tovább, felkészül mindenféle eshetőségre",
+          "start": 450,
+          "end": 514
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "r6",
+      "claim_id": "c4",
+      "subject_node_id": "n1",
+      "predicate_code": "CALLS_FOR",
+      "predicate_text": "",
+      "object_node_id": "n11",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "",
+      "evidence": [
+        {
+          "text": "kérte meg a Tisza szimpatizánsait, hogy még véletlenül se szavazzanak rájuk 2026-ban",
+          "start": 760,
+          "end": 842
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r7",
+      "claim_id": "c5",
+      "subject_node_id": "n1",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n11",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "",
+      "evidence": [
+        {
+          "text": "azt elismeri, hogy ezt a kormányt elsősorban a Tisza Párt válthatja le",
+          "start": 1177,
+          "end": 1245
+        }
+      ],
+      "confidence_llm": 0.9
+    },
+    {
+      "id": "r8",
+      "claim_id": "c5",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "szükség lesz még másokra",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Vona Gábor szerint a kormányváltáshoz a Tisza Párton kívül másokra is szükség lesz.",
+      "evidence": [
+        {
+          "text": "de rajtuk kívül szükség lesz még másokra",
+          "start": 1247,
+          "end": 1289
+        }
+      ],
+      "confidence_llm": 0.9
+    }
+  ]
+}

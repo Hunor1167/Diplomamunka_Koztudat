@@ -1,0 +1,157 @@
+{
+  "published_meta_keys": [
+    "article:published_time",
+    "og:article:published_time",
+    "publish_date",
+    "datepublished",
+    "pubdate",
+    "dc.date"
+  ],
+  "author_meta_keys": [
+    "author",
+    "article:author",
+    "og:article:author",
+    "parsely-author"
+  ],
+  "description_meta_keys": [
+    "description",
+    "og:description",
+    "twitter:description"
+  ],
+  "title_meta_keys": [
+    "og:title",
+    "twitter:title"
+  ],
+  "image_meta_keys": [
+    "og:image",
+    "twitter:image",
+    "twitter:image:src",
+    "image"
+  ],
+  "lang_meta_keys": [
+    "og:locale",
+    "language",
+    "content-language"
+  ],
+  "site_name_meta_keys": [
+    "og:site_name",
+    "application-name"
+  ],
+  "section_meta_keys": [
+    "article:section",
+    "section"
+  ],
+  "keywords_meta_keys": [
+    "keywords",
+    "news_keywords",
+    "article:tag",
+    "parsely-tags"
+  ],
+  "generic_body_region_tokens": [
+    "article-body",
+    "article__body",
+    "articlebody",
+    "content-body",
+    "entry-content",
+    "mrf-article-body",
+    "o-post__body",
+    "post-body",
+    "post__body",
+    "story-body"
+  ],
+  "source_body_region_tokens": {
+    "agrarszektor_rss": ["adelle", "article-content"],
+    "hirado_feed": ["hms_article_post_content", "hms_article_lead_content"],
+    "index_24ora_rss": ["cikk-torzs", "pp-cikk-torzs"],
+    "origo_publicapi": ["block-content"],
+    "vg_feed": ["block-content"],
+    "mandiner_publicapi": ["block-content"],
+    "portfolio_all_xml": ["pfarticle-section-content"],
+    "magyarnemzet_feed": ["article-text-formatter", "article-text", "article-lead-text"],
+    "hvg_rss": ["artbody", "free-body", "paid-body"],
+    "rtl_gateway_rss": [
+      "static-page__content--body",
+      "static-page__body",
+      "static-page__content",
+      "article-page__body",
+      "article-page__content",
+      "main-content"
+    ],
+    "site24_feed": ["u-onlyarticlepages"],
+    "site444_feed": ["slotarticle"],
+    "szeretlekmagyarorszag_feed": ["full-article", "slotarticle"],
+    "telex_rss": ["article-html-content", "chapter", "initial-block"],
+    "valaszonline_feed": ["single-article"]
+  },
+  "trafilatura_preferred_sources": [
+    "szeretlekmagyarorszag_feed"
+  ],
+  "body_noise_markers": [
+    "window.",
+    "googletag",
+    "tagging.render",
+    "data-translate-key",
+    "document.createelement",
+    "function(",
+    "weatherrefresh",
+    "műsorújság",
+    "musorujsag",
+    "kövesse az indexet facebookon",
+    "kovesse az indexet facebookon",
+    "ehhez a cikkhez ajánljuk",
+    "ehhez a cikkhez ajanljuk"
+  ],
+  "boilerplate_markers": [
+    "Miközben Ön ezt olvassa, valaki máshol már kattintott erre",
+    "Címoldalról ajánljuk",
+    "Legolvasottabb",
+    "Hírlevél-feliratkozás",
+    "Hírlevél feliratkozás",
+    "Feliratkozom",
+    "Kiadó:",
+    "Portfóliónk minőségi tartalmat jelent",
+    "Ehhez a cikkhez ajánljuk",
+    "Kövesse az Indexet Facebookon is",
+    "Ajánlóképek"
+  ],
+  "hungarian_months": {
+    "januar": 1,
+    "jan": 1,
+    "februar": 2,
+    "febr": 2,
+    "feb": 2,
+    "marcius": 3,
+    "mar": 3,
+    "aprilis": 4,
+    "apr": 4,
+    "majus": 5,
+    "maj": 5,
+    "junius": 6,
+    "jun": 6,
+    "julius": 7,
+    "jul": 7,
+    "augusztus": 8,
+    "aug": 8,
+    "szeptember": 9,
+    "szept": 9,
+    "oktober": 10,
+    "okt": 10,
+    "november": 11,
+    "nov": 11,
+    "december": 12,
+    "dec": 12
+  },
+  "inline_noise_regexes": [
+    "https?://\\S+\\.(?:jpg|jpeg|png|gif|webp)(?:\\?\\S*)?",
+    "(?:^|[\\s(])(?:fotó|foto|kép|kep|kiemelt kép|kiemelt kep|illusztráció|illusztracio|forrás|forras)\\s*:\\s*[^.!?()\\[\\]]{1,200}(?:[)\\]]|$)",
+    "Kövesse az Indexet Facebookon is!? ?Követem!?",
+    "Ehhez a cikkhez ajánljuk",
+    "Ajánlóképek"
+  ],
+  "leading_strip_regexes": [
+    "^[\\wÁÉÍÓÖŐÚÜŰáéíóöőúüű .'-]{3,80}\\s+\\d{4}\\.\\d{2}\\.\\d{2}\\.\\s+\\d{2}:\\d{2}\\s+",
+    "^.*?\\b(?:Tovább|Tovabb) a rovatra\\b\\s*"
+  ],
+  "gallery_title_regex": "(?:^|[\\s:|/-])(?:fotógaléria|fotogaleria|képgaléria|kepgaleria|galéria|galeria)\\b",
+  "liveblog_title_regex": "(?:\\bpercr[oő]l percre\\b|\\bélő\\b|\\belo\\b)"
+}

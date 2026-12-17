@@ -1,0 +1,488 @@
+sources:
+  - source_key: "regional_0627_feed"
+    display_name: "0627.hu"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://0627.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "regional_3100_feed"
+    display_name: "3100.hu"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://3100.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "behir_feed"
+    display_name: "Behir"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://behir.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "balassagyarmat_feed"
+    display_name: "Balassagyarmat"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://balassagyarmat.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "bonyhad_feed"
+    display_name: "Bonyhad"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://bonyhad.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "borsod24_feed"
+    display_name: "Borsod24"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://borsod24.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "civishir_feed"
+    display_name: "Civishir"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://civishir.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "cyberpress_feed"
+    display_name: "Cyberpress"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://cyberpress.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "dombovar_feed"
+    display_name: "Dombovar"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://dombovar.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "egerhirek_feed"
+    display_name: "EgerHirek"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://egerhirek.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "erdmost_feed"
+    display_name: "ErdMost"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://erdmost.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "fmc_feed"
+    display_name: "FMC"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://cms.fmc.hu/posts/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "godollo_feed"
+    display_name: "Godollo"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://godollo.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "halasmedia_feed"
+    display_name: "HalasMedia"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://halasmedia.hu/feed"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled: /feed and /rss return non-parseable HTML, no valid RSS endpoint found."
+
+  - source_key: "hatvan_feed"
+    display_name: "Hatvan"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://hatvan.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "hiros_feed"
+    display_name: "Hiros.hu"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://hiros.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "kecsup_feed"
+    display_name: "KecsUP"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://kecsup.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "komarom_feed"
+    display_name: "Komarom"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://komarom.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "komlomedia_feed"
+    display_name: "KomloMedia"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://komlomedia.hu/feed"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled: feed endpoint returns HTTP 502 in validation."
+
+  - source_key: "kormend_feed"
+    display_name: "Kormend"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://kormend.hu/feed"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled: /feed and /rss return HTML, no parseable RSS feed discovered."
+
+  - source_key: "koroshircentrum_feed"
+    display_name: "Koros Hircentrum"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://koroshircentrum.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "nagykanizsa_feed"
+    display_name: "Nagykanizsa"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://nagykanizsa.hu/feed"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled: /feed and /rss return HTML, no parseable RSS feed discovered."
+
+  - source_key: "oroscafe_feed"
+    display_name: "OrosCafe"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://oroscafe.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "papa_feed"
+    display_name: "Papa"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://papa.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "promenad24_feed"
+    display_name: "Promenad24"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://promenad24.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "sarvarvaros_feed"
+    display_name: "SarvarVaros"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://sarvarvaros.hu/feed"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled: /feed and /rss return HTML, no parseable RSS feed discovered."
+
+  - source_key: "szabolcsihir_feed"
+    display_name: "SzabolcsiHir"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://szabolcsihir.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szekszard_feed"
+    display_name: "Szekszard"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://szekszard.hu/feed"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled: /feed and /rss return HTML/login page, no parseable RSS feed discovered."
+
+  - source_key: "szentendre_feed"
+    display_name: "Szentendre"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://szentendre.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szentesimozaik_feed"
+    display_name: "Szentesi Mozaik"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://szentesimozaik.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szol24_feed"
+    display_name: "Szol24"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://szol24.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szolnok_feed"
+    display_name: "Szolnok"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://szolnok.hu/rss.php"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "vaconline_feed"
+    display_name: "VacOnline"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://vaconline.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "dehir_feed"
+    display_name: "Dehir"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://dehir.hu/rss.php"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "esztergom_feed"
+    display_name: "Esztergom"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.esztergom.hu/feed"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled: /feed and /rss return HTML, no parseable RSS feed discovered."
+
+  - source_key: "gyongyos_feed"
+    display_name: "Gyongyos"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.gyongyos.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "gyorplusz_feed"
+    display_name: "GyorPlusz"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.gyorplusz.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "kalohirek_feed"
+    display_name: "KaloHirek"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.kalohirek.hu/feed"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled: /feed and /rss return non-parseable HTML, no valid RSS endpoint found."
+
+  - source_key: "kaposvarmost_feed"
+    display_name: "KaposvarMost"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://kaposvarmost.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "kisvarda_feed"
+    display_name: "Kisvarda"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.kisvarda.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "ozd_feed"
+    display_name: "Ozd"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.ozd.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "mohacsiujsag_feed"
+    display_name: "MohacsiUjsag"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://feeds.feedburner.com/mohacsiujsag"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "pecsaktual_feed"
+    display_name: "PecsAktual"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.pecsaktual.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "pecsma_feed"
+    display_name: "PecsMa"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.pecsma.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "sopronihirek_feed"
+    display_name: "SoproniHirek"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.sopronihirek.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "sopronmedia_feed"
+    display_name: "SopronMedia"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://admin.sopronmedia.hu/rss.xml"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "tata_feed"
+    display_name: "Tata"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.tata.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "veszpremkukac_feed"
+    display_name: "VeszpremKukac"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.veszpremkukac.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "vehir_feed"
+    display_name: "Vehir"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://vehir.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "zalaegerszeg_feed"
+    display_name: "Zalaegerszeg"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://zalaegerszeg.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "ajka_feed"
+    display_name: "Ajka"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://ajka.hu/?feed=rss2"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "jaszbereny_feed"
+    display_name: "Jaszbereny"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.jaszbereny.hu/pages/jaszbereny/contents/rss/rss.xml"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "kapos_feed"
+    display_name: "Kapos.hu"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://kapos.hu/rss/hirek/legfrissebb_hirek.xml"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "karcag_feed"
+    display_name: "Karcag.hu"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://karcag.hu/rss.xml"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "mateszalka_feed"
+    display_name: "Mateszalka"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.mateszalka.hu/index.php?format=feed&type=rss"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "paszto_feed"
+    display_name: "Paszto"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://paszto.hu/rss.xml"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "salgotarjan_feed"
+    display_name: "Salgotarjan"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://salgotarjan.hu/?feed=rss2"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szeged_hu_feed"
+    display_name: "Szeged.hu"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://szeged.hu/rss/feed.xml"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szekesfehervar_feed"
+    display_name: "Szekesfehervar"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.szekesfehervar.hu/rss/news.xml"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "telepaks_feed"
+    display_name: "TelePaks"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.telepaks.net/rss.xml"
+    enabled: true
+    poll_interval_sec: 600

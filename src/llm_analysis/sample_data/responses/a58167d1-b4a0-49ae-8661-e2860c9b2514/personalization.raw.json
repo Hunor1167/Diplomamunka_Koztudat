@@ -1,0 +1,88 @@
+{
+  "id": "chatcmpl-DTJ7UrRqfrUKW9NETykyDJQ1h777e",
+  "object": "chat.completion",
+  "created": 1775877380,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "5",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": {
+        "content": [
+          {
+            "token": "5",
+            "logprob": -0.0380859375,
+            "bytes": [
+              53
+            ],
+            "top_logprobs": [
+              {
+                "token": "5",
+                "logprob": -0.0380859375,
+                "bytes": [
+                  53
+                ]
+              },
+              {
+                "token": "4",
+                "logprob": -3.2880859375,
+                "bytes": [
+                  52
+                ]
+              },
+              {
+                "token": "৫",
+                "logprob": -15.2880859375,
+                "bytes": [
+                  224,
+                  167,
+                  171
+                ]
+              },
+              {
+                "token": "۵",
+                "logprob": -15.9130859375,
+                "bytes": [
+                  219,
+                  181
+                ]
+              },
+              {
+                "token": "٥",
+                "logprob": -16.6630859375,
+                "bytes": [
+                  217,
+                  165
+                ]
+              }
+            ]
+          }
+        ],
+        "refusal": null
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2941,
+    "completion_tokens": 4,
+    "total_tokens": 2945,
+    "prompt_tokens_details": {
+      "cached_tokens": 2304,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

@@ -1,0 +1,431 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Menczer Tamás",
+      "mentions": [
+        {
+          "text": "Menczer Tamás",
+          "start": 0,
+          "end": 14,
+          "mention_type": "title"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Zelenszkij",
+      "mentions": [
+        {
+          "text": "Zelenszkij",
+          "start": 15,
+          "end": 25,
+          "mention_type": "title"
+        },
+        {
+          "text": "Zelenszkij",
+          "start": 148,
+          "end": 158,
+          "mention_type": "body"
+        },
+        {
+          "text": "Zelenszkij",
+          "start": 1294,
+          "end": 1304,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Ukrán külügyminisztérium",
+      "mentions": [
+        {
+          "text": "külügyminisztériuma",
+          "start": 26,
+          "end": 45,
+          "mention_type": "title"
+        },
+        {
+          "text": "ukrán külügyminisztérium",
+          "start": 154,
+          "end": 178,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péternek",
+          "start": 57,
+          "end": 72,
+          "mention_type": "body"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 160,
+          "end": 172,
+          "mention_type": "body"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 984,
+          "end": 996,
+          "mention_type": "body"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 1088,
+          "end": 1100,
+          "mention_type": "body"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 1309,
+          "end": 1321,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.6
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Pártnak",
+          "start": 77,
+          "end": 90,
+          "mention_type": "body"
+        },
+        {
+          "text": "Tisza Pártnak",
+          "start": 182,
+          "end": 195,
+          "mention_type": "body"
+        },
+        {
+          "text": "Tisza Párt",
+          "start": 274,
+          "end": 284,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n6",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Ukrajna",
+      "mentions": [
+        {
+          "text": "Ukrajna",
+          "start": 99,
+          "end": 106,
+          "mention_type": "body"
+        },
+        {
+          "text": "Ukrajna",
+          "start": 329,
+          "end": 336,
+          "mention_type": "body"
+        },
+        {
+          "text": "Ukrajna",
+          "start": 617,
+          "end": 624,
+          "mention_type": "body"
+        },
+        {
+          "text": "Ukrajna",
+          "start": 732,
+          "end": 739,
+          "mention_type": "body"
+        },
+        {
+          "text": "Ukrajna",
+          "start": 1135,
+          "end": 1142,
+          "mention_type": "body"
+        },
+        {
+          "text": "Ukrajna",
+          "start": 1393,
+          "end": 1400,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.85
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "EU",
+      "mentions": [
+        {
+          "text": "EU-hoz",
+          "start": 115,
+          "end": 121,
+          "mention_type": "body"
+        },
+        {
+          "text": "EU",
+          "start": 757,
+          "end": 759,
+          "mention_type": "body"
+        },
+        {
+          "text": "EU",
+          "start": 1345,
+          "end": 1347,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "NATO",
+      "mentions": [
+        {
+          "text": "NATO-hoz",
+          "start": 128,
+          "end": 136,
+          "mention_type": "body"
+        },
+        {
+          "text": "NATO",
+          "start": 770,
+          "end": 774,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n9",
+      "node_type": "EVENT",
+      "node_subtype": "",
+      "canonical_name": "Voks 2025",
+      "mentions": [
+        {
+          "text": "Voks 2025",
+          "start": 457,
+          "end": 466,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n10",
+      "node_type": "EVENT",
+      "node_subtype": "",
+      "canonical_name": "Zelenszkij-terv",
+      "mentions": [
+        {
+          "text": "Zelenszkij-terv",
+          "start": 652,
+          "end": 667,
+          "mention_type": "body"
+        }
+      ],
+      "confidence_llm": 0.97
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Menczer Tamás idéz az ukrán külügyminisztérium közleményéből, és válaszol rá.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "„Az ukrán külügyminisztérium közleményéből idézek, és olvasható a válaszom is.",
+          "start": 154,
+          "end": 234
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "c2",
+      "text": "Magyarország stratégiai érdeke, hogy Ukrajna ne csatlakozzon az EU-hoz és a NATO-hoz.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Magyarország stratégiai érdeke az, hogy Ukrajna se az EU-hoz, se a NATO-hoz ne csatlakozzon.",
+          "start": 99,
+          "end": 193
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c3",
+      "text": "Menczer Tamás szerint a Voks 2025 a magyar nép döntését és akaratát mutatja.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "A Voks 2025 a magyar nép döntését és akaratát mutatja!",
+          "start": 484,
+          "end": 539
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c4",
+      "text": "Menczer Tamás szerint a Zelenszkij-terv fenyegetést jelent Magyarországra.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "A Zelenszkij-terv iszonyú fenyegetés.",
+          "start": 674,
+          "end": 710
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "c5",
+      "text": "Menczer Tamás szerint Ukrajna EU-csatlakozása nem szolgálja Magyarország stratégiai érdekeit.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "„Meggyőződésünk, hogy Ukrajna Európai Unióhoz való csatlakozása Magyarország stratégiai érdekeit szolgálja.«",
+          "start": 1266,
+          "end": 1377
+        },
+        {
+          "text": "Ukrajna nem ilyen.",
+          "start": 1422,
+          "end": 1440
+        }
+      ],
+      "confidence_llm": 0.92
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n3",
+      "predicate_code": "APPROVES",
+      "predicate_text": "",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint az ukrán külügyminisztérium köszönetet mondott Magyar Péternek és a Tisza Pártnak.",
+      "evidence": [
+        {
+          "text": "„Hálásak vagyunk minden magyarnak, aki őszintén támogatja Ukrajnát.”",
+          "start": 237,
+          "end": 306
+        },
+        {
+          "text": "Értsd, köszönik a Tisza Pártnak a felmérést",
+          "start": 307,
+          "end": 350
+        }
+      ],
+      "confidence_llm": 0.91
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n6",
+      "predicate_code": "OPPOSES",
+      "predicate_text": "",
+      "object_node_id": "n7",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A szöveg szerint Ukrajna EU-csatlakozása ellen foglal állást a beszélő.",
+      "evidence": [
+        {
+          "text": "Ukrajna se az EU-hoz, se a NATO-hoz ne csatlakozzon.",
+          "start": 114,
+          "end": 166
+        }
+      ],
+      "confidence_llm": 0.9
+    },
+    {
+      "id": "r3",
+      "claim_id": "c2",
+      "subject_node_id": "n6",
+      "predicate_code": "OPPOSES",
+      "predicate_text": "",
+      "object_node_id": "n8",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A szöveg szerint Ukrajna NATO-csatlakozása ellen foglal állást a beszélő.",
+      "evidence": [
+        {
+          "text": "Ukrajna se az EU-hoz, se a NATO-hoz ne csatlakozzon.",
+          "start": 114,
+          "end": 166
+        }
+      ],
+      "confidence_llm": 0.9
+    },
+    {
+      "id": "r4",
+      "claim_id": "c3",
+      "subject_node_id": "n9",
+      "predicate_code": "OTHER",
+      "predicate_text": "mutatja",
+      "object_node_id": "",
+      "object_literal": "a magyar nép döntése és akarata",
+      "object_literal_type": "claim",
+      "relation_note": "Menczer Tamás a Voks 2025-öt a magyar nép döntésének és akaratának bemutatásaként értékeli.",
+      "evidence": [
+        {
+          "text": "A Voks 2025 a magyar nép döntését és akaratát mutatja!",
+          "start": 484,
+          "end": 539
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r5",
+      "claim_id": "c4",
+      "subject_node_id": "n10",
+      "predicate_code": "OTHER",
+      "predicate_text": "fenyegetés",
+      "object_node_id": "",
+      "object_literal": "Magyarország",
+      "object_literal_type": "LOCATION",
+      "relation_note": "A szöveg szerint a Zelenszkij-terv fenyegetést jelent Magyarország számára.",
+      "evidence": [
+        {
+          "text": "A Zelenszkij-terv iszonyú fenyegetés.",
+          "start": 674,
+          "end": 710
+        }
+      ],
+      "confidence_llm": 0.93
+    }
+  ]
+}

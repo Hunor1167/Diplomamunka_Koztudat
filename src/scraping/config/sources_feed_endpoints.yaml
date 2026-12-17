@@ -1,0 +1,109 @@
+sources:
+  - source_key: "site24_feed"
+    display_name: "24.hu"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://24.hu/feed/"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "site444_feed"
+    display_name: "444"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://444.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "vg_feed"
+    display_name: "Vilaggazdasag"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.vg.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "nepszava_feed"
+    display_name: "Nepszava"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://nepszava.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "magyarnemzet_feed"
+    display_name: "Magyar Nemzet"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://magyarnemzet.hu/feed"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "szeretlekmagyarorszag_feed"
+    display_name: "Szeretlek Magyarorszag"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.szeretlekmagyarorszag.hu/feed/"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "atlatszo_feed"
+    display_name: "Atlatszo"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://atlatszo.hu/feed/"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "valaszonline_feed"
+    display_name: "Valasz Online"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.valaszonline.hu/feed/"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "merce_feed"
+    display_name: "Merce"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://merce.hu/feed/"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "atv_feed"
+    display_name: "ATV"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://www.atv.hu/feed/"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "novekedes_feed"
+    display_name: "Novekedes"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://novekedes.hu/feed"
+    article_url_exclude_patterns:
+      - "^https?://(?:www\\.)?novekedes\\.hu/cimkek/"
+      - "^https?://(?:www\\.)?novekedes\\.hu/s/"
+    enabled: true
+    poll_interval_sec: 600
+
+  - source_key: "hirado_feed"
+    display_name: "Hirado"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://hirado.hu/feed/"
+    enabled: false
+    poll_interval_sec: 600
+    notes: "Disabled: observed HTTP 500 during validation."
+
+  - source_key: "noklapja_fooldal_feed"
+    display_name: "Nok Lapja"
+    source_type: "rss"
+    parser_profile: "feed_endpoint"
+    feed_url: "https://noklapja.hu/rss"
+    enabled: true
+    poll_interval_sec: 600
+    notes: "Using article feed endpoint (/rss); /fooldal/feed was comments/empty during validation."

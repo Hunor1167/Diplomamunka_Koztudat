@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Gazdasági Atom Hírfolyam</title>
+  <id>urn:koztudat:sample-atom</id>
+  <updated>2026-02-20T10:00:00Z</updated>
+  <entry>
+    <title>Kamatdöntés előtt a jegybank monetáris tanácsa</title>
+    <id>atom-entry-001</id>
+    <updated>2026-02-20T08:45:00Z</updated>
+    <link rel="alternate" href="https://www.portfolio.hu/gazdasag/20260220/kamatdontes-elott-a-jegybank-123456?utm_medium=atom" />
+    <summary>A piaci elemzők többsége változatlan alapkamatra számít a jövő heti ülésen.</summary>
+  </entry>
+</feed>

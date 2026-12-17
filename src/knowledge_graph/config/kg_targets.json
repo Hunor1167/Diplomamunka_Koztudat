@@ -1,0 +1,14 @@
+[
+  {"key": "magyar_peter", "kind": "person", "variants": ["magyar péter", "magyar peter"]},
+  {"key": "orban_viktor", "kind": "person", "variants": ["orbán viktor", "orban viktor", "orbán", "orban"]},
+  {"key": "dobrev_klara", "kind": "person", "variants": ["dobrev klára", "dobrev klara"]},
+  {"key": "gyurcsany_ferenc", "kind": "person", "variants": ["gyurcsány ferenc", "gyurcsany ferenc"]},
+  {"key": "toroczkai_laszlo", "kind": "person", "variants": ["toroczkai lászló", "toroczkai laszlo"]},
+  {"key": "nagy_david", "kind": "person", "variants": ["nagy dávid", "nagy david"]},
+  {"key": "tisza", "kind": "party", "variants": ["tisza párt", "tisza part", "tisza"]},
+  {"key": "fidesz", "kind": "party", "variants": ["fidesz-kdnp", "fidesz kdnp", "fidesz"]},
+  {"key": "dk", "kind": "party", "variants": ["demokratikus koalíció", "demokratikus koalicio", " dk ", " dk,", " dk.", "(dk)", "a dk"]},
+  {"key": "momentum", "kind": "party", "variants": ["momentum"]},
+  {"key": "mi_hazank", "kind": "party", "variants": ["mi hazánk", "mi hazank"]},
+  {"key": "mkkp", "kind": "party", "variants": ["magyar kétfarkú kutya párt", "magyar ketfarku kutya part", "mkkp", "kutyapárt", "kutyapart"]}
+]

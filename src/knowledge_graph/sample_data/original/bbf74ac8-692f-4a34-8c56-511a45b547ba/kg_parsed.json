@@ -1,0 +1,426 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán Viktor",
+      "mentions": [
+        {
+          "text": "Orbán Viktor",
+          "start": 0,
+          "end": 12,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán",
+          "start": 297,
+          "end": 303,
+          "mention_type": "short"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 639,
+          "end": 651,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán",
+          "start": 735,
+          "end": 741,
+          "mention_type": "short"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 847,
+          "end": 859,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán",
+          "start": 983,
+          "end": 989,
+          "mention_type": "short"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 1107,
+          "end": 1119,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Brüsszel",
+      "mentions": [
+        {
+          "text": "Brüsszel",
+          "start": 120,
+          "end": 128,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Brüsszel",
+          "start": 444,
+          "end": 452,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Brüsszel",
+          "start": 694,
+          "end": 702,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Brüsszel",
+          "start": 874,
+          "end": 882,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Pártot",
+          "start": 665,
+          "end": 677,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Tisza Párt",
+          "start": 680,
+          "end": 690,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "DK",
+      "mentions": [
+        {
+          "text": "DK",
+          "start": 713,
+          "end": 715,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Ursula von der Leyen",
+      "mentions": [
+        {
+          "text": "Ursula von der Leyen",
+          "start": 492,
+          "end": 512,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n6",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "EU",
+      "mentions": [
+        {
+          "text": "Európai Unió",
+          "start": 185,
+          "end": 198,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "EU",
+          "start": 200,
+          "end": 202,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "EU",
+          "start": 449,
+          "end": 451,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "EU",
+          "start": 828,
+          "end": 830,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "NATO",
+      "mentions": [
+        {
+          "text": "NATO-csúcsról",
+          "start": 539,
+          "end": 552,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "NATO-tagságát",
+          "start": 577,
+          "end": 590,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "n8",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Volodimir Zelenszkij",
+      "mentions": [
+        {
+          "text": "Volodimir Zelenszkij",
+          "start": 1025,
+          "end": 1045,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n9",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Kapu Tibor",
+      "mentions": [
+        {
+          "text": "Kapu Tibor",
+          "start": 1127,
+          "end": 1137,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.95
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Orbán Viktor szerint Brüsszel rakta össze a Tisza Pártot, hogy leváltsa a kormányt.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Orbán Viktor szerint Brüsszel rakta össze a Tisza Pártot, hogy leváltsa a kormányt",
+          "start": 639,
+          "end": 720
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c2",
+      "text": "Orbán Viktor szerint Brüsszel úgy viselkedik, mint Moszkva.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Orbán szerint az Európai Unió most pontosan úgy működik, mint a szovjet időkben Moszkva",
+          "start": 444,
+          "end": 531
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c3",
+      "text": "Orbán Viktor szerint Ursula von der Leyen a brezsnyevesedés útjára lépett.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Ursula von der Leyen szerinte a „brezsnyevesedés” útjára lépett",
+          "start": 874,
+          "end": 939
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c4",
+      "text": "Orbán Viktor szerint Ukrajna uniós tagsága pillanatok alatt fegyveres konfliktusba sodorná az EU-t, így Magyarországot is.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "Ukrajna uniós tagsága pillanatok alatt fegyveres konfliktusba sodorná az Európai Uniót (EU), így Magyarországot is",
+          "start": 185,
+          "end": 302
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c5",
+      "text": "Orbán Viktor szerint a NATO-csúcson a magyar álláspont többségbe került az ukrán gyors NATO-tagság elutasításában.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "ott legalább sikerült többségbe vinni a magyar álláspontot. A tagállamok zöme elutasítja Ukrajna gyors NATO-tagságát",
+          "start": 541,
+          "end": 656
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n2",
+      "predicate_code": "OTHER",
+      "predicate_text": "rakta össze",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint Orbán Viktor azt állította, hogy Brüsszel szervezte meg a Tisza Pártot a kormány leváltására.",
+      "evidence": [
+        {
+          "text": "Brüsszel rakta össze a Tisza Pártot, hogy leváltsa a kormányt",
+          "start": 694,
+          "end": 756
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r2",
+      "claim_id": "c1",
+      "subject_node_id": "n2",
+      "predicate_code": "OTHER",
+      "predicate_text": "együtt képviselni akarja az uniós érdekeket Magyarországon",
+      "object_node_id": "n4",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A szöveg szerint Brüsszel a Tisza Pártot a DK-val együtt uniós érdekeket képviselő szereplőként írja le.",
+      "evidence": [
+        {
+          "text": "a DK-val együtt uniós érdekeket képviseljen Magyarországon",
+          "start": 706,
+          "end": 765
+        }
+      ],
+      "confidence_llm": 0.91
+    },
+    {
+      "id": "r3",
+      "claim_id": "c2",
+      "subject_node_id": "n2",
+      "predicate_code": "OTHER",
+      "predicate_text": "úgy viselkedik, mint Moszkva",
+      "object_node_id": "n6",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Orbán Viktor az EU/brüsszeli működést a moszkvai, szovjet típusú parancsosztogatáshoz hasonlította.",
+      "evidence": [
+        {
+          "text": "az Európai Unió most pontosan úgy működik, mint a szovjet időkben Moszkva",
+          "start": 444,
+          "end": 518
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r4",
+      "claim_id": "c3",
+      "subject_node_id": "n5",
+      "predicate_code": "OTHER",
+      "predicate_text": "a brezsnyevesedés útjára lépett",
+      "object_node_id": "n6",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint Orbán Viktor Ursula von der Leyent a brezsnyevesedéshez hasonlította az EU-vezetés kapcsán.",
+      "evidence": [
+        {
+          "text": "Ursula von der Leyen szerinte a „brezsnyevesedés” útjára lépett",
+          "start": 874,
+          "end": 939
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r5",
+      "claim_id": "c4",
+      "subject_node_id": "n6",
+      "predicate_code": "OTHER",
+      "predicate_text": "Ukrajna uniós tagsága fegyveres konfliktusba sodorna",
+      "object_node_id": "n8",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Orbán Viktor szerint az ukrán EU-csatlakozás közvetlen biztonsági kockázatot jelentene az EU-ra és Magyarországra.",
+      "evidence": [
+        {
+          "text": "Ukrajna uniós tagsága pillanatok alatt fegyveres konfliktusba sodorná az Európai Uniót (EU), így Magyarországot is",
+          "start": 185,
+          "end": 302
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r6",
+      "claim_id": "c5",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "többségbe vitte a magyar álláspontot",
+      "object_node_id": "n7",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint Orbán Viktor a NATO-csúcson sikerként említette, hogy a magyar álláspont többségbe került Ukrajna gyors NATO-tagságának elutasításában.",
+      "evidence": [
+        {
+          "text": "ott legalább sikerült többségbe vinni a magyar álláspontot",
+          "start": 541,
+          "end": 599
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r7",
+      "claim_id": "c5",
+      "subject_node_id": "n7",
+      "predicate_code": "REJECTS",
+      "predicate_text": "",
+      "object_node_id": "n8",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A szöveg szerint a tagállamok zöme elutasítja Ukrajna gyors NATO-tagságát.",
+      "evidence": [
+        {
+          "text": "A tagállamok zöme elutasítja Ukrajna gyors NATO-tagságát",
+          "start": 601,
+          "end": 656
+        }
+      ],
+      "confidence_llm": 0.94
+    }
+  ]
+}

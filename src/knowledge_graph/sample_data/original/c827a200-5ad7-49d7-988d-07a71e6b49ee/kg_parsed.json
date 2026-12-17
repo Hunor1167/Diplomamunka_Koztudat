@@ -1,0 +1,499 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán Viktor",
+      "mentions": [
+        {
+          "text": "Orbán Viktor",
+          "start": 70,
+          "end": 83,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 119,
+          "end": 132,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán",
+          "start": 165,
+          "end": 171,
+          "mention_type": "short"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 522,
+          "end": 535,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán",
+          "start": 681,
+          "end": 687,
+          "mention_type": "short"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 1073,
+          "end": 1086,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán",
+          "start": 1198,
+          "end": 1204,
+          "mention_type": "short"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 1385,
+          "end": 1398,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán",
+          "start": 1600,
+          "end": 1606,
+          "mention_type": "short"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 2110,
+          "end": 2123,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Orbán",
+          "start": 2441,
+          "end": 2447,
+          "mention_type": "short"
+        },
+        {
+          "text": "Orbán Viktor",
+          "start": 2631,
+          "end": 2644,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "DK",
+      "mentions": [
+        {
+          "text": "DK",
+          "start": 463,
+          "end": 465,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "DK",
+          "start": 883,
+          "end": 885,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n3",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Dobrev Klára",
+      "mentions": [
+        {
+          "text": "Dobrev Klára",
+          "start": 475,
+          "end": 487,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n4",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 822,
+          "end": 834,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Magyar Péter",
+          "start": 1180,
+          "end": 1192,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n5",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 802,
+          "end": 812,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Tisza",
+          "start": 1580,
+          "end": 1585,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n6",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Jobbik",
+      "mentions": [
+        {
+          "text": "Jobbik",
+          "start": 995,
+          "end": 1001,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Jobbik",
+          "start": 2173,
+          "end": 2179,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n7",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Toroczkai László",
+      "mentions": [
+        {
+          "text": "Toroczkai László",
+          "start": 1270,
+          "end": 1286,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Toroczkai",
+          "start": 1528,
+          "end": 1537,
+          "mention_type": "short"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Mi Hazánk",
+      "mentions": [
+        {
+          "text": "Mi Hazánk",
+          "start": 1406,
+          "end": 1415,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "Mi Hazánk",
+          "start": 2028,
+          "end": 2037,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n9",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Momentum",
+      "mentions": [
+        {
+          "text": "Momentum",
+          "start": 1830,
+          "end": 1838,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n10",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Tompos Márton",
+      "mentions": [
+        {
+          "text": "Tompos Márton",
+          "start": 1839,
+          "end": 1852,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n11",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "MSZP",
+      "mentions": [
+        {
+          "text": "MSZP",
+          "start": 2327,
+          "end": 2331,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "MSZP",
+          "start": 3207,
+          "end": 3211,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Orbán Viktor egy teljesen másik valóságban él.",
+      "speaker_node_id": "n4",
+      "evidence": [
+        {
+          "text": "Orbán Viktor egy teljesen másik valóságban él",
+          "start": 195,
+          "end": 241
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "c2",
+      "text": "A miniszterelnök pityókás tsz-elnökként viselkedett.",
+      "speaker_node_id": "n4",
+      "evidence": [
+        {
+          "text": "pityókás tsz-elnökként viselkedett a miniszterelnök",
+          "start": 878,
+          "end": 931
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "c3",
+      "text": "2025 az áttörés éve helyett inkább a beszakadás éve lesz.",
+      "speaker_node_id": "n10",
+      "evidence": [
+        {
+          "text": "Orbán szerint 2025 az áttörés éve. Szerintem inkább a beszakadás éve",
+          "start": 1800,
+          "end": 1870
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "c4",
+      "text": "Orbán Viktor idei évértékelője egy párhuzamos valóságban élő vezető benyomását keltette.",
+      "speaker_node_id": "n7",
+      "evidence": [
+        {
+          "text": "Orbán Viktor évértékelője alapján világossá vált, hogy a miniszterelnök egy párhuzamos valóságban él",
+          "start": 2977,
+          "end": 3078
+        }
+      ],
+      "confidence_llm": 0.93
+    },
+    {
+      "id": "c5",
+      "text": "Orbán Viktor elvesztette a kapcsolatát a valósággal.",
+      "speaker_node_id": "n11",
+      "evidence": [
+        {
+          "text": "Orbán elvesztette a kapcsolatát a valósággal",
+          "start": 3128,
+          "end": 3175
+        }
+      ],
+      "confidence_llm": 0.9
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "él egy másik valóságban",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikk szerint ezt Dobrev Klára állította Orbán Viktorról.",
+      "evidence": [
+        {
+          "text": "Orbán Viktor egy teljesen másik valóságban él; mindenről beszélt, csak a problémákról nem",
+          "start": 195,
+          "end": 284
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "úgy viselkedett, mint egy megfáradt, pityókás tsz-elnök",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Magyar Péter így jellemezte Orbán Viktor viselkedését az évértékelő beszéd kapcsán.",
+      "evidence": [
+        {
+          "text": "A miniszterelnök úgy viselkedett, mint egy megfáradt, pityókás tsz-elnök",
+          "start": 860,
+          "end": 931
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "r3",
+      "claim_id": "c3",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "2025 az áttörés éveként bejelenti",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Tompos Márton Orbán állítására reagált azzal, hogy szerinte inkább a beszakadás éve jön.",
+      "evidence": [
+        {
+          "text": "Orbán szerint 2025 az áttörés éve. Szerintem inkább a beszakadás éve",
+          "start": 1800,
+          "end": 1870
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "r4",
+      "claim_id": "c4",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "párhuzamos valóságban él",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Toroczkai László Orbán Viktor beszédét így értékelte.",
+      "evidence": [
+        {
+          "text": "Orbán Viktor évértékelője alapján világossá vált, hogy a miniszterelnök egy párhuzamos valóságban él",
+          "start": 2977,
+          "end": 3078
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r5",
+      "claim_id": "c5",
+      "subject_node_id": "n1",
+      "predicate_code": "OTHER",
+      "predicate_text": "elvesztette a kapcsolatát a valósággal",
+      "object_node_id": "",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Az MSZP közleménye szerint Orbán már nem látja a valós problémákat.",
+      "evidence": [
+        {
+          "text": "Orbán elvesztette a kapcsolatát a valósággal",
+          "start": 3128,
+          "end": 3175
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "r6",
+      "claim_id": "c1",
+      "subject_node_id": "n2",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A DK kritizálta Orbán Viktor évértékelőjét, milliárdosok évértékelőjének nevezve azt.",
+      "evidence": [
+        {
+          "text": "A DK szerint „Orbán a milliárdosok évértékelőjét tartotta meg”",
+          "start": 463,
+          "end": 525
+        }
+      ],
+      "confidence_llm": 0.94
+    },
+    {
+      "id": "r7",
+      "claim_id": "c2",
+      "subject_node_id": "n5",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A Tisza Párt elnöke erősen bírálta Orbán beszédét és annak tartalmát.",
+      "evidence": [
+        {
+          "text": "A miniszterelnök úgy viselkedett, mint egy megfáradt, pityókás tsz-elnök",
+          "start": 860,
+          "end": 931
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r8",
+      "claim_id": "c3",
+      "subject_node_id": "n9",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A Momentum elnöke szerint Orbán 2025-re vonatkozó ígérete helyett inkább visszaesés jön.",
+      "evidence": [
+        {
+          "text": "Orbán szerint 2025 az áttörés éve. Szerintem inkább a beszakadás éve",
+          "start": 1800,
+          "end": 1870
+        }
+      ],
+      "confidence_llm": 0.95
+    }
+  ]
+}

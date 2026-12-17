@@ -1,0 +1,10 @@
+sources:
+  - source_key: "rtl_gateway_rss"
+    display_name: "RTL Gateway"
+    source_type: "rss"
+    parser_profile: "rtl_gateway"
+    feed_url: "https://rss.rtl.hu/"
+    article_url_exclude_patterns:
+      - "^https?://rtl\\.hu/horoszkop(?:/|$)"
+    enabled: true
+    poll_interval_sec: 600

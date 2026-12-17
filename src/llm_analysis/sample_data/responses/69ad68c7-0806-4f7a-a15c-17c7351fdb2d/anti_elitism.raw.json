@@ -1,0 +1,84 @@
+{
+  "id": "chatcmpl-DTJ7q5jvFiQDDZbXzfrjeEAfWSG5h",
+  "object": "chat.completion",
+  "created": 1775877402,
+  "model": "gpt-5.4-mini-2026-03-17",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "1",
+        "refusal": null,
+        "annotations": []
+      },
+      "logprobs": {
+        "content": [
+          {
+            "token": "1",
+            "logprob": -2.6702880859375e-05,
+            "bytes": [
+              49
+            ],
+            "top_logprobs": [
+              {
+                "token": "1",
+                "logprob": -2.6702880859375e-05,
+                "bytes": [
+                  49
+                ]
+              },
+              {
+                "token": "2",
+                "logprob": -12.50002670288086,
+                "bytes": [
+                  50
+                ]
+              },
+              {
+                "token": "১",
+                "logprob": -15.37502670288086,
+                "bytes": [
+                  224,
+                  167,
+                  167
+                ]
+              },
+              {
+                "token": "<|end|>",
+                "logprob": -15.62502670288086,
+                "bytes": null
+              },
+              {
+                "token": "3",
+                "logprob": -15.62502670288086,
+                "bytes": [
+                  51
+                ]
+              }
+            ]
+          }
+        ],
+        "refusal": null
+      },
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1118,
+    "completion_tokens": 4,
+    "total_tokens": 1122,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "audio_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "audio_tokens": 0,
+      "accepted_prediction_tokens": 0,
+      "rejected_prediction_tokens": 0
+    }
+  },
+  "service_tier": "default",
+  "system_fingerprint": null
+}

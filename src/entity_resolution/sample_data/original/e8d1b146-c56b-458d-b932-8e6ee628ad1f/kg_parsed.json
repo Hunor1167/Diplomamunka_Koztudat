@@ -1,0 +1,357 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Orbán Viktor",
+      "mentions": [
+        {
+          "text": "Orbán Viktor",
+          "start": 215,
+          "end": 228,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "a miniszterelnök",
+          "start": 239,
+          "end": 255,
+          "mention_type": "role"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Párbeszéd – ZÖLDEK",
+      "mentions": [
+        {
+          "text": "Párbeszéd – ZÖLDEK",
+          "start": 603,
+          "end": 621,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n3",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Barabás Richárd",
+      "mentions": [
+        {
+          "text": "Barabás Richárd",
+          "start": 623,
+          "end": 638,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Demokratikus Koalíció",
+      "mentions": [
+        {
+          "text": "Demokratikus Koalíció",
+          "start": 1074,
+          "end": 1095,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "DK",
+          "start": 1100,
+          "end": 1102,
+          "mention_type": "abbrev"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n5",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Dobrev Klára",
+      "mentions": [
+        {
+          "text": "Dobrev Klára",
+          "start": 1042,
+          "end": 1054,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n6",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Toroczkai László",
+      "mentions": [
+        {
+          "text": "Toroczkai László",
+          "start": 1582,
+          "end": 1598,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Mi Hazánk",
+      "mentions": [
+        {
+          "text": "Mi Hazánk",
+          "start": 1567,
+          "end": 1576,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Jobbik",
+      "mentions": [
+        {
+          "text": "Jobbik",
+          "start": 2296,
+          "end": 2302,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n9",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "MSZP",
+      "mentions": [
+        {
+          "text": "MSZP",
+          "start": 2945,
+          "end": 2949,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n10",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "TISZA Párt",
+      "mentions": [
+        {
+          "text": "TISZA Párt",
+          "start": 3503,
+          "end": 3513,
+          "mention_type": "canonical"
+        },
+        {
+          "text": "TISZA",
+          "start": 4463,
+          "end": 4468,
+          "mention_type": "abbrev"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n11",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 3490,
+          "end": 3502,
+          "mention_type": "canonical"
+        }
+      ],
+      "confidence_llm": 0.99
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "A Párbeszéd – ZÖLDEK élesen bírálta Orbán Viktor békepárti állításait.",
+      "speaker_node_id": "n3",
+      "evidence": [
+        {
+          "text": "Párbeszéd – ZÖLDEK: Orbán a békepártiság ellen",
+          "start": 603,
+          "end": 649
+        }
+      ],
+      "confidence_llm": 0.91
+    },
+    {
+      "id": "c2",
+      "text": "A Demokratikus Koalíció szerint Orbán Viktor az évértékelőn a gazdagok és saját körének érdekeit képviselte.",
+      "speaker_node_id": "n5",
+      "evidence": [
+        {
+          "text": "Demokratikus Koalíció: Orbán a milliárdosok évértékelőjét tartotta",
+          "start": 1074,
+          "end": 1138
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "c3",
+      "text": "A Mi Hazánk szerint Orbán Viktor egy párhuzamos valóságban él.",
+      "speaker_node_id": "n6",
+      "evidence": [
+        {
+          "text": "Mi Hazánk: Orbán a párhuzamos valóságban él",
+          "start": 1567,
+          "end": 1610
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c4",
+      "text": "Az MSZP szerint Orbán Viktor beszéde retorikai játék volt, és a párt azt kérdezte: \"mibű, miniszterelnök úr?\"",
+      "speaker_node_id": "n9",
+      "evidence": [
+        {
+          "text": "MSZP: Mibű?",
+          "start": 2945,
+          "end": 2958
+        },
+        {
+          "text": "„Inkább emeljék meg a nyugdíjakat! A családi adókedvezmények óriási kiadásokat jelentenek, de mi csak azt kérdezzük: mibű, miniszterelnök úr?”",
+          "start": 3325,
+          "end": 3460
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "c5",
+      "text": "A TISZA Párt szerint Orbán Viktor nem adott választ a kormány okozta súlyos problémákra.",
+      "speaker_node_id": "n11",
+      "evidence": [
+        {
+          "text": "A TISZA Párt szerint Orbán retteg, mert tudja, hogy a Fidesz elvesztette a magyar emberek támogatását.",
+          "start": 4470,
+          "end": 4574
+        }
+      ],
+      "confidence_llm": 0.93
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n3",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Barabás Richárd a Párbeszéd – ZÖLDEK nevében Orbán Viktor békepárti állításait bírálta.",
+      "evidence": [
+        {
+          "text": "„Hogy’ lehet békepárti az, aki a 21. század legveszélyesebb agresszorát, Vlagyimir Putyint védi?”",
+          "start": 721,
+          "end": 822
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n5",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Dobrev Klára Orbán Viktor beszédét a gazdagok érdekeit szolgálónak nevezte.",
+      "evidence": [
+        {
+          "text": "Orbán beszédét a gazdagok, különösen a miniszterelnök családja és üzleti köre érdekeit képviselő évértékelőnek tartotta.",
+          "start": 1140,
+          "end": 1259
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "r3",
+      "claim_id": "c3",
+      "subject_node_id": "n6",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Toroczkai László szerint Orbán Viktor nem veszi észre az ország valós problémáit.",
+      "evidence": [
+        {
+          "text": "Orbán Viktor évértékelője alapján világossá vált, hogy a miniszterelnök egy párhuzamos valóságban él",
+          "start": 1697,
+          "end": 1798
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r4",
+      "claim_id": "c4",
+      "subject_node_id": "n9",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Az MSZP Orbán Viktor beszédét retorikai játéknak és a valós problémák elterelésének nevezte.",
+      "evidence": [
+        {
+          "text": "Orbán évértékelője egy retorikai játék volt",
+          "start": 2972,
+          "end": 3015
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r5",
+      "claim_id": "c5",
+      "subject_node_id": "n11",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Magyar Péter élesen bírálta Orbán Viktor évértékelőjét és a kormány teljesítményét.",
+      "evidence": [
+        {
+          "text": "Magyar Péter különösen élesen bírálta a miniszterelnök évértékelőjét",
+          "start": 3490,
+          "end": 3560
+        }
+      ],
+      "confidence_llm": 0.98
+    }
+  ]
+}

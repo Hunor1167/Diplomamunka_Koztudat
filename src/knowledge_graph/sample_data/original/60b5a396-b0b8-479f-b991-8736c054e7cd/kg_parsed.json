@@ -1,0 +1,374 @@
+{
+  "warnings": [],
+  "nodes": [
+    {
+      "id": "n1",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Magyar Péter",
+      "mentions": [
+        {
+          "text": "Magyar Péter",
+          "start": 12,
+          "end": 25,
+          "mention_type": "full_name"
+        },
+        {
+          "text": "a Tisza Párt elnöke",
+          "start": 2893,
+          "end": 2912,
+          "mention_type": "role_desc"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n2",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Tisza Párt",
+      "mentions": [
+        {
+          "text": "Tisza Párt",
+          "start": 47,
+          "end": 57,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "n3",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Fidesz",
+      "mentions": [
+        {
+          "text": "Fidesz",
+          "start": 256,
+          "end": 262,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n4",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Závecz Research",
+      "mentions": [
+        {
+          "text": "Závecz Research",
+          "start": 306,
+          "end": 321,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n5",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Závecz Tibor",
+      "mentions": [
+        {
+          "text": "Závecz Tibor",
+          "start": 1568,
+          "end": 1580,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n6",
+      "node_type": "PERSON",
+      "node_subtype": "",
+      "canonical_name": "Nagy Attila Tibor",
+      "mentions": [
+        {
+          "text": "Nagy Attila Tibor",
+          "start": 2502,
+          "end": 2519,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n7",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "DK",
+      "mentions": [
+        {
+          "text": "DK",
+          "start": 595,
+          "end": 597,
+          "mention_type": "abbrev"
+        },
+        {
+          "text": "a DK elnöke",
+          "start": 2934,
+          "end": 2945,
+          "mention_type": "role_desc"
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "n8",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Mi Hazánk",
+      "mentions": [
+        {
+          "text": "Mi Hazánk",
+          "start": 616,
+          "end": 625,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "n9",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Kétfarkú Kutyapárt",
+      "mentions": [
+        {
+          "text": "Kétfarkú Kutyapárt",
+          "start": 670,
+          "end": 688,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "n10",
+      "node_type": "ORGANIZATION",
+      "node_subtype": "",
+      "canonical_name": "Momentum",
+      "mentions": [
+        {
+          "text": "Momentum",
+          "start": 723,
+          "end": 731,
+          "mention_type": "full_name"
+        }
+      ],
+      "confidence_llm": 0.96
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "text": "Magyar Péter szerint nem lenne meglepő, ha a következő megbízható kutatásban már a Tisza Párt vezetne a Fidesz előtt.",
+      "speaker_node_id": "n1",
+      "evidence": [
+        {
+          "text": "nem lennék meglepődve, hogyha a következő megbízható kutatásban már a Tisza Párt vezetne az állampárt előtt",
+          "start": 1749,
+          "end": 1857
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "c2",
+      "text": "A Závecz Research friss kutatása szerint a biztos szavazók között a Fidesz 39, a Tisza Párt 35 százalékon áll.",
+      "speaker_node_id": "n4",
+      "evidence": [
+        {
+          "text": "A biztos szavazók körében a Fidesz 39 százalékon, a Tisza Párt pedig 35 százalékon áll.",
+          "start": 577,
+          "end": 666
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "c3",
+      "text": "A Závecz Tibor által idézett értelmezés szerint a Tisza Párt egyedüli kihívóvá vált az ellenzéki oldalon a Fidesznek.",
+      "speaker_node_id": "n5",
+      "evidence": [
+        {
+          "text": "egyedüli kihívójává vált az ellenzéki oldalon a Fidesznek",
+          "start": 1683,
+          "end": 1740
+        }
+      ],
+      "confidence_llm": 0.96
+    },
+    {
+      "id": "c4",
+      "text": "Nagy Attila Tibor szerint a baloldali pártok belefulladtak a Tiszába.",
+      "speaker_node_id": "n6",
+      "evidence": [
+        {
+          "text": "A baloldali pártok belefulladtak a Tiszába",
+          "start": 2518,
+          "end": 2560
+        }
+      ],
+      "confidence_llm": 0.98
+    },
+    {
+      "id": "c5",
+      "text": "Nagy Attila Tibor szerint Magyar Péter testesíti meg leginkább a kormányváltás reményét.",
+      "speaker_node_id": "n6",
+      "evidence": [
+        {
+          "text": "Magyar Péter testesíti meg leginkább a kormányváltás reményét",
+          "start": 2756,
+          "end": 2817
+        }
+      ],
+      "confidence_llm": 0.98
+    }
+  ],
+  "relations": [
+    {
+      "id": "r1",
+      "claim_id": "c1",
+      "subject_node_id": "n1",
+      "predicate_code": "LEADS",
+      "predicate_text": "",
+      "object_node_id": "n2",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A cikkben Magyar Pétert a Tisza Párt elnökeként azonosítják, és ő nyilatkozik a párt jövőbeli vezető pozíciójáról.",
+      "evidence": [
+        {
+          "text": "a Tisza Párt elnöke",
+          "start": 2893,
+          "end": 2912
+        },
+        {
+          "text": "nem lennék meglepődve, hogyha a következő megbízható kutatásban már a Tisza Párt vezetne az állampárt előtt",
+          "start": 1749,
+          "end": 1857
+        }
+      ],
+      "confidence_llm": 0.97
+    },
+    {
+      "id": "r2",
+      "claim_id": "c2",
+      "subject_node_id": "n4",
+      "predicate_code": "OTHER",
+      "predicate_text": "publishes_poll_results",
+      "object_node_id": "",
+      "object_literal": "Fidesz 39%; Tisza Párt 35% a biztos szavazók körében",
+      "object_literal_type": "measurement",
+      "relation_note": "A cikk a Závecz Research kutatásának számait ismerteti a biztos szavazók körében.",
+      "evidence": [
+        {
+          "text": "A biztos szavazók körében a Fidesz 39 százalékon, a Tisza Párt pedig 35 százalékon áll.",
+          "start": 577,
+          "end": 666
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r3",
+      "claim_id": "c2",
+      "subject_node_id": "n3",
+      "predicate_code": "OTHER",
+      "predicate_text": "poll_result",
+      "object_node_id": "",
+      "object_literal": "39% a biztos szavazók körében",
+      "object_literal_type": "measurement",
+      "relation_note": "A kutatás a Fidesz támogatottságát 39 százalékra teszi a biztos választók között.",
+      "evidence": [
+        {
+          "text": "a Fidesz 39 százalékon",
+          "start": 577,
+          "end": 599
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r4",
+      "claim_id": "c2",
+      "subject_node_id": "n2",
+      "predicate_code": "OTHER",
+      "predicate_text": "poll_result",
+      "object_node_id": "",
+      "object_literal": "35% a biztos szavazók körében",
+      "object_literal_type": "measurement",
+      "relation_note": "A kutatás a Tisza Párt támogatottságát 35 százalékra teszi a biztos választók között.",
+      "evidence": [
+        {
+          "text": "a Tisza Párt pedig 35 százalékon áll",
+          "start": 601,
+          "end": 637
+        }
+      ],
+      "confidence_llm": 0.99
+    },
+    {
+      "id": "r5",
+      "claim_id": "c3",
+      "subject_node_id": "n2",
+      "predicate_code": "OPPOSES",
+      "predicate_text": "",
+      "object_node_id": "n3",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A szöveg szerint a Tisza Párt az ellenzéki oldalon a Fidesz egyedüli kihívójává vált.",
+      "evidence": [
+        {
+          "text": "egyedüli kihívójává vált az ellenzéki oldalon a Fidesznek",
+          "start": 1683,
+          "end": 1740
+        }
+      ],
+      "confidence_llm": 0.95
+    },
+    {
+      "id": "r6",
+      "claim_id": "c4",
+      "subject_node_id": "n6",
+      "predicate_code": "CRITICIZES",
+      "predicate_text": "",
+      "object_node_id": "n7",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "Nagy Attila Tibor a baloldali pártok helyzetét úgy írja le, hogy azok a Tisza Pártba olvadtak vagy háttérbe szorultak.",
+      "evidence": [
+        {
+          "text": "A baloldali pártok belefulladtak a Tiszába",
+          "start": 2518,
+          "end": 2560
+        }
+      ],
+      "confidence_llm": 0.92
+    },
+    {
+      "id": "r7",
+      "claim_id": "c5",
+      "subject_node_id": "n6",
+      "predicate_code": "SUPPORTS",
+      "predicate_text": "",
+      "object_node_id": "n1",
+      "object_literal": "",
+      "object_literal_type": "",
+      "relation_note": "A nyilatkozat szerint Magyar Péter testesíti meg leginkább a kormányváltás reményét.",
+      "evidence": [
+        {
+          "text": "Magyar Péter testesíti meg leginkább a kormányváltás reményét",
+          "start": 2756,
+          "end": 2817
+        }
+      ],
+      "confidence_llm": 0.96
+    }
+  ]
+}

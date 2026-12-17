@@ -1,0 +1,58 @@
+{
+  "scoped_roles": [
+    "a polgarmester",
+    "foispan",
+    "az amerikai elnok",
+    "kormany",
+    "magyar kormany",
+    "rend o rseg",
+    "rendorseg",
+    "ugyeszseg",
+    "kormanymedia",
+    "a kormanyfo"
+  ],
+  "scoped_prefixes": [
+    "a ",
+    "az ",
+    "volt "
+  ],
+  "forbidden_full_name_tokens": [
+    "kormany",
+    "adminisztracio",
+    "csapat",
+    "embere",
+    "tagjai",
+    "elnok",
+    "vezeto",
+    "miniszter",
+    "nevelo"
+  ],
+  "context_excluded_tokens": [
+    "kormany",
+    "adminisztracio",
+    "csapat",
+    "embere",
+    "tagjai"
+  ],
+  "initial_stopwords": [
+    "a",
+    "az",
+    "es"
+  ],
+  "benchmark_pairs": [
+    ["ORGANIZATION", "DK", "Demokratikus Koalíció", "known_true_alias"],
+    ["ORGANIZATION", "Tisza Párt", "TISZA Párt", "known_true_alias"],
+    ["ORGANIZATION", "Tisza Párt", "Tisza", "known_true_alias"],
+    ["ORGANIZATION", "Magyar Kétfarkú Kutya Párt", "MKKP", "known_true_alias"],
+    ["PERSON", "Volodimir Zelenszkij", "Vlagyimir Zelenszkij", "known_true_alias"],
+    ["PERSON", "Volodimir Zelenszkij", "Zelenszkij", "known_true_alias"],
+    ["ORGANIZATION", "Európai Unió", "EU", "known_true_alias"],
+    ["PERSON", "Orbán Viktor", "Orbán", "known_true_alias"],
+    ["ORGANIZATION", "Fidesz-KDNP", "Fidesz–KDNP", "known_true_alias"],
+    ["PERSON", "Orbán Viktor", "Orbán Balázs", "known_distinct"],
+    ["ORGANIZATION", "Fidesz", "Fidesz-KDNP", "known_distinct"],
+    ["ORGANIZATION", "Fidesz", "Fidesz–KDNP", "known_distinct"],
+    ["ORGANIZATION", "Európai Bizottság", "Európai Parlament", "known_distinct"],
+    ["ORGANIZATION", "Tisza Párt", "Tisza-szigetek", "known_distinct"]
+  ]
+}
