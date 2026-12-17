@@ -6,21 +6,6 @@ This repository provides a clean, modular, `uv`-managed reimplementation of the 
 
 ---
 
-## Pipeline Architecture & Thesis Mapping
-
-| Package | Thesis Chapter | Responsibilities |
-|---|---|---|
-| `src/scraping/` | Ch. 3.1 | Source config loader (`143` configured sources across RSS, Atom, PublicAPI, XML, and listing scrapers), RSS/Atom parsing with malformed XML sanitization, listing-page HTML/JSON link extraction, sitemap/archive historical backfill discovery (`since 2024-02-10`), and gzip raw HTML storage. |
-| `src/ingestion/` | Ch. 3.2 | HTML extraction (`ArticleHtmlExtractor`: JSON-LD, OpenGraph/meta tags, portal-specific body selectors, `trafilatura` recovery, Hungarian date parsing, canonical domain `site_name`), text normalization (`ArticleTextNormalizer`), and quality gate (`ArticleQualityGate` excluding galleries, liveblogs, legal/archive/tag pages, and short extractions). |
-| `src/deterministic/` | Ch. 3.4 & 4.1 | High-recall political keyword filter (`201` keywords across `9` thematic groups), stratified balanced political sampler (per-keyword floor + sqrt-weighted source/month/group targets), and `28` deterministic stylometric metrics (TTR, root TTR, bidirectional MTLD, n-gram repetition, punctuation densities) with HuSpaCy (`hu_core_news_md`) + regex fallback. |
-| `src/topic_modeling/` | Ch. 3.3 & 3.5 | Field token budgeting (`tiktoken`), OpenAI `text-embedding-3-small` (`1536D`) batch/direct client, PCA cut-point benchmarking, `IncrementalPCA` + L2 normalization, analytical UMAP (`10D` cosine), HDBSCAN (`leaf` mode), `c-TF-IDF` keyword extraction, and political cluster overlap detection. |
-| `src/llm_analysis/` | Ch. 4.2 | Portal-name anonymization (`<websites_name>`), prompt caching shared-prefix builder for `10` rhetorical dimensions, OpenAI `v1/chat/completions` (`temperature=0`, `top_p=1`, `logprobs=True`, `top_logprobs=5`) discrete `{1..5, X}` logprob argmax decoding, per-source aggregation, and prompt-cache cost savings accounting. |
-| `src/knowledge_graph/` | Ch. 5.1 – 5.5 | Key-figure/party article scoring & quota selection (`6` politicians + `6` parties), OpenAI `v1/responses` claim-centric KG extractor (`PERSON`, `ORGANIZATION`, `LOCATION`, `EVENT`, `ARTIFACT`, `CLAIM`, `DOCUMENT`, `LITERAL`, `23` closed predicates + `OTHER`), conservative V2 graph cleaner, multi-article aggregation (weighted degree, largest connected component), and Neo4j Cypher exporter (`neo4j_import.cypher`). |
-| `src/entity_resolution/` | Ch. 5.6 – 5.7 | Cross-article canonical entity resolution (NFKD folding, curated alias rules keeping `Fidesz` distinct from `Fidesz-KDNP`, article-local surname/initial expansion, document-scoped roles, character-span verification, `e_<sha256[:16]>` IDs) and 5-signal candidate ranking (`SequenceMatcher`, char n-gram TF-IDF, symmetric Okapi BM25, neighbor/source co-occurrence, alias/context rules) fused with Reciprocal Rank Fusion (`k=60`) and dynamic `P50 -> P05` vs fixed `0.70` thresholding. |
-| `src/common/` | Reference & Shared | Shared Pydantic models, URL/text canonicalization, JSON/JSONL file storage, and reference PostgreSQL migrations (`src/common/sql/*.up.sql`). |
-
----
-
 ## Setup (`uv`)
 
 ```bash
